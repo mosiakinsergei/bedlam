@@ -1,0 +1,3707 @@
+{
+	"schema": 1,
+	"game": {
+		"slug": "gates-of-olympus",
+		"description": "Pragmatic Play slot set on Mount Olympus. Zeus, white-bearded with a gold laurel crown, gold armour and a white robe with a purple cape, stands beside a 6x5 grid in a gold frame and hurls lightning. The high symbols are a crown, hourglass, ring and chalice on coloured discs, the low ones are cut gems (red, purple, yellow, green, blue), Zeus's head is the scatter, and winged coloured orbs carry multipliers. The base game is a pink-gold sunset palace above the clouds; free spins switch to a cold blue night sky with auroras.",
+		"theme": [
+			"greek-mythology",
+			"zeus",
+			"olympus",
+			"gems",
+			"lightning"
+		],
+		"mechanic": "6 columns x 5 rows, pays anywhere: 8 or more matching symbols anywhere on the grid win, with tumbles",
+		"features": [
+			"Tumble: winning symbols explode and new ones drop in until no new wins form",
+			"Multiplier orbs from 2x to 500x can land on any spin; their values are added together and multiply the total tumble win",
+			"4 or more Zeus scatters award 15 free spins and pay 3x, 5x or 100x the bet for 4, 5 or 6 scatters",
+			"During free spins every multiplier orb adds to a total multiplier that applies to every later win",
+			"3 or more scatters in free spins add 5 more free spins",
+			"Wins are capped at 5,000x the bet",
+			"Ante bet (Double Chance) raises the bet by 25% to improve the free-spins chance (not for ads)",
+			"Buy Free Spins for 100x the bet (not for ads)"
+		],
+		"max_win_x": 5000,
+		"default_treatment": "floating-frame",
+		"win_style": {
+			"font": "serif",
+			"gradient": [
+				"#FFF8DC",
+				"#FFE07A",
+				"#F2B33D",
+				"#C27A12"
+			],
+			"stroke": "#3B1C5A",
+			"glow": "#FFD27A99"
+		}
+	},
+	"assets": [
+		{
+			"assetId": "0ce9ba5a-c416-4866-9e7a-73e9a8256340",
+			"file": "Character 1.png",
+			"role": "character",
+			"subject": "zeus-lightning-lunge",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"lunges in from the side",
+				"lightning bolt crackles",
+				"cape billows",
+				"eyes flash blue"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"transition"
+			],
+			"description": "Zeus lunging to one side with a crackling blue lightning bolt raised above his head and his other arm flung out; white robe and purple-lined cape swirl around him.",
+			"notes": "Large cut-out (1904 x 1932)."
+		},
+		{
+			"assetId": "a8cc5a8e-3041-4fe2-82e7-e02ffc03bcdd",
+			"file": "Gates of Olympus_Character 1_Pose 1.png",
+			"role": "character",
+			"subject": "zeus-pointing-up",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"raises his arm to the sky",
+				"lightning strikes from his finger",
+				"cape billows",
+				"nods to the camera"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"packshot"
+			],
+			"description": "Zeus standing tall with one arm raised, pointing to the sky, and his other hand on his hip; gold armbands, belt and greaves over a white robe."
+		},
+		{
+			"assetId": "c42ced04-6872-45dd-8465-413a0c986014",
+			"file": "Gates of Olympus_Character 1_Pose 10.png",
+			"role": "character",
+			"subject": "zeus-flexing",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"flexes his arms",
+				"laughs",
+				"golden glow pulses around him"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"packshot"
+			],
+			"description": "Zeus flexing both arms in a double-biceps pose with his feet planted, grinning.",
+			"notes": "The figure fills only the middle of a very tall 3932 x 7102 canvas; trim the empty space before placing it."
+		},
+		{
+			"assetId": "ee832886-b471-4ca2-9273-2f366965b092",
+			"file": "Gates of Olympus_Character 1_Pose 11.png",
+			"role": "character",
+			"subject": "zeus-fists-clenched",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"breathes",
+				"cape sways",
+				"eyes glow"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [],
+			"description": "Small Zeus standing with fists clenched, striding slightly toward the camera; the same pose the game shows beside the grid.",
+			"notes": "Byte-identical duplicate of the copy filed under Character; use that one."
+		},
+		{
+			"assetId": "4d0bf448-f411-4c9e-98c5-b2a3b4906bd1",
+			"file": "Gates of Olympus_Character 1_Pose 11.png",
+			"role": "character",
+			"subject": "zeus-fists-clenched",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"breathes",
+				"cape sways",
+				"eyes glow"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Small Zeus standing with fists clenched, striding slightly toward the camera; the same pose the game shows beside the grid.",
+			"notes": "Only 535 x 841 px: fine as a small figure next to the grid, too small for a full-screen hook. The animated GIF of this pose is also in the library."
+		},
+		{
+			"assetId": "14386c3d-58db-4d1a-b6d5-667324a0b947",
+			"file": "Gates of Olympus_Character 1_Pose 12.png",
+			"role": "character",
+			"subject": "zeus-crouch-cast",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"pushes a blast of light forward",
+				"cape whips",
+				"lightning gathers between his hands"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"transition"
+			],
+			"description": "Zeus crouching side-on with both hands pushed forward as if hurling power, his robe and cape trailing behind."
+		},
+		{
+			"assetId": "45bdb347-718e-4cee-b5e4-d3cf1db636dd",
+			"file": "Gates of Olympus_Character 1_Pose 13.png",
+			"role": "character",
+			"subject": "zeus-pointing-side",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"points at the grid or an offer",
+				"lightning runs down his arm",
+				"cape billows"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "Zeus standing square with one arm stretched across his body, pointing to the side; a natural pose for pointing at the grid, a win or an offer."
+		},
+		{
+			"assetId": "89a74738-e0ab-4075-8d12-b7488cbfaece",
+			"file": "Gates of Olympus_Character 1_Pose 14.png",
+			"role": "character",
+			"subject": "zeus-striding-bolt",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"strides toward the camera",
+				"lightning bolt flickers",
+				"cape billows"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"gameplay_overlay"
+			],
+			"description": "Zeus striding toward the camera with a clenched fist, holding a blue lightning bolt down at his side."
+		},
+		{
+			"assetId": "c4f08a7b-89a5-4ac4-b7d6-0288d171f295",
+			"file": "Gates of Olympus_Character 1_Pose 2.png",
+			"role": "character",
+			"subject": "zeus-bolt-overhead-small",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"lightning bolt crackles",
+				"cape sways"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [],
+			"description": "Small Zeus holding a blue lightning bolt horizontally above his head with his other hand open; the game's own side-of-grid pose.",
+			"notes": "Byte-identical duplicate of the copy filed under Character; use that one."
+		},
+		{
+			"assetId": "de5a44fb-ad87-44b2-a22d-a92866e6a493",
+			"file": "Gates of Olympus_Character 1_Pose 2.png",
+			"role": "character",
+			"subject": "zeus-bolt-overhead-small",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"lightning bolt crackles",
+				"cape sways"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Small Zeus holding a blue lightning bolt horizontally above his head with his other hand open; the game's own side-of-grid pose.",
+			"notes": "Only 566 x 913 px: fine as a small figure next to the grid, too small for a full-screen hook. The animated GIF of this pose is also in the library."
+		},
+		{
+			"assetId": "0546baed-b893-4c39-bfd3-164e34e90556",
+			"file": "Gates of Olympus_Character 1_Pose 3.png",
+			"role": "character",
+			"subject": "zeus-bolt-swing",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"swings the bolt overhead",
+				"lightning strikes",
+				"robe flares",
+				"screen flashes white"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"transition"
+			],
+			"description": "Zeus leaning back mid-stride as he swings a long blue lightning bolt over his head, robe and cape flaring around his legs."
+		},
+		{
+			"assetId": "1821dc96-3cf8-4ebc-82ec-47dfc985c7c7",
+			"file": "Gates of Olympus_Character 1_Pose 4.png",
+			"role": "character",
+			"subject": "zeus-arms-raised",
+			"pose": "reveal",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"raises both arms in triumph",
+				"golden light bursts behind him",
+				"coins rain around him"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"packshot",
+				"win_module"
+			],
+			"description": "Zeus with both arms raised high, index fingers pointing up, in a triumphant stance; the natural pose for celebrating a big win."
+		},
+		{
+			"assetId": "6a7e0f64-3437-413e-b005-8b0c04dd5bbd",
+			"file": "Gates of Olympus_Character 1_Pose 5.png",
+			"role": "character",
+			"subject": "zeus-walking-bolt-small",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"lightning bolt flickers",
+				"cape sways"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [],
+			"description": "Small Zeus walking forward with a blue lightning bolt held down at his side.",
+			"notes": "Byte-identical duplicate of the copy filed under Character; use that one."
+		},
+		{
+			"assetId": "5d31dbe2-546e-44b2-ad87-a3151bf16b0c",
+			"file": "Gates of Olympus_Character 1_Pose 5.png",
+			"role": "character",
+			"subject": "zeus-walking-bolt-small",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"lightning bolt flickers",
+				"cape sways"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Small Zeus walking forward with a blue lightning bolt held down at his side.",
+			"notes": "Only 535 x 841 px: fine as a small figure next to the grid. Pose 14 is the large version of this pose."
+		},
+		{
+			"assetId": "cf278bca-048c-4577-b0e4-02fc8fb62b89",
+			"file": "Gates of Olympus_Character 1_Pose 6.png",
+			"role": "character",
+			"subject": "zeus-pointing-up-left",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"points to the sky",
+				"lightning strikes from his finger",
+				"cape billows"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"packshot"
+			],
+			"description": "Zeus pointing up and to one side with his raised arm, looking down at the viewer with a stern half-smile."
+		},
+		{
+			"assetId": "effa1825-f702-42f8-a418-c4e93e672a7b",
+			"file": "Gates of Olympus_Character 1_Pose 7.png",
+			"role": "character",
+			"subject": "zeus-thumbs-up",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"gives a thumbs-up",
+				"winks",
+				"nods"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"packshot",
+				"win_module"
+			],
+			"description": "Zeus smiling broadly and giving a thumbs-up, his other hand at his side."
+		},
+		{
+			"assetId": "66e26c3d-9703-4cb5-9090-5e16f4f46882",
+			"file": "Gates of Olympus_Character 1_Pose 8.png",
+			"role": "character",
+			"subject": "zeus-power-orb-small",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"orb pulses with light",
+				"cape sways"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [],
+			"description": "Small Zeus holding a glowing blue energy orb up in one hand.",
+			"notes": "Byte-identical duplicate of the copy filed under Character; use that one."
+		},
+		{
+			"assetId": "be80f5ff-37d3-40c6-b3ef-b60b79f8bc5a",
+			"file": "Gates of Olympus_Character 1_Pose 8.png",
+			"role": "character",
+			"subject": "zeus-power-orb-small",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"orb pulses with light",
+				"cape sways"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Small Zeus holding a glowing blue energy orb up in one hand.",
+			"notes": "Only 535 x 841 px: fine as a small figure next to the grid. There is no large version of this pose."
+		},
+		{
+			"assetId": "e4534389-2fc9-4571-83e1-d01425f3dfb8",
+			"file": "Gates of Olympus_Character 1_Pose 9.png",
+			"role": "character",
+			"subject": "zeus-hands-on-belt",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"breathes",
+				"smiles",
+				"cape sways"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "Zeus standing square to the camera with both hands resting on his gold belt, confident and relaxed."
+		},
+		{
+			"assetId": "bbb08257-4cc4-4b2c-8e6c-970ec9850005",
+			"file": "Gates of Olympus_Game Art_1020x1025_Symbol_9.png",
+			"role": "symbol",
+			"subject": "purple-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying symbol: a purple triangular gem pointing down, set in a gold frame with scroll details; transparent background."
+		},
+		{
+			"assetId": "dd61da74-7e83-4f67-9f8d-c79d4efbac30",
+			"file": "Gates of Olympus_Game Art_1020x1025_Symbol_9.png",
+			"role": "symbol",
+			"subject": "purple-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [],
+			"description": "Low-paying symbol: a purple triangular gem pointing down, set in a gold frame with scroll details; transparent background.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "59077008-d82b-41f8-9ed4-c80dd3d1cd2e",
+			"file": "Gates of Olympus_Game Art_1035x534_Logo_38.png",
+			"role": "logo",
+			"subject": "game-logo-stacked",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"purple",
+				"orange"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"lightning flash behind it"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [],
+			"description": "Stacked Gates of Olympus logo (small 'Gates of' over a large OLYMPUS) on a purple diamond plaque with gold trim; the logo the game shows beside the grid. Suits square and vertical layouts.",
+			"notes": "Byte-identical duplicate of the copy filed under Logo; use that one."
+		},
+		{
+			"assetId": "869f9643-54ff-4960-856d-e095f94b6dd9",
+			"file": "Gates of Olympus_Game Art_1035x534_Logo_38.png",
+			"role": "logo",
+			"subject": "game-logo-stacked",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"purple",
+				"orange"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"lightning flash behind it"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "Stacked Gates of Olympus logo (small 'Gates of' over a large OLYMPUS) on a purple diamond plaque with gold trim; the logo the game shows beside the grid. Suits square and vertical layouts."
+		},
+		{
+			"assetId": "917571a9-d3a1-4d8a-9981-15549e81371f",
+			"file": "Gates of Olympus_Game Art_1054x1126_Symbol_11.png",
+			"role": "symbol",
+			"subject": "hourglass",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"gold",
+				"ice-blue"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"sand runs",
+				"green rays burst behind it"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "High-paying symbol: a gold and crystal hourglass on a green disc."
+		},
+		{
+			"assetId": "052aad98-54e5-4ec5-af22-00bca26a2113",
+			"file": "Gates of Olympus_Game Art_1057x850_Symbol_14.png",
+			"role": "symbol",
+			"subject": "yellow-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"yellow",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying symbol: a yellow hexagonal gem in a gold frame; transparent background."
+		},
+		{
+			"assetId": "d44e9db2-6baf-4c1e-8813-0c8891ffef3d",
+			"file": "Gates of Olympus_Game Art_1057x850_Symbol_14.png",
+			"role": "symbol",
+			"subject": "yellow-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"yellow",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [],
+			"description": "Low-paying symbol: a yellow hexagonal gem in a gold frame; transparent background.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "934d5947-158c-4cfe-9a2b-0c546284273d",
+			"file": "Gates of Olympus_Game Art_1080x1001_Symbol_12.png",
+			"role": "symbol",
+			"subject": "red-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying symbol: a red pentagonal gem in a gold frame; transparent background."
+		},
+		{
+			"assetId": "5b70efcf-18e9-4f08-a72a-e6be101d8a25",
+			"file": "Gates of Olympus_Game Art_1080x1001_Symbol_12.png",
+			"role": "symbol",
+			"subject": "red-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [],
+			"description": "Low-paying symbol: a red pentagonal gem in a gold frame; transparent background.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "8fcc9bda-722a-403a-810a-7154f6232f48",
+			"file": "Gates of Olympus_Game Art_1100x1107_Symbol_7.png",
+			"role": "symbol",
+			"subject": "ring",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"magenta",
+				"gold",
+				"red"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"red gem beams light upward",
+				"spins"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "High-paying symbol: a gold laurel ring set with a red gem, on a magenta disc."
+		},
+		{
+			"assetId": "3dca5010-b4ed-40fa-80dd-a98dd2df9ee6",
+			"file": "Gates of Olympus_Game Art_1100x1107_Symbol_7.png",
+			"role": "symbol",
+			"subject": "ring",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"magenta",
+				"gold",
+				"red"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"red gem beams light upward",
+				"spins"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [],
+			"description": "High-paying symbol: a gold laurel ring set with a red gem, on a magenta disc.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "0918bff4-cf3d-4c9d-808b-fe955db84ac8",
+			"file": "Gates of Olympus_Game Art_1216x998_Symbol_10.png",
+			"role": "symbol",
+			"subject": "crown",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"gem flashes",
+				"red rays burst behind it",
+				"rises out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook",
+				"packshot"
+			],
+			"description": "Highest-paying symbol: a golden laurel crown with a green gem on a red disc. Twelve of them paid the €5,000 (50x) win in the recorded crown spin."
+		},
+		{
+			"assetId": "f3a61355-a6fa-4902-89de-0ab5c9ff767f",
+			"file": "Gates of Olympus_Game Art_1216x998_Symbol_10.png",
+			"role": "symbol",
+			"subject": "crown",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"gem flashes",
+				"red rays burst behind it",
+				"rises out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [],
+			"description": "Highest-paying symbol: a golden laurel crown with a green gem on a red disc. Twelve of them paid the €5,000 (50x) win in the recorded crown spin.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "fca88669-bf59-4293-b665-0196e96b4cbe",
+			"file": "Gates of Olympus_Game Art_1446x369_Logo_40.psd",
+			"role": "logo",
+			"subject": "game-logo-psd",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"purple",
+				"orange"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"lightning flash behind it"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [],
+			"description": "Photoshop source of the horizontal Gates of Olympus wordmark (1446 x 369, layered).",
+			"notes": "PSD; browsers and the renderer can't use it directly. Logo.png is the same design ready for ads."
+		},
+		{
+			"assetId": "a3973891-97c7-4304-b62f-fc9e5c755684",
+			"file": "Gates of Olympus_Game Art_1551x1539_Symbol_15.png",
+			"role": "prop",
+			"subject": "energy-orb",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"orange",
+				"gold",
+				"yellow"
+			],
+			"can_do": [
+				"pulses",
+				"spins",
+				"flares",
+				"flies across the screen"
+			],
+			"must_not": [
+				"add a number to it as if it were a multiplier"
+			],
+			"use_in": [
+				"transition",
+				"win_module"
+			],
+			"description": "A blazing orange-gold energy orb with a swirling core and a fiery rim, on a transparent background.",
+			"notes": "The game's multiplier symbols are winged coloured orbs with a value; this fiery orb is an effect, not one of them."
+		},
+		{
+			"assetId": "8816e727-d35a-4fd4-9842-9f20079d7a63",
+			"file": "Gates of Olympus_Game Art_1724x1698_Symbol_16.png",
+			"role": "prop",
+			"subject": "energy-orb-large",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"orange",
+				"gold",
+				"yellow"
+			],
+			"can_do": [
+				"pulses",
+				"spins",
+				"flares",
+				"flies across the screen"
+			],
+			"must_not": [
+				"add a number to it as if it were a multiplier"
+			],
+			"use_in": [
+				"transition",
+				"win_module"
+			],
+			"description": "Larger version of the orange-gold energy orb (1724 x 1698) with a slightly different swirl.",
+			"notes": "Use this one over Symbol_15 when it is shown large."
+		},
+		{
+			"assetId": "958e4f33-e8c9-43e0-afea-bc6c0a8c3723",
+			"file": "Gates of Olympus_Game Art_1920x1079_Game Props_34.png",
+			"role": "frame",
+			"subject": "grid-frame",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold"
+			],
+			"can_do": [
+				"floats in front of the background",
+				"slides in",
+				"gold glints run along it"
+			],
+			"must_not": [
+				"stretch to a different grid shape"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "The empty gold grid border with ornate corners, without the purple panel inside, on a 1920 x 1079 transparent canvas."
+		},
+		{
+			"assetId": "f85590cf-b939-487e-8a72-30bbaf8369b5",
+			"file": "Gates of Olympus_Game Art_1920x1079_Game Props_34.png",
+			"role": "frame",
+			"subject": "grid-frame",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold"
+			],
+			"can_do": [
+				"floats in front of the background",
+				"slides in",
+				"gold glints run along it"
+			],
+			"must_not": [
+				"stretch to a different grid shape"
+			],
+			"use_in": [],
+			"description": "The empty gold grid border with ornate corners, without the purple panel inside, on a 1920 x 1079 transparent canvas.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "3bd85c20-70bf-4699-8d4d-c060c38cba61",
+			"file": "Gates of Olympus_Game Art_1920x1079_Game Props_35.png",
+			"role": "frame",
+			"subject": "reel-dividers",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold"
+			],
+			"can_do": [
+				"fades in"
+			],
+			"must_not": [
+				"use on its own"
+			],
+			"use_in": [],
+			"description": "Five thin, faint vertical divider lines that separate the six grid columns; almost invisible on their own.",
+			"notes": "Only useful when rebuilding the grid from the frame and panel layers."
+		},
+		{
+			"assetId": "65115cdc-ba55-4c32-9733-187feddce0ce",
+			"file": "Gates of Olympus_Game Art_1920x1079_Game Props_36.png",
+			"role": "frame",
+			"subject": "grid-panel",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"plum"
+			],
+			"can_do": [
+				"fades in behind the grid",
+				"lightning motif glows"
+			],
+			"must_not": [
+				"stretch to a different grid shape"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "The dark purple panel that sits inside the grid frame, with a faint lightning-bolt pattern; transparent around it."
+		},
+		{
+			"assetId": "53a24a9d-19fd-46b4-8776-f993b6a8e6e0",
+			"file": "Gates of Olympus_Game Art_1920x1079_Game Props_36.png",
+			"role": "frame",
+			"subject": "grid-panel",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"plum"
+			],
+			"can_do": [
+				"fades in behind the grid",
+				"lightning motif glows"
+			],
+			"must_not": [
+				"stretch to a different grid shape"
+			],
+			"use_in": [],
+			"description": "The dark purple panel that sits inside the grid frame, with a faint lightning-bolt pattern; transparent around it.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "30add3ea-872d-48fb-9af2-88b2ef15c26d",
+			"file": "Gates of Olympus_Game Art_3554x1998_Background_32.png",
+			"role": "background",
+			"subject": "olympus-night",
+			"alpha": false,
+			"palette": [
+				"ice-blue",
+				"white",
+				"teal",
+				"navy"
+			],
+			"can_do": [
+				"slow push-in toward the palace",
+				"aurora shimmers",
+				"clouds drift",
+				"lightning flickers in the sky"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay",
+				"hook"
+			],
+			"description": "The free-spins backdrop: the same Olympus palace in cold blue light with green and blue auroras, blue torch flames and clouds. No UI or text; 3554 x 1998."
+		},
+		{
+			"assetId": "b1f07db4-ff91-409c-81bc-28b8056b9c39",
+			"file": "Gates of Olympus_Game Art_3554x1998_Background_33.png",
+			"role": "background",
+			"subject": "olympus-sunset",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"gold",
+				"lavender",
+				"cream"
+			],
+			"can_do": [
+				"slow push-in toward the palace",
+				"clouds drift",
+				"torch flames flicker",
+				"sun glints on the columns"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay",
+				"hook"
+			],
+			"description": "The base-game backdrop: a marble palace on Mount Olympus above the clouds at sunset, with torch-topped columns either side and a golden floor. No UI or text; 3554 x 1998."
+		},
+		{
+			"assetId": "cb11fd1d-767a-4f0b-9f0b-ee9a0f4131fb",
+			"file": "Gates of Olympus_Game Art_364x302_Symbol_8.png",
+			"role": "symbol",
+			"subject": "zeus-scatter",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"lavender",
+				"silver"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"eyes flash blue",
+				"lightning crackles around the frame"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "The scatter: Zeus's head with a laurel crown on a lavender tile, with SCATTER in gold letters. Four or more trigger free spins.",
+			"notes": "Only 364 x 302 px. Usable at reel-symbol size; larger scatter art exists only as the animated GIFs."
+		},
+		{
+			"assetId": "cb942d41-e091-4ea6-9a67-47a72c06160a",
+			"file": "Gates of Olympus_Game Art_364x302_Symbol_8.png",
+			"role": "symbol",
+			"subject": "zeus-scatter",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"lavender",
+				"silver"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"eyes flash blue",
+				"lightning crackles around the frame"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [],
+			"description": "The scatter: Zeus's head with a laurel crown on a lavender tile, with SCATTER in gold letters. Four or more trigger free spins.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "f3c5a4c4-6b4e-477e-81f0-5f6b6c8456cb",
+			"file": "Gates of Olympus_Game Art_535x873_Isolated Character Animated_3.gif",
+			"role": "character",
+			"subject": "zeus-idle-anim",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Animated Zeus standing with clenched fists, breathing and swaying slightly as his cape moves; the idle loop the game plays beside the grid.",
+			"notes": "70-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. 535 x 873 px."
+		},
+		{
+			"assetId": "50e1d538-a989-4c1d-a99a-3128388affed",
+			"file": "Gates of Olympus_Game Art_535x873_Isolated Character Animated_4.gif",
+			"role": "character",
+			"subject": "zeus-orb-anim",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Animated Zeus holding a glowing blue energy orb that pulses in his raised hand.",
+			"notes": "70-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. 535 x 873 px; the only animation of the orb pose."
+		},
+		{
+			"assetId": "b3d0b4ec-6b90-48aa-b2e6-f73a834b20cc",
+			"file": "Gates of Olympus_Game Art_535x879_Isolated Character Animated_1.gif",
+			"role": "character",
+			"subject": "zeus-bolt-side-anim",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Animated Zeus walking in place with a flickering blue lightning bolt at his side.",
+			"notes": "70-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. 535 x 879 px."
+		},
+		{
+			"assetId": "27986916-a9fe-433e-9ba3-07ac3f504253",
+			"file": "Gates of Olympus_Game Art_589x481_Isolated Character Animated_5.gif",
+			"role": "symbol",
+			"subject": "zeus-scatter-anim",
+			"tier": "special",
+			"framing": "head",
+			"alpha": true,
+			"palette": [
+				"silver",
+				"gold",
+				"orange",
+				"ice-blue"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated scatter without its tile: Zeus's head and the SCATTER lettering swell up, his eyes flash blue and sparks crackle, then it settles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. 589 x 481 px."
+		},
+		{
+			"assetId": "8d25101f-3854-46e8-8404-11b116e16629",
+			"file": "Gates of Olympus_Game Art_608x980_Isolated Character Animated_2.gif",
+			"role": "character",
+			"subject": "zeus-bolt-overhead-anim",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Animated Zeus holding a lightning bolt above his head that crackles from blue to gold.",
+			"notes": "55-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. 608 x 980 px."
+		},
+		{
+			"assetId": "f4a735cd-64b3-47f8-a4f3-4b800f96156b",
+			"file": "Gates of Olympus_Game Art_914x986_Symbol_17.png",
+			"role": "symbol",
+			"subject": "green-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying symbol: a green triangular gem in a gold frame; transparent background."
+		},
+		{
+			"assetId": "3c8bffaf-2ee3-4cb6-aa6e-2f88a838a77d",
+			"file": "Gates of Olympus_Game Art_914x986_Symbol_17.png",
+			"role": "symbol",
+			"subject": "green-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [],
+			"description": "Low-paying symbol: a green triangular gem in a gold frame; transparent background.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "380f5968-a9e6-4a8c-b4bb-b2aea8696271",
+			"file": "Gates of Olympus_Game Art_932x978_Symbol_6.png",
+			"role": "symbol",
+			"subject": "blue-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Lowest-paying symbol: a blue diamond-shaped gem in a gold frame; transparent background."
+		},
+		{
+			"assetId": "bb918ab9-9270-4892-aafe-2007cffb7e05",
+			"file": "Gates of Olympus_Game Art_932x978_Symbol_6.png",
+			"role": "symbol",
+			"subject": "blue-gem",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid",
+				"sparkles"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [],
+			"description": "Lowest-paying symbol: a blue diamond-shaped gem in a gold frame; transparent background.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "3c9730df-105c-48aa-b150-2cf0a8ad1726",
+			"file": "Gates of Olympus_Game Art_971x499_Logo_37.psd",
+			"role": "logo",
+			"subject": "game-logo-stacked-psd",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"purple",
+				"orange"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"lightning flash behind it"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [],
+			"description": "Photoshop source of the stacked Gates of Olympus logo (971 x 499, layered).",
+			"notes": "PSD; the PNG Logo_38 is the same design ready for ads."
+		},
+		{
+			"assetId": "19571418-6b47-433c-9805-b05a48061b54",
+			"file": "Gates of Olympus_Game Art_973x1037_Symbol_13.png",
+			"role": "symbol",
+			"subject": "chalice",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"royal-blue",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"white rays burst behind it",
+				"tilts"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "High-paying symbol: a gold chalice with a blue gem on a royal-blue disc."
+		},
+		{
+			"assetId": "97957d18-706b-40c5-a275-7c7891b03dd7",
+			"file": "Gates of Olympus_Game Art_973x1037_Symbol_13.png",
+			"role": "symbol",
+			"subject": "chalice",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"royal-blue",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"white rays burst behind it",
+				"tilts"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [],
+			"description": "High-paying symbol: a gold chalice with a blue gem on a royal-blue disc.",
+			"notes": "Byte-identical duplicate of the copy filed under Assets (first copy); use that one."
+		},
+		{
+			"assetId": "a22c4ba5-f9b8-46fc-8ea3-0f62bd80c6da",
+			"file": "Gates of Olympus_Game Tile_1068x1175_Animated_11.gif",
+			"role": "symbol",
+			"subject": "hourglass-anim",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"gold",
+				"ice-blue"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated hourglass symbol: green rays burst behind it as it scales up and settles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "db2e66c3-abb3-4d1e-b748-3dad536431ca",
+			"file": "Gates of Olympus_Game Tile_1072x1196_Animated_7.gif",
+			"role": "symbol",
+			"subject": "chalice-anim",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"royal-blue",
+				"gold"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated chalice symbol: white light rays burst from the blue disc as it tilts and settles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "cf6dafbd-9f43-47f1-9abc-86766362125c",
+			"file": "Gates of Olympus_Game Tile_1140x1574_Animated_18.gif",
+			"role": "symbol",
+			"subject": "ring-anim",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"magenta",
+				"gold",
+				"red"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated ring symbol: the red gem shoots a red beam upward as the ring bounces.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "ec67caf5-69e6-425a-827b-65e3e02e94ae",
+			"file": "Gates of Olympus_Game Tile_1162x1293_Animated_8.gif",
+			"role": "symbol",
+			"subject": "green-gem-anim",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated green gem: it scales up, then bursts into sparkles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "5146876f-edd7-49a3-a04e-8b3828ecd3f0",
+			"file": "Gates of Olympus_Game Tile_1178x1277_Animated_24.gif",
+			"role": "symbol",
+			"subject": "blue-gem-anim",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"gold"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated blue gem: it scales up, then bursts into sparkles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "7f7c63de-5b9d-438e-b9d7-a8f0c03e487a",
+			"file": "Gates of Olympus_Game Tile_1204x1364_Animated_16.gif",
+			"role": "symbol",
+			"subject": "purple-gem-anim",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"gold"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated purple gem: it scales up, then bursts into sparkles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "fdb2e3f3-c75f-4672-a6e7-8c6aafc210e7",
+			"file": "Gates of Olympus_Game Tile_1310x1270_Animated_12.gif",
+			"role": "symbol",
+			"subject": "red-gem-anim",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated red gem: it scales up, then bursts into sparkles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "dfdd643d-b3ec-450d-968d-229ddf02b40c",
+			"file": "Gates of Olympus_Game Tile_1315x1078_Animated_22.gif",
+			"role": "symbol",
+			"subject": "yellow-gem-anim",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"yellow",
+				"gold"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated yellow gem: it scales up, then bursts into sparkles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "0643d726-c8c9-4a93-af3d-ccc7435b0461",
+			"file": "Gates of Olympus_Game Tile_1347x1153_Animated_21.gif",
+			"role": "symbol",
+			"subject": "crown-anim",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated crown symbol: red rays burst behind it as it scales up and settles.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "13d5e890-e017-4f3b-a25c-fcf8bbe654db",
+			"file": "Gates of Olympus_Game Tile_1724x1698_Animated_17.gif",
+			"role": "prop",
+			"subject": "energy-orb-anim",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"orange",
+				"gold",
+				"yellow"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"transition"
+			],
+			"description": "Animated orange-gold energy orb that swirls and flickers, 1724 x 1698.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "237ca5ef-2001-46aa-bc4d-76230a85057f",
+			"file": "Gates of Olympus_Game Tile_2103x2091_Animated_20.gif",
+			"role": "prop",
+			"subject": "energy-orb-charge-anim",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"orange",
+				"gold",
+				"yellow"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"transition"
+			],
+			"description": "Animated energy orb that grows from small to full size with lightning crackling across it, then shrinks back, 2103 x 2091.",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds."
+		},
+		{
+			"assetId": "188fd82d-9f88-49dc-9cea-98ee4b82dc31",
+			"file": "Gates of Olympus_Game Tile_378x309_Animated_14.gif",
+			"role": "symbol",
+			"subject": "scatter-tile-anim",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"lavender",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [],
+			"description": "Animated scatter tile: Zeus's head on the lavender tile with a subtle shimmer, 378 x 309.",
+			"notes": "10-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. Too small for ads and the motion is barely visible."
+		},
+		{
+			"assetId": "bdd82465-f727-416b-a0a7-37a7a0e6bea1",
+			"file": "Gates of Olympus_Game Tile_387x311_Animated_9.gif",
+			"role": "symbol",
+			"subject": "scatter-tile-eyes-anim",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"lavender",
+				"silver",
+				"ice-blue"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Animated scatter tile where Zeus's eyes flash blue, 387 x 311.",
+			"notes": "20-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. Small; keep it at reel-symbol size."
+		},
+		{
+			"assetId": "54553226-858a-4c6d-8bc0-a1b5448a7890",
+			"file": "Gates of Olympus_Game Tile_535x873_Animated_19.gif",
+			"role": "character",
+			"subject": "zeus-idle-anim-short",
+			"pose": "idle",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [],
+			"description": "Shorter version of the idle Zeus loop with clenched fists (47 frames).",
+			"notes": "47-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. Near-duplicate of Isolated Character Animated_3; use that one."
+		},
+		{
+			"assetId": "3d295cb7-889c-4046-812d-b231ef53c7e7",
+			"file": "Gates of Olympus_Game Tile_535x879_Animated_15.gif",
+			"role": "character",
+			"subject": "zeus-bolt-side-anim-short",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [],
+			"description": "Shorter version of the Zeus loop with a lightning bolt at his side (47 frames).",
+			"notes": "47-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. Near-duplicate of Isolated Character Animated_1; use that one."
+		},
+		{
+			"assetId": "f81d7074-935c-41d5-a316-0d8670c846ed",
+			"file": "Gates of Olympus_Game Tile_589x481_Animated_23.gif",
+			"role": "symbol",
+			"subject": "zeus-scatter-anim-alt",
+			"tier": "special",
+			"framing": "head",
+			"alpha": true,
+			"palette": [
+				"silver",
+				"gold",
+				"orange",
+				"ice-blue"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [],
+			"description": "Version of the frameless scatter animation (Zeus's head and SCATTER lettering flaring).",
+			"notes": "30-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. Near-duplicate of Isolated Character Animated_5; use that one."
+		},
+		{
+			"assetId": "7a42cbb0-6d91-4771-b75f-a1965a52623c",
+			"file": "Gates of Olympus_Game Tile_608x979_Animated_10.gif",
+			"role": "character",
+			"subject": "zeus-bolt-overhead-anim-short",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"loops in place"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"speed up the loop"
+			],
+			"use_in": [],
+			"description": "Shorter version of the Zeus loop with a lightning bolt overhead (37 frames).",
+			"notes": "37-frame animated GIF. Animated GIF with hard 1-bit transparency, so the edges look jagged over light or busy backgrounds. Near-duplicate of Isolated Character Animated_2; use that one."
+		},
+		{
+			"assetId": "5447f86d-b466-44c3-827f-9fdc4aa33add",
+			"file": "Gates of Olympus_Vertical Stencil.png",
+			"role": "logo",
+			"subject": "wordmark-stencil-white",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"white"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"fills with gold"
+			],
+			"must_not": [
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"transition"
+			],
+			"description": "Flat white stacked 'Gates of OLYMPUS' lettering with no plaque or effects, at 9104 x 3591; a stencil for a clean or recoloured title.",
+			"notes": "Plain white: needs a dark background or its own glow to read."
+		},
+		{
+			"assetId": "7ad2f1ef-8b03-4180-a795-b599b407df97",
+			"file": "Gates of Olympus_Vertical Stencil_1.png",
+			"role": "logo",
+			"subject": "wordmark-stencil-shadow",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"white",
+				"black"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"fills with gold"
+			],
+			"must_not": [
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"transition"
+			],
+			"description": "The same flat white stacked 'Gates of OLYMPUS' lettering with a hard black drop shadow, so it reads over light areas.",
+			"notes": "Prefer this stencil over bright backgrounds."
+		},
+		{
+			"assetId": "b9c2d444-813f-4207-ac55-67e849fa293e",
+			"file": "Group 2136140557.png",
+			"role": "character",
+			"subject": "zeus-thunder-raised",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"thunder crashes",
+				"lightning arcs from the bolt",
+				"cape billows",
+				"eyes glow"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook",
+				"transition"
+			],
+			"description": "A more detailed, realistic Zeus holding a lightning bolt high above his head with arcs of lightning crackling around his hand; dark armour skirt with purple and gold.",
+			"notes": "Painted in a heavier, more realistic style than the game's own Zeus; check it fits before mixing it with the reel art."
+		},
+		{
+			"assetId": "6de2ca7c-b002-4108-b75c-8e2526acc740",
+			"file": "Logo.png",
+			"role": "logo",
+			"subject": "game-logo",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"purple",
+				"orange"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"lightning flash behind it"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "Horizontal Gates of Olympus wordmark in orange-gold lettering on a purple gem-shaped plaque with gold trim."
+		},
+		{
+			"assetId": "4f38c3d4-4d68-4244-8012-990b0aed86e7",
+			"file": "image (18).png",
+			"role": "key_art",
+			"subject": "grid-win-still",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"purple",
+				"gold",
+				"blue",
+				"yellow"
+			],
+			"can_do": [
+				"slow push-in"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [],
+			"description": "Still frame of a winning grid from SLOT_1.mp4: blue diamonds paying 120,00 and yellow hexagons paying 240,00 with a 2x orb, inside the gold frame on black.",
+			"notes": "A frame grab with black rounded corners; use SLOT_1.mp4 itself instead."
+		},
+		{
+			"assetId": "3f399b8c-5977-46d0-bbbc-8ef5af5a2e05",
+			"file": "image (18).png",
+			"role": "key_art",
+			"subject": "zeus-above-clouds",
+			"pose": "action",
+			"framing": "full_body",
+			"alpha": false,
+			"palette": [
+				"peach",
+				"gold",
+				"slate-blue",
+				"white"
+			],
+			"can_do": [
+				"slow push-in",
+				"clouds drift",
+				"lightning flickers from the bolt",
+				"sun flares"
+			],
+			"must_not": [
+				"add text or UI",
+				"change the face"
+			],
+			"use_in": [
+				"hook"
+			],
+			"description": "Vertical 1080 x 1920 painting of Zeus flying above a sea of clouds at sunrise, holding a crackling lightning bolt over his head.",
+			"notes": "Photographic/painted style unlike the game art; good as a 9:16 hook backdrop but the figure is small in frame."
+		},
+		{
+			"assetId": "b462251b-a43b-413d-8e7a-4fde28d064c1",
+			"file": "image_1789477150417202 1.png",
+			"role": "win_screen",
+			"subject": "win-plaque-1000-kr",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold"
+			],
+			"can_do": [
+				"scales in",
+				"gold glint sweeps",
+				"coins burst behind it"
+			],
+			"must_not": [
+				"change the amount text",
+				"use outside Danish krone campaigns"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Red plaque with a gold winged frame reading 1000,00 KR.",
+			"notes": "Amount and currency are baked into the art (Danish kroner); only usable where 1,000 kr is the offer or win shown."
+		},
+		{
+			"assetId": "ee564cf2-7036-4f16-bb53-39ef19a2dac0",
+			"file": "image_1790152840884678 1.png",
+			"role": "key_art",
+			"subject": "multiplier-grid-collage",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"gold",
+				"red",
+				"blue"
+			],
+			"can_do": [
+				"the orbs fly out of the grid",
+				"orbs pulse",
+				"scales in"
+			],
+			"must_not": [
+				"change the multiplier values",
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"hook",
+				"packshot",
+				"transition"
+			],
+			"description": "Composite: the stacked logo above a tilted 6x5 grid of crowns, chalices and gems with winged multiplier orbs (100x, 25x, 5x), and a big red 100X orb and a blue 25X orb bursting out of the frame.",
+			"notes": "The only art in the library that shows the multiplier orbs; they are baked in and can't be separated."
+		},
+		{
+			"assetId": "cc7ba0bd-c543-4530-87f5-7470084f0933",
+			"file": "image_1790684363536487 1.png",
+			"role": "background",
+			"subject": "colonnade-clouds",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"lavender",
+				"pink",
+				"cream"
+			],
+			"can_do": [
+				"slow push-in between the columns",
+				"clouds drift",
+				"sun rays sweep"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"hook",
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "A marble colonnade on both sides of a golden terrace above the clouds at sunset, with an open centre that leaves room for Zeus, the grid or the logo. 4018 x 1920, no text.",
+			"notes": "Not the game's own backdrop but painted to match its sunset look."
+		},
+		{
+			"assetId": "3238cae1-9662-4450-9ae7-b32b899c5318",
+			"file": "magnifics_upscale-precision-ThFOuDjjhqpbHeesvBoY-image_1790154017315481 1.png",
+			"role": "character",
+			"subject": "zeus-bolt-closeup",
+			"pose": "action",
+			"framing": "half_body",
+			"alpha": true,
+			"palette": [
+				"white",
+				"gold",
+				"purple",
+				"silver"
+			],
+			"can_do": [
+				"eyes flash blue",
+				"lightning crackles along the bolt",
+				"turns toward the camera"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack the viewer"
+			],
+			"use_in": [
+				"hook"
+			],
+			"description": "Half-body Zeus gripping a blue lightning bolt diagonally across his chest, eyes glowing blue, gold armour and belt over a white robe.",
+			"notes": "An upscaled image in a more detailed style than the reel art; 1080 x 1638 with a transparent background."
+		}
+	],
+	"motion": [
+		{
+			"motionFileId": "c89e1efd-4067-49c8-a622-f2b060879df6",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_1.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 886,
+			"fps": 60,
+			"duration": 20.293,
+			"segments": [
+				{
+					"start": 4.95,
+					"end": 9.7,
+					"quality": 3,
+					"events": {
+						"spin_start": 5.07,
+						"reel_stops": [
+							5.67,
+							5.8,
+							6.07,
+							6.13,
+							6.27,
+							6.33
+						],
+						"reels_stop": 6.33,
+						"still_grid": [
+							6.33,
+							6.53
+						]
+					},
+					"win": {
+						"start": 6.53,
+						"count_end": 8.55,
+						"amount": 300,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "After a bought bonus, four Zeus scatters land, pulse, and the WIN bar counts to €300 (3x the €100 bet) before 15 free spins are awarded. The grid sits empty for about a second before the drop because the spin follows the bonus purchase."
+				}
+			],
+			"cautions": [
+				"Stored as 886 x 1920 with a rotation flag; it plays as a 1920 x 886 phone landscape recording.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet and WIN bar along the bottom; the crop removes them.",
+				"The game's replay button sits over the logo at top right, so the crop leaves the logo out; add the logo from the library.",
+				"iOS status bar along the top edge.",
+				"A Buy Free Spins confirmation dialog shows 2.0 to 3.0 s (bought bonus, not for ads).",
+				"iOS Control Centre swipes down over the game at the very end (19.5 s onward)."
+			],
+			"crop": [
+				410,
+				0,
+				1100,
+				745
+			]
+		},
+		{
+			"motionFileId": "48d4d3a2-bc9e-49ba-a07f-1975bbcf4243",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_2.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 886,
+			"fps": 60,
+			"duration": 30.248,
+			"segments": [
+				{
+					"start": 4.1,
+					"end": 23.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 4.23,
+						"reel_stops": [
+							5.43,
+							5.57,
+							5.77,
+							5.97,
+							6.23,
+							6.7
+						],
+						"reels_stop": 6.7,
+						"still_grid": [
+							6.7,
+							6.77
+						]
+					},
+					"win": {
+						"start": 6.8,
+						"count_end": 18.7,
+						"amount": 500000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Free spin with a large total multiplier: two 500x orbs land at the bottom right and more orbs follow over several tumbles; €225 times the total multiplier hits the €500,000 max-win cap and the Sensational screen starts. The WIN bar reaches €500,000 at 18.7 s; the Sensational counter then runs on to €117,858,900, which must not be shown. The recording stutters 5.6 to 6.4 s."
+				}
+			],
+			"cautions": [
+				"Stored as 886 x 1920 with a rotation flag; it plays as a 1920 x 886 phone landscape recording.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet and WIN bar along the bottom; the crop removes them.",
+				"The game's replay button sits over the logo at top right, so the crop leaves the logo out; add the logo from the library.",
+				"iOS status bar along the top edge.",
+				"Opens inside a Sensational win screen (0 to 3.9 s).",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it."
+			],
+			"crop": [
+				410,
+				0,
+				1100,
+				745
+			]
+		},
+		{
+			"motionFileId": "6e36be3f-ac4c-4e76-a3ac-be16fd812331",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_3.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 886,
+			"fps": 59.94,
+			"duration": 42.938,
+			"segments": [
+				{
+					"start": 1.9,
+					"end": 10.5,
+					"quality": 5,
+					"events": {
+						"spin_start": 2.07,
+						"reel_stops": [
+							3.33,
+							3.47,
+							3.67,
+							3.8,
+							4.0,
+							4.1
+						],
+						"reels_stop": 4.1,
+						"still_grid": [
+							4.1,
+							4.33
+						]
+					},
+					"win": {
+						"start": 4.33,
+						"count_end": 7.5,
+						"amount": 10000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Six Zeus scatters land in the base game. They pulse, then the winged Sensational big-win screen counts up to €10,000 (100x the €100 bet, the six-scatter pay) and 15 free spins are awarded. The counter is tapped to its total at 7.5 s."
+				},
+				{
+					"start": 26.0,
+					"end": 34.5,
+					"quality": 4,
+					"events": {
+						"spin_start": 26.13,
+						"reel_stops": [
+							27.4,
+							27.53,
+							27.73,
+							27.93,
+							28.07,
+							28.13
+						],
+						"reels_stop": 28.13,
+						"still_grid": [
+							28.13,
+							28.47
+						]
+					},
+					"win": {
+						"start": 28.47,
+						"count_end": 31.3,
+						"amount": 10000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A free spin lands six scatters again: they pulse and the Sensational screen counts to €10,000, then 5 more free spins are added."
+				}
+			],
+			"cautions": [
+				"Stored as 886 x 1920 with a rotation flag; it plays as a 1920 x 886 phone landscape recording.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet and WIN bar along the bottom; the crop removes them.",
+				"The game's replay button sits over the logo at top right, so the crop leaves the logo out; add the logo from the library.",
+				"iOS status bar along the top edge.",
+				"iOS Control Centre swipes down over the game at the very end (42.0 s onward)."
+			],
+			"crop": [
+				410,
+				0,
+				1100,
+				745
+			]
+		},
+		{
+			"motionFileId": "58b512b5-bcc8-4226-887d-1460cc043279",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_4.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 886,
+			"fps": 59.94,
+			"duration": 30.248,
+			"segments": [
+				{
+					"start": 1.5,
+					"end": 29.3,
+					"quality": 3,
+					"events": {
+						"spin_start": 1.67,
+						"reel_stops": [
+							3.07,
+							3.2,
+							3.33,
+							3.47,
+							3.67,
+							3.8
+						],
+						"reels_stop": 3.8,
+						"still_grid": [
+							3.8,
+							3.87
+						]
+					},
+					"win": {
+						"start": 3.87,
+						"count_end": 22.5,
+						"amount": 500000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A base-game spin that tumbles for about 18 s: purple gems pay €120, then hexagons and more gems build the tumble win to €1,935 while 500x orbs drop in; the 1,000x total takes it to the €500,000 max-win cap. The WIN bar hits €500,000 at 22.4 s; the Sensational counter then runs on to €500,000,000, which must not be shown."
+				}
+			],
+			"cautions": [
+				"Stored as 886 x 1920 with a rotation flag; it plays as a 1920 x 886 phone landscape recording.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet and WIN bar along the bottom; the crop removes them.",
+				"The game's replay button sits over the logo at top right, so the crop leaves the logo out; add the logo from the library.",
+				"iOS status bar along the top edge.",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it.",
+				"iOS Control Centre swipes down over the game at the very end (29.5 s onward)."
+			],
+			"crop": [
+				410,
+				0,
+				1100,
+				745
+			]
+		},
+		{
+			"motionFileId": "2381fc8f-e7fd-4a74-8cab-3242c1b9580a",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_5.MP4",
+			"device": "mobile_portrait",
+			"width": 886,
+			"height": 1920,
+			"fps": 60,
+			"duration": 39.118,
+			"segments": [
+				{
+					"start": 1.1,
+					"end": 9.8,
+					"quality": 5,
+					"events": {
+						"spin_start": 1.27,
+						"reel_stops": [
+							2.6,
+							2.73,
+							2.87,
+							3.0,
+							3.2,
+							3.33
+						],
+						"reels_stop": 3.33,
+						"still_grid": [
+							3.33,
+							3.57
+						]
+					},
+					"win": {
+						"start": 3.57,
+						"count_end": 6.8,
+						"amount": 10000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Six Zeus scatters land in the base game. They pulse, then the winged Sensational big-win screen counts up to €10,000 (100x the €100 bet, the six-scatter pay) and 15 free spins are awarded."
+				},
+				{
+					"start": 24.1,
+					"end": 31.0,
+					"quality": 4,
+					"events": {
+						"spin_start": 24.3,
+						"reel_stops": [
+							25.63,
+							25.77,
+							25.9,
+							26.1,
+							26.23,
+							26.37
+						],
+						"reels_stop": 26.37,
+						"still_grid": [
+							26.37,
+							26.6
+						]
+					},
+					"win": {
+						"start": 26.63,
+						"count_end": 29.0,
+						"amount": 10000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A free spin lands six scatters again: they pulse and the Sensational screen counts to €10,000, then 5 more free spins are added."
+				}
+			],
+			"cautions": [
+				"Safari address bar (test1.pilot6.pragmaticplay.net) and iOS status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, the credit/bet bar and the WIN bar sit under the grid; the crop removes them.",
+				"The logo at the top is covered by the replay button and is outside the crop; add the logo from the library."
+			],
+			"crop": [
+				0,
+				440,
+				886,
+				650
+			]
+		},
+		{
+			"motionFileId": "46cf2705-a384-410e-8f80-2fc6d45ab67d",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_6.MP4",
+			"device": "mobile_portrait",
+			"width": 886,
+			"height": 1920,
+			"fps": 60,
+			"duration": 29.163,
+			"segments": [
+				{
+					"start": 3.5,
+					"end": 21.8,
+					"quality": 3,
+					"events": {
+						"spin_start": 3.7,
+						"reel_stops": [
+							5.1,
+							5.4,
+							5.5,
+							5.9,
+							6.07,
+							6.2
+						],
+						"reels_stop": 6.2,
+						"still_grid": [
+							6.2,
+							6.33
+						]
+					},
+					"win": {
+						"start": 6.37,
+						"count_end": 18.35,
+						"amount": 500000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Free spin with a large total multiplier: two 500x orbs land at the bottom right and more orbs follow over several tumbles; €225 times the total multiplier hits the €500,000 max-win cap and the Sensational screen starts. The WIN bar reaches €500,000 at 18.35 s; the Sensational counter then runs on to €117,858,900, which must not be shown."
+				}
+			],
+			"cautions": [
+				"Safari address bar (test1.pilot6.pragmaticplay.net) and iOS status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, the credit/bet bar and the WIN bar sit under the grid; the crop removes them.",
+				"The logo at the top is covered by the replay button and is outside the crop; add the logo from the library.",
+				"Opens inside a Sensational win screen (0 to 2.9 s).",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it."
+			],
+			"crop": [
+				0,
+				440,
+				886,
+				650
+			]
+		},
+		{
+			"motionFileId": "57c94fd9-82c5-49af-a940-c429d8f299e5",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_7.MP4",
+			"device": "mobile_portrait",
+			"width": 886,
+			"height": 1920,
+			"fps": 60,
+			"duration": 18.125,
+			"segments": [
+				{
+					"start": 2.3,
+					"end": 17.0,
+					"quality": 5,
+					"events": {
+						"spin_start": 2.47,
+						"reel_stops": [
+							3.77,
+							3.9,
+							4.07,
+							4.2,
+							4.33,
+							4.5
+						],
+						"reels_stop": 4.5,
+						"still_grid": [
+							4.5,
+							4.6
+						]
+					},
+					"win": {
+						"start": 4.6,
+						"count_end": 14.2,
+						"amount": 5150,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Twelve red crowns land and pay €5,000 (50x the €100 bet); a tumble adds €150 for €5,150, then the Superb! big-win screen with wings and a coin shower counts up to €5,150."
+				}
+			],
+			"cautions": [
+				"Safari address bar (test1.pilot6.pragmaticplay.net) and iOS status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, the credit/bet bar and the WIN bar sit under the grid; the crop removes them.",
+				"The logo at the top is covered by the replay button and is outside the crop; add the logo from the library."
+			],
+			"crop": [
+				0,
+				440,
+				886,
+				650
+			]
+		},
+		{
+			"motionFileId": "a28583d3-60b1-4dc6-8b33-eecd7da54cdd",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_8.MP4",
+			"device": "mobile_portrait",
+			"width": 886,
+			"height": 1920,
+			"fps": 60,
+			"duration": 16.875,
+			"segments": [
+				{
+					"start": 4.3,
+					"end": 8.9,
+					"quality": 3,
+					"events": {
+						"spin_start": 4.4,
+						"reel_stops": [
+							4.93,
+							5.13,
+							5.27,
+							5.4,
+							5.6,
+							5.73
+						],
+						"reels_stop": 5.73,
+						"still_grid": [
+							5.73,
+							5.87
+						]
+					},
+					"win": {
+						"start": 5.87,
+						"count_end": 7.95,
+						"amount": 300,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "After a bought bonus, four Zeus scatters land, pulse, and the WIN bar counts to €300 (3x the €100 bet) before 15 free spins are awarded."
+				}
+			],
+			"cautions": [
+				"Safari address bar (test1.pilot6.pragmaticplay.net) and iOS status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, the credit/bet bar and the WIN bar sit under the grid; the crop removes them.",
+				"The logo at the top is covered by the replay button and is outside the crop; add the logo from the library.",
+				"A Buy Free Spins confirmation dialog shows about 2.0 to 3.0 s (bought bonus, not for ads).",
+				"iOS Control Centre swipes down over the game at the very end (16.0 s onward)."
+			],
+			"crop": [
+				0,
+				440,
+				886,
+				650
+			]
+		},
+		{
+			"motionFileId": "4e505ff7-02ed-48fd-8dfa-978145f30d78",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_9.MP4",
+			"device": "mobile_portrait",
+			"width": 886,
+			"height": 1920,
+			"fps": 59.94,
+			"duration": 28.713,
+			"segments": [
+				{
+					"start": 1.3,
+					"end": 27.8,
+					"quality": 3,
+					"events": {
+						"spin_start": 1.4,
+						"reel_stops": [
+							2.73,
+							2.87,
+							3.0,
+							3.13,
+							3.27,
+							3.47
+						],
+						"reels_stop": 3.47,
+						"still_grid": [
+							3.47,
+							3.53
+						]
+					},
+					"win": {
+						"start": 3.53,
+						"count_end": 22.35,
+						"amount": 500000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A base-game spin that tumbles for about 18 s: purple gems pay €120, then hexagons and more gems build the tumble win to €1,935 while 500x orbs drop in; the 1,000x total takes it to the €500,000 max-win cap. The WIN bar hits €500,000 at 22.35 s; the Sensational counter then runs on to €500,000,000, which must not be shown."
+				}
+			],
+			"cautions": [
+				"Safari address bar (test1.pilot6.pragmaticplay.net) and iOS status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, the credit/bet bar and the WIN bar sit under the grid; the crop removes them.",
+				"The logo at the top is covered by the replay button and is outside the crop; add the logo from the library.",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it.",
+				"iOS Control Centre swipes down over the game at the very end (28.0 s onward)."
+			],
+			"crop": [
+				0,
+				440,
+				886,
+				650
+			]
+		},
+		{
+			"motionFileId": "27ce2665-08cc-46a3-95d0-46b5de62c1d7",
+			"file": "Gates of Olympus_Gameplay_886x1920_Recording_10.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 886,
+			"fps": 59.94,
+			"duration": 16.692,
+			"segments": [
+				{
+					"start": 2.7,
+					"end": 15.8,
+					"quality": 5,
+					"events": {
+						"spin_start": 2.87,
+						"reel_stops": [
+							4.2,
+							4.33,
+							4.47,
+							4.6,
+							4.73,
+							4.93
+						],
+						"reels_stop": 4.93,
+						"still_grid": [
+							4.93,
+							5.0
+						]
+					},
+					"win": {
+						"start": 5.0,
+						"count_end": 12.75,
+						"amount": 5150,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Twelve red crowns land and pay €5,000 (50x the €100 bet); a tumble adds €150 for €5,150, then the Superb! big-win screen with wings and a coin shower counts up to €5,150."
+				}
+			],
+			"cautions": [
+				"Stored as 886 x 1920 with a rotation flag; it plays as a 1920 x 886 phone landscape recording.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet and WIN bar along the bottom; the crop removes them.",
+				"The game's replay button sits over the logo at top right, so the crop leaves the logo out; add the logo from the library.",
+				"iOS status bar along the top edge.",
+				"iOS Control Centre swipes down over the game at the very end (16.0 s onward)."
+			],
+			"crop": [
+				410,
+				0,
+				1100,
+				745
+			]
+		},
+		{
+			"motionFileId": "a4d7662e-3b4c-492c-beed-5ac33781d2c5",
+			"file": "Gates of Olympus_Gameplay_1920x1080_Recording_11.mp4",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 39.933,
+			"segments": [
+				{
+					"start": 0.9,
+					"end": 29.9,
+					"quality": 3,
+					"events": {
+						"spin_start": 1.0,
+						"reel_stops": [
+							2.33,
+							2.5,
+							2.6,
+							2.73,
+							2.87,
+							3.07
+						],
+						"reels_stop": 3.07,
+						"still_grid": [
+							3.07,
+							3.13
+						]
+					},
+					"win": {
+						"start": 3.15,
+						"count_end": 21.7,
+						"amount": 500000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A base-game spin that tumbles for about 18 s: purple gems pay €120, then hexagons and more gems build the tumble win to €1,935 while 500x orbs drop in; the 1,000x total takes it to the €500,000 max-win cap. The WIN bar hits €500,000 at 21.7 s; the Sensational counter then runs on to €500,000,000, which must not be shown."
+				},
+				{
+					"start": 31.4,
+					"end": 39.9,
+					"quality": 2,
+					"events": {
+						"spin_start": 31.5,
+						"reel_stops": [
+							32.83,
+							32.97,
+							33.1,
+							33.3,
+							33.4,
+							33.53
+						],
+						"reels_stop": 33.53,
+						"still_grid": [
+							33.53,
+							33.63
+						]
+					},
+					"win": {
+						"start": 33.63,
+						"count_end": 37.4,
+						"amount": 90,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Ordinary spin: green gems pay €40, a tumble brings yellow hexagons for €90 in total. The new symbols drop through visible video corruption (white smears) 31 to 33 s."
+				}
+			],
+			"cautions": [
+				"Buy Free Spins / bet panel on the left and the credit, bet and WIN bar along the bottom; the crop removes most of it, but the spin button still overlaps the grid's bottom-right corner.",
+				"The game's replay button sits over the logo at top right.",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it.",
+				"Video decoding errors leave white and grey smears over the grid around 30 to 33 s."
+			],
+			"crop": [
+				280,
+				0,
+				1640,
+				920
+			]
+		},
+		{
+			"motionFileId": "d076656b-868b-4eb9-9c2c-f4efcd442d87",
+			"file": "Gates of Olympus_Gameplay_1920x1080_Recording_12.mp4",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 111.433,
+			"segments": [
+				{
+					"start": 3.4,
+					"end": 8.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 3.5,
+						"reel_stops": [
+							4.03,
+							4.17,
+							4.3,
+							4.43,
+							4.63,
+							4.77
+						],
+						"reels_stop": 4.77,
+						"still_grid": [
+							4.77,
+							4.83
+						]
+					},
+					"win": {
+						"start": 4.85,
+						"count_end": 6.9,
+						"amount": 30,
+						"bet": 10,
+						"unit": "currency"
+					},
+					"notes": "After a bought bonus at €10 bet, four scatters land, pulse and pay €30 before 15 free spins are awarded."
+				},
+				{
+					"start": 41.8,
+					"end": 56.3,
+					"quality": 4,
+					"events": {
+						"spin_start": 41.93,
+						"reel_stops": [
+							43.13,
+							43.27,
+							43.47,
+							43.67,
+							43.87,
+							43.93
+						],
+						"reels_stop": 43.93,
+						"still_grid": [
+							43.93,
+							44.07
+						]
+					},
+					"win": {
+						"start": 44.07,
+						"count_end": 55.0,
+						"amount": 402.5,
+						"bet": 10,
+						"unit": "currency"
+					},
+					"notes": "Free spin with a 19x total multiplier: red pentagons pay €10, blue diamonds €7.50, a 4x orb lands, and the €17.50 tumble win times the new 23x total gives the Mega! screen counting to €402.50 (40x the bet)."
+				},
+				{
+					"start": 68.9,
+					"end": 93.0,
+					"quality": 4,
+					"events": {
+						"spin_start": 69.03,
+						"reel_stops": [
+							70.33,
+							70.47,
+							70.6,
+							70.73,
+							70.87,
+							70.93
+						],
+						"reels_stop": 70.93,
+						"still_grid": [
+							70.93,
+							71.13
+						]
+					},
+					"win": {
+						"start": 71.13,
+						"count_end": 91.8,
+						"amount": 1635,
+						"bet": 10,
+						"unit": "currency"
+					},
+					"notes": "Free spin with a 23x total multiplier and a long tumble chain (green gems, hexagons, several 2x orbs) builds €54.50, which times the new 30x total gives the Sensational screen counting to €1,635 (163x the bet). The bonus ends at €2,145."
+				}
+			],
+			"cautions": [
+				"Buy Free Spins / bet panel on the left and the credit, bet and WIN bar along the bottom; the crop removes most of it, but the spin button still overlaps the grid's bottom-right corner.",
+				"The game's replay button sits over the logo at top right.",
+				"Free-spins layout: total multiplier and free-spins-left panels on the left of the grid.",
+				"Credit reads €0.00 throughout (demo account)."
+			],
+			"crop": [
+				280,
+				0,
+				1640,
+				920
+			]
+		},
+		{
+			"motionFileId": "c9a8877e-78bd-4445-ac14-e9af3aad4e39",
+			"file": "Gates of Olympus_Gameplay_1920x1080_Recording_13.mp4",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 85.9,
+			"segments": [
+				{
+					"start": 1.2,
+					"end": 10.4,
+					"quality": 5,
+					"events": {
+						"spin_start": 1.33,
+						"reel_stops": [
+							2.67,
+							2.8,
+							2.93,
+							3.07,
+							3.2,
+							3.33
+						],
+						"reels_stop": 3.33,
+						"still_grid": [
+							3.33,
+							3.67
+						]
+					},
+					"win": {
+						"start": 3.7,
+						"count_end": 9.15,
+						"amount": 10000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Six Zeus scatters land in the base game. They pulse, then the winged Sensational big-win screen counts up to €10,000 (100x the €100 bet, the six-scatter pay) and 15 free spins are awarded."
+				},
+				{
+					"start": 24.8,
+					"end": 33.4,
+					"quality": 4,
+					"events": {
+						"spin_start": 24.97,
+						"reel_stops": [
+							26.3,
+							26.43,
+							26.57,
+							26.7,
+							26.83,
+							26.97
+						],
+						"reels_stop": 26.97,
+						"still_grid": [
+							26.97,
+							27.3
+						]
+					},
+					"win": {
+						"start": 27.35,
+						"count_end": 32.1,
+						"amount": 10000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A free spin lands six scatters again: they pulse and the Sensational screen counts to €10,000, then 5 more free spins are added."
+				},
+				{
+					"start": 37.9,
+					"end": 57.0,
+					"quality": 4,
+					"events": {
+						"spin_start": 38.0,
+						"reel_stops": [
+							39.33,
+							39.47,
+							39.53,
+							39.73,
+							40.07,
+							40.2
+						],
+						"reels_stop": 40.2,
+						"still_grid": [
+							40.2,
+							40.33
+						]
+					},
+					"win": {
+						"start": 40.33,
+						"count_end": 56.4,
+						"amount": 450450,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Free spin: two 500x orbs crash in with lightning, tumbles follow, and €225 times the 2,002x total multiplier gives the Sensational screen counting to €450,450."
+				},
+				{
+					"start": 58.5,
+					"end": 77.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 58.6,
+						"reel_stops": [
+							59.87,
+							60.0,
+							60.13,
+							60.27,
+							60.47,
+							60.6
+						],
+						"reels_stop": 60.6,
+						"still_grid": [
+							60.6,
+							60.8
+						]
+					},
+					"win": {
+						"start": 60.8,
+						"count_end": 75.5,
+						"amount": 29450,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "The next free spin lands more 500x orbs and hits the 5,000x cap: MAX WIN shows and the Sensational screen counts the remaining €29,450 that takes the bonus to €500,000."
+				}
+			],
+			"cautions": [
+				"Buy Free Spins / bet panel on the left and the credit, bet and WIN bar along the bottom; the crop removes most of it, but the spin button still overlaps the grid's bottom-right corner.",
+				"The game's replay button sits over the logo at top right.",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it.",
+				"Lightning flashes white over the whole screen when the 500x orbs land."
+			],
+			"crop": [
+				280,
+				0,
+				1640,
+				920
+			]
+		},
+		{
+			"motionFileId": "b2866e5c-855c-4cb4-82d7-57f841946f57",
+			"file": "Gates of Olympus_Gameplay_1920x1080_Recording_14.mp4",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 20.567,
+			"segments": [
+				{
+					"start": 0.9,
+					"end": 13.0,
+					"quality": 5,
+					"events": {
+						"spin_start": 1.1,
+						"reel_stops": [
+							2.43,
+							2.57,
+							2.7,
+							2.83,
+							3.03,
+							3.2
+						],
+						"reels_stop": 3.2,
+						"still_grid": [
+							3.2,
+							3.23
+						]
+					},
+					"win": {
+						"start": 3.25,
+						"count_end": 11.55,
+						"amount": 5150,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Twelve red crowns land and pay €5,000 (50x the €100 bet); a tumble adds €150 for €5,150, then the Superb! big-win screen with wings and a coin shower counts up to €5,150."
+				}
+			],
+			"cautions": [
+				"Buy Free Spins / bet panel on the left and the credit, bet and WIN bar along the bottom; the crop removes most of it, but the spin button still overlaps the grid's bottom-right corner.",
+				"The game's replay button sits over the logo at top right."
+			],
+			"crop": [
+				280,
+				0,
+				1640,
+				920
+			]
+		},
+		{
+			"motionFileId": "31e47fb4-f7cd-496a-ae5e-f0f11277f047",
+			"file": "Gates of Olympus_Gameplay_1440x1920_Recording_15.MP4",
+			"device": "mobile_portrait",
+			"width": 1440,
+			"height": 1920,
+			"fps": 60,
+			"duration": 17.587,
+			"segments": [
+				{
+					"start": 2.8,
+					"end": 7.9,
+					"quality": 3,
+					"events": {
+						"spin_start": 2.9,
+						"reel_stops": [
+							3.97,
+							4.1,
+							4.3,
+							4.37,
+							4.57,
+							4.7
+						],
+						"reels_stop": 4.7,
+						"still_grid": [
+							4.7,
+							4.97
+						]
+					},
+					"win": {
+						"start": 4.97,
+						"count_end": 6.5,
+						"amount": 300,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "After a bought bonus, four Zeus scatters land, pulse, and the WIN bar counts to €300 (3x the €100 bet) before 15 free spins are awarded."
+				}
+			],
+			"cautions": [
+				"Safari address bar with the pilot server URL and two tabs (CGAPI-EMUL, Gates of Olympus) plus the iPad status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, credit/bet bar and WIN line under the grid; the crop removes them.",
+				"The replay button overlaps Zeus at top right inside the crop.",
+				"A Buy Free Spins dialog shows about 1.8 to 2.6 s (bought bonus, not for ads)."
+			],
+			"crop": [
+				180,
+				210,
+				1080,
+				875
+			]
+		},
+		{
+			"motionFileId": "6c70d9fc-55b0-4cf0-9e33-bc9c5361a3b2",
+			"file": "Gates of Olympus_Gameplay_1440x1920_Recording_16.MP4",
+			"device": "mobile_portrait",
+			"width": 1440,
+			"height": 1920,
+			"fps": 60,
+			"duration": 24.652,
+			"segments": [
+				{
+					"start": 1.2,
+					"end": 14.6,
+					"quality": 5,
+					"events": {
+						"spin_start": 1.33,
+						"reel_stops": [
+							2.77,
+							2.9,
+							3.03,
+							3.17,
+							3.3,
+							3.4
+						],
+						"reels_stop": 3.4,
+						"still_grid": [
+							3.4,
+							3.57
+						]
+					},
+					"win": {
+						"start": 3.6,
+						"count_end": 13.15,
+						"amount": 5150,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Twelve red crowns land and pay €5,000 (50x the €100 bet); a tumble adds €150 for €5,150, then the Superb! big-win screen with wings and a coin shower counts up to €5,150."
+				},
+				{
+					"start": 15.8,
+					"end": 21.8,
+					"quality": 2,
+					"events": {
+						"spin_start": 15.9,
+						"reel_stops": [
+							17.17,
+							17.3,
+							17.43,
+							17.63,
+							17.77,
+							17.9
+						],
+						"reels_stop": 17.9,
+						"still_grid": [
+							17.9,
+							18.03
+						]
+					},
+					"win": {
+						"start": 18.03,
+						"count_end": 18.85,
+						"amount": 25,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Ordinary spin: a small cluster of gems pays and a tumble takes the win to €25."
+				}
+			],
+			"cautions": [
+				"Safari address bar with the pilot server URL and two tabs (CGAPI-EMUL, Gates of Olympus) plus the iPad status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, credit/bet bar and WIN line under the grid; the crop removes them.",
+				"The replay button overlaps Zeus at top right inside the crop."
+			],
+			"crop": [
+				180,
+				210,
+				1080,
+				875
+			]
+		},
+		{
+			"motionFileId": "58219441-8231-48d4-8ca2-dc6636aa4816",
+			"file": "Gates of Olympus_Gameplay_1440x1920_Recording_17.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 1440,
+			"fps": 60,
+			"duration": 34.32,
+			"segments": [
+				{
+					"start": 1.0,
+					"end": 28.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 1.17,
+						"reel_stops": [
+							2.5,
+							2.63,
+							2.77,
+							2.9,
+							3.1,
+							3.2
+						],
+						"reels_stop": 3.2,
+						"still_grid": [
+							3.2,
+							3.37
+						]
+					},
+					"win": {
+						"start": 3.4,
+						"count_end": 21.8,
+						"amount": 500000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A base-game spin that tumbles for about 18 s: purple gems pay €120, then hexagons and more gems build the tumble win to €1,935 while 500x orbs drop in; the 1,000x total takes it to the €500,000 max-win cap. MAX WIN €500,000 shows at 21.8 s and the Sensational screen counts to €500,000 (22 to 27 s)."
+				}
+			],
+			"cautions": [
+				"Stored as 1440 x 1920 with a rotation flag; it plays as a 1920 x 1440 iPad landscape recording.",
+				"Safari address bar with the pilot server URL and two tabs (CGAPI-EMUL, Gates of Olympus) plus the iPad status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet/WIN bar at the bottom; the crop removes them. The replay button sits over the logo at top right.",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it."
+			],
+			"crop": [
+				290,
+				240,
+				1630,
+				960
+			]
+		},
+		{
+			"motionFileId": "5c20311e-4eac-41b8-aa85-7d8f7758ce44",
+			"file": "Gates of Olympus_Gameplay_1440x1920_Recording_18.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 1440,
+			"fps": 60,
+			"duration": 18.437,
+			"segments": [
+				{
+					"start": 2.6,
+					"end": 7.9,
+					"quality": 3,
+					"events": {
+						"spin_start": 2.73,
+						"reel_stops": [
+							3.93,
+							4.07,
+							4.27,
+							4.33,
+							4.53,
+							4.67
+						],
+						"reels_stop": 4.67,
+						"still_grid": [
+							4.67,
+							4.73
+						]
+					},
+					"win": {
+						"start": 4.75,
+						"count_end": 6.35,
+						"amount": 300,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "After a bought bonus, four Zeus scatters land, pulse, and the WIN bar counts to €300 (3x the €100 bet) before 15 free spins are awarded."
+				}
+			],
+			"cautions": [
+				"Stored as 1440 x 1920 with a rotation flag; it plays as a 1920 x 1440 iPad landscape recording.",
+				"Safari address bar with the pilot server URL and two tabs (CGAPI-EMUL, Gates of Olympus) plus the iPad status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet/WIN bar at the bottom; the crop removes them. The replay button sits over the logo at top right.",
+				"A Buy Free Spins dialog shows about 0.8 to 2.6 s (bought bonus, not for ads)."
+			],
+			"crop": [
+				290,
+				240,
+				1630,
+				960
+			]
+		},
+		{
+			"motionFileId": "970822d1-8873-4fbb-ac51-651cce7a7064",
+			"file": "Gates of Olympus_Gameplay_1440x1920_Recording_19.MP4",
+			"device": "mobile_portrait",
+			"width": 1440,
+			"height": 1920,
+			"fps": 60,
+			"duration": 35.603,
+			"segments": [
+				{
+					"start": 1.0,
+					"end": 27.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 1.17,
+						"reel_stops": [
+							2.5,
+							2.63,
+							2.77,
+							2.9,
+							3.03,
+							3.17
+						],
+						"reels_stop": 3.17,
+						"still_grid": [
+							3.17,
+							3.3
+						]
+					},
+					"win": {
+						"start": 3.3,
+						"count_end": 21.7,
+						"amount": 500000,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "A base-game spin that tumbles for about 18 s: purple gems pay €120, then hexagons and more gems build the tumble win to €1,935 while 500x orbs drop in; the 1,000x total takes it to the €500,000 max-win cap. MAX WIN €500,000 shows at 21.7 s and the Sensational screen counts to €500,000 (22 to 26 s)."
+				},
+				{
+					"start": 27.0,
+					"end": 32.0,
+					"quality": 2,
+					"events": {
+						"spin_start": 27.07,
+						"reel_stops": [
+							28.47,
+							28.6,
+							28.67,
+							28.8,
+							29.0,
+							29.13
+						],
+						"reels_stop": 29.13,
+						"still_grid": [
+							29.13,
+							29.27
+						]
+					},
+					"win": {
+						"start": 29.27,
+						"count_end": 29.9,
+						"amount": 50,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Ordinary spin: yellow hexagons pay €50, followed by a tumble with no further win."
+				}
+			],
+			"cautions": [
+				"Safari address bar with the pilot server URL and two tabs (CGAPI-EMUL, Gates of Olympus) plus the iPad status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels, credit/bet bar and WIN line under the grid; the crop removes them.",
+				"The replay button overlaps Zeus at top right inside the crop.",
+				"Pilot/demo server with forced outcomes: the €500,000 (5,000x) max win comes from 500x orbs landing together and the big-win counter overshoots to impossible figures. Don't present it as a typical result; check compliance before using it."
+			],
+			"crop": [
+				180,
+				210,
+				1080,
+				875
+			]
+		},
+		{
+			"motionFileId": "23fe1495-0f20-4a77-9533-843929ddf62d",
+			"file": "Gates of Olympus_Gameplay_1440x1920_Recording_22.MP4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 1440,
+			"fps": 60,
+			"duration": 24.087,
+			"segments": [
+				{
+					"start": 1.5,
+					"end": 13.9,
+					"quality": 5,
+					"events": {
+						"spin_start": 1.67,
+						"reel_stops": [
+							2.93,
+							3.07,
+							3.2,
+							3.33,
+							3.47,
+							3.6
+						],
+						"reels_stop": 3.6,
+						"still_grid": [
+							3.6,
+							3.8
+						]
+					},
+					"win": {
+						"start": 3.85,
+						"count_end": 12.2,
+						"amount": 5150,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Twelve red crowns land and pay €5,000 (50x the €100 bet); a tumble adds €150 for €5,150, then the Superb! big-win screen with wings and a coin shower counts up to €5,150."
+				},
+				{
+					"start": 17.9,
+					"end": 23.0,
+					"quality": 2,
+					"events": {
+						"spin_start": 18.0,
+						"reel_stops": [
+							19.27,
+							19.4,
+							19.53,
+							19.67,
+							19.8,
+							19.93
+						],
+						"reels_stop": 19.93,
+						"still_grid": [
+							19.93,
+							20.07
+						]
+					},
+					"win": {
+						"start": 20.07,
+						"count_end": 20.85,
+						"amount": 25,
+						"bet": 100,
+						"unit": "currency"
+					},
+					"notes": "Ordinary spin: a small gem win with a tumble takes the WIN bar to €25."
+				}
+			],
+			"cautions": [
+				"Stored as 1440 x 1920 with a rotation flag; it plays as a 1920 x 1440 iPad landscape recording.",
+				"Safari address bar with the pilot server URL and two tabs (CGAPI-EMUL, Gates of Olympus) plus the iPad status bar at the top; the crop removes them.",
+				"Buy Free Spins (€10,000) and Bet €125 double-chance panels on the left, credit/bet/WIN bar at the bottom; the crop removes them. The replay button sits over the logo at top right."
+			],
+			"crop": [
+				290,
+				240,
+				1630,
+				960
+			]
+		},
+		{
+			"motionFileId": "10e4da94-f59f-4f76-a786-be4bc96cdb74",
+			"file": "SLOT_1.mp4",
+			"device": "desktop",
+			"width": 2528,
+			"height": 1696,
+			"fps": 30,
+			"duration": 7.3,
+			"segments": [
+				{
+					"start": 2.5,
+					"end": 7.3,
+					"quality": 3,
+					"events": {
+						"spin_start": 2.67,
+						"reel_stops": [
+							3.4,
+							3.6,
+							3.6,
+							3.8,
+							3.93,
+							4.07
+						],
+						"reels_stop": 4.07,
+						"still_grid": [
+							4.07,
+							4.13
+						]
+					},
+					"win": {
+						"start": 4.13,
+						"count_end": 4.2,
+						"amount": 360,
+						"bet": 480,
+						"unit": "currency"
+					},
+					"notes": "Clean grid-only capture. Nine blue diamonds pay 120,00 and eight yellow hexagons 240,00 at once, with a 2x orb sitting on the grid; the gems explode and the grid refills by 7.0 s. There is no win counter: the amounts appear on the grid. The bet isn't shown; 480 is inferred from the paytable (8 to 9 blue gems pay 0.25x, yellow 0.5x)."
+				}
+			],
+			"cautions": [
+				"Grid and frame only: no logo, UI, balance or currency symbol; add the logo from the library.",
+				"Black rounded corners outside the gold frame.",
+				"The clip starts mid-drop of an earlier spin (0 to 1.1 s) and ends before the 2x multiplier is applied."
+			],
+			"crop": [
+				0,
+				0,
+				2528,
+				1696
+			]
+		}
+	],
+	"gaps": [
+		{
+			"item": "Win screen pieces",
+			"level": "required",
+			"note": "No big-win emblem, Mega/Superb/Sensational lettering or coin PNGs; the only win art is a fixed '1000,00 KR' plaque. The recorded win screens can stand in for the pilot, but separate pieces let the win module be rebuilt for each market."
+		},
+		{
+			"item": "Multiplier orb cut-outs",
+			"level": "required",
+			"note": "The winged multiplier orbs (2x to 500x) are the game's signature, but they exist only baked into one collage. Transparent PNGs of the main values (2x, 5x, 10x, 25x, 100x, 500x) are needed for hooks and win modules."
+		},
+		{
+			"item": "Realistic big-win footage",
+			"level": "recommended",
+			"note": "The biggest recorded wins come from a pilot server with forced outcomes: €500,000 max wins from stacked 500x orbs and win counters that overshoot to €117,858,900 and €500,000,000. Clean recordings of a plausible 100x to 1,000x free-spins win would be safer to use."
+		},
+		{
+			"item": "Footage without overlays",
+			"level": "recommended",
+			"note": "Every recording shows the replay button over the logo and the buy/ante panels; the phone and iPad captures also carry iOS and Safari chrome. A clean capture with the UI hidden would allow wider crops that keep the logo."
+		},
+		{
+			"item": "Large scatter art",
+			"level": "recommended",
+			"note": "The static scatter tile is only 364 px; a 1000 px or larger scatter PNG would work for hooks and win modules."
+		},
+		{
+			"item": "Game number font",
+			"level": "recommended",
+			"note": "Lets the win counter use the game's own figures instead of the brand font."
+		},
+		{
+			"item": "Provider brand guide",
+			"level": "recommended",
+			"note": "None uploaded. Add Pragmatic Play's guide if there is one, or note that there isn't."
+		}
+	]
+}

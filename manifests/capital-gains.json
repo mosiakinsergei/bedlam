@@ -1,0 +1,1603 @@
+{
+	"schema": 1,
+	"game": {
+		"slug": "capital-gains",
+		"description": "AGS slot about money and bank vaults, branded with the Money Charge Jackpots (or Money Charge Bonus) lockup. Diamond, gold bars, cash stacks, gold coins and a money bag are the high symbols, a gold dollar sign, cent sign and A K Q J the low ones, with a red WILD and a gold Cash Vault door as the scatter. Green money symbols carry cash values or Mini/Minor/Major/Grand labels. The look is bright casino green with gold lettering, piles of bank notes and blue lightning; free spins switch to a red background. There are no characters.",
+		"theme": [
+			"money",
+			"bank-vault",
+			"cash",
+			"jackpot"
+		],
+		"mechanic": "5 reels x 3 rows with line pays (line count not confirmed), plus a Money Charge hold-and-respin bonus",
+		"features": [
+			"Six or more money symbols trigger the Money Charge bonus: symbols stick and respins reset when new ones land",
+			"Money symbols show cash values or the Mini, Minor, Major and Grand jackpots",
+			"Filling all 15 positions awards the Grand jackpot",
+			"Three Cash Vault scatters pay a small scatter win and open a pick between two vaults",
+			"A vault awards either free spins with added wilds (red background) or the Money Charge bonus",
+			"Free spins can award extra free spins"
+		],
+		"default_treatment": "floating-frame",
+		"win_style": {
+			"font": "brand",
+			"gradient": [
+				"#FFF8D6",
+				"#FFE066",
+				"#F2B91F",
+				"#C98A00"
+			],
+			"stroke": "#0B3D1E",
+			"glow": "#5CFF8A80"
+		}
+	},
+	"assets": [
+		{
+			"assetId": "51a17064-a553-4a8d-bc15-656f63702bff",
+			"file": "capitalGains LOGO High res.png",
+			"role": "logo",
+			"subject": "game-logo",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"red",
+				"green"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "Stacked Capital Gains wordmark: chunky gold letters on a dark red banner shape with a gold laurel under GAINS. Transparent background, 1080 x 678."
+		},
+		{
+			"assetId": "0b792696-35c6-4bd9-b1db-1d6a8959e1d3",
+			"file": "capital_gains_2155X740.png",
+			"role": "logo",
+			"subject": "logo-banner-jackpots",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold",
+				"purple"
+			],
+			"can_do": [
+				"slow push-in",
+				"money flutters"
+			],
+			"must_not": [
+				"crop off the logo",
+				"place copy over the logo"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Wide banner: the Capital Gains logo over the Money Charge Jackpots lockup, with flying bank notes and lightning on a green background. 2155 x 740, no transparency.",
+			"notes": "Fits 1.91:1 and wider end cards; too wide for 9:16 without heavy letterboxing."
+		},
+		{
+			"assetId": "a1a82d2c-4894-47e8-9b51-16bf90b4c850",
+			"file": "capitalGains_681x350.png",
+			"role": "logo",
+			"subject": "logo-banner-cash",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold",
+				"red"
+			],
+			"can_do": [
+				"slow push-in"
+			],
+			"must_not": [
+				"crop off the logo",
+				"place copy over the logo"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "The Capital Gains logo framed by stacks of green bank notes on a dark green background. 681 x 350, no transparency.",
+			"notes": "Small; use the high-res transparent logo where possible."
+		},
+		{
+			"assetId": "5f684eab-d5e6-4f93-86bc-40e16266b79e",
+			"file": "capitalGains_480x320.png",
+			"role": "logo",
+			"subject": "logo-tile-480",
+			"alpha": false,
+			"palette": [
+				"dark-green",
+				"gold",
+				"red"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The Capital Gains logo centred on dark green with a few bank notes in the lower corners. 480 x 320, no transparency.",
+			"notes": "Lobby tile; too small for ads."
+		},
+		{
+			"assetId": "58af81ae-3e81-4031-951a-9be6557cf6bc",
+			"file": "CapitalGains_PlayliveStatic_594x192.png",
+			"role": "logo",
+			"subject": "logo-strip-playlive",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold",
+				"red"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Thin banner: the Capital Gains logo between piles of bank notes on green. 594 x 192; the file has an alpha channel but is fully opaque.",
+			"notes": "Made for an operator lobby (PlayLive); too small for ads."
+		},
+		{
+			"assetId": "59b8144b-6c34-4b19-85a0-e4337b7ac70c",
+			"file": "CalpitalGains_800x800_WebBanner.gif",
+			"role": "key_art",
+			"subject": "web-banner-animated",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"green",
+				"red"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Animated 600 x 600 GIF (27 frames): the Capital Gains logo in a gold ring over a heap of bank notes on green, with notes fluttering.",
+			"notes": "GIF colours and 600 px size are too low for ads; the high-res logo and background_1024x1024 cover the same look. The filename says 800x800 but the file is 600 x 600."
+		},
+		{
+			"assetId": "ce0ffaa7-07f6-422b-b650-91e5e1495e47",
+			"file": "background_1024x1024.png",
+			"role": "background",
+			"subject": "vault-porthole",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"green",
+				"orange"
+			],
+			"can_do": [
+				"slow push-in",
+				"bank notes drift down",
+				"gold rim glints"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"hook"
+			],
+			"description": "A gold vault-door porthole with studded rim, opening onto a dark green centre with a pile of bank notes at the bottom. Square 1024 x 1024; no UI or text. Natural frame for the logo or a win amount.",
+			"notes": "Square only; at 1024 px it will soften if pushed in hard on a 1080 x 1920 canvas."
+		},
+		{
+			"assetId": "1b0143c8-8ffb-4e52-a1f9-b24870a9ac7a",
+			"file": "CG Background.png",
+			"role": "background",
+			"subject": "green-gradient",
+			"alpha": false,
+			"palette": [
+				"green",
+				"dark-green"
+			],
+			"can_do": [
+				"slow light sweep"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"gameplay_overlay",
+				"packshot"
+			],
+			"description": "Plain green vertical gradient, dark at the edges, the base game's backdrop colour. 1068 x 1293, no texture or UI.",
+			"notes": "Not much on its own; use it behind the floating reel frame or as a clean field for copy."
+		},
+		{
+			"assetId": "a5f51907-b8f3-42bc-96a2-b723bc9ed37b",
+			"file": "h1.png",
+			"role": "symbol",
+			"subject": "diamond",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"ice-blue",
+				"white"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"sparkle glints across the facets",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Highest-paying symbol (by order of the files): a large cut diamond on a red tile with a thin gold border.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "f91bc709-a71e-421f-ae91-8493e2d07997",
+			"file": "h2.png",
+			"role": "symbol",
+			"subject": "gold-bars",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"royal-blue"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"shine sweeps along the bars",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Stacked gold bullion bars stamped FINE GOLD on a blue tile.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "c148cf6c-a9d4-470f-9092-96798faad499",
+			"file": "h3.png",
+			"role": "symbol",
+			"subject": "cash-stacks",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"purple"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"notes riffle",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Two banded stacks of green bank notes on a purple tile.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "f9e0b0d8-736d-4763-8e4b-480f3204165d",
+			"file": "h4.png",
+			"role": "symbol",
+			"subject": "gold-coins",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"dark-green"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"top coin spins",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "A stack of gold dollar coins with one large coin standing in front, on a dark green tile.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "9597508f-c594-4837-bd41-6c32acfdfefa",
+			"file": "h5.png",
+			"role": "symbol",
+			"subject": "money-bag",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"green",
+				"red"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"bag bounces",
+				"notes poke out"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Gold money bag with a dollar sign, tied with red cord and stuffed with bank notes; no tile, transparent background."
+		},
+		{
+			"assetId": "980b8b86-036c-44b8-9241-dc343dbc19f4",
+			"file": "l1.png",
+			"role": "symbol",
+			"subject": "dollar-sign",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"orange"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying gold dollar sign with an orange outline; transparent background."
+		},
+		{
+			"assetId": "9f4cfaf9-27c2-48e4-b41e-4c4016bc99cc",
+			"file": "l2.png",
+			"role": "symbol",
+			"subject": "cent-sign",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"copper",
+				"orange"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying copper cent sign; transparent background."
+		},
+		{
+			"assetId": "73517b5d-2e77-4735-a507-cf8d7c34bd53",
+			"file": "l3.png",
+			"role": "symbol",
+			"subject": "ace",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"white"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying red A royal with a white outline; transparent background."
+		},
+		{
+			"assetId": "1b841b58-c0b5-4a3c-8eb6-d8c11d1b1ce0",
+			"file": "l4.png",
+			"role": "symbol",
+			"subject": "king",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"white"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying blue K royal with a white outline; transparent background."
+		},
+		{
+			"assetId": "2366d78b-b2d9-40c4-8a75-e4bca627ae7a",
+			"file": "l5.png",
+			"role": "symbol",
+			"subject": "queen",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"white"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying gold Q royal with a white outline; transparent background."
+		},
+		{
+			"assetId": "1159228d-d87c-437c-bf85-029a0d34ca7b",
+			"file": "l6.png",
+			"role": "symbol",
+			"subject": "jack",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"white"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying green J royal with a white outline; transparent background."
+		},
+		{
+			"assetId": "933b0cdb-01ac-47a8-9858-8c69c1e80443",
+			"file": "w.png",
+			"role": "symbol",
+			"subject": "wild",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold",
+				"cream"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"letters flash"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "WILD in cream and gold lettering on a red tile with a gold border. In the Cash Vault free spins extra wilds are added to the reels.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "32ffc666-fd1a-42ce-baec-1916f4920b6a",
+			"file": "bn.png",
+			"role": "symbol",
+			"subject": "cash-vault-scatter",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"red"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"vault wheel spins",
+				"door swings open",
+				"light bursts from the vault"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook",
+				"packshot",
+				"transition"
+			],
+			"description": "The Cash Vault scatter: a round gold vault door with a spoked handle wheel, on a red tile. Three trigger the vault pick (free spins or the Money Charge bonus).",
+			"notes": "Framed tile; the vault door spinning open is a natural transition into the bonus."
+		},
+		{
+			"assetId": "52fd501d-ef3c-4ca6-913f-18c082d8dcfb",
+			"file": "CapitalGains_CashVault_TwoVaultOptions_Landscape.png",
+			"role": "key_art",
+			"subject": "vault-pick-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the vault pick: SELECT A VAULT over two gold vault doors.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "99f060aa-5860-419f-9cd1-89fd3f582e63",
+			"file": "CapitalGains_CashVault_FS_Landscape.png",
+			"role": "key_art",
+			"subject": "vault-pick-free-spins-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the vault pick with the right vault opened on a free spins award (number of free spins and added wilds).",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "b130bb34-fdce-4c2f-8afe-dc09a04293e1",
+			"file": "CapitalGains_CashVault_MC_Landscape.png",
+			"role": "key_art",
+			"subject": "vault-pick-money-charge-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the vault pick with the right vault opened on the Money Charge Bonus.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "b8017d10-af40-4f34-abc5-c1cc4d2d7fbe",
+			"file": "CapitalGains_CashVault_FS_EntrancePrompt_Landscape.png",
+			"role": "key_art",
+			"subject": "free-spins-awarded-landscape",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the red FREE SPINS AWARDED prompt over the reels.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "d9d894e5-1edf-4ef8-a31a-46cf743647aa",
+			"file": "CapitalGains_CashVault_ExtraFS_Landscape.png",
+			"role": "key_art",
+			"subject": "extra-free-spins-landscape",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the EXTRA FREE SPINS WON prompt during free spins, on the red free-spins background.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "0edc9551-20f0-4a72-ac77-32601843442c",
+			"file": "CapitalGains_CashVault_FS_SummaryPrompt_Landscape.png",
+			"role": "key_art",
+			"subject": "free-spins-summary-landscape",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the free spins CONGRATULATIONS ... CREDITS WON summary.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "f89bee7d-59d5-4f41-bd60-48bbb46e140a",
+			"file": "CapitalGains_CashVault_MC_EntrancePrompt_Landscape.png",
+			"role": "key_art",
+			"subject": "vault-money-charge-prompt-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the MONEY CHARGE FEATURE start prompt after the vault pick, with the collect meter at 0.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "2fe4027b-6cce-4f79-a8f9-57cdb705feea",
+			"file": "CapitalGains_CashVault_MC_SummuryPrompt_Landscape.png",
+			"role": "key_art",
+			"subject": "vault-money-charge-summary-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the Money Charge CONGRATULATIONS ... CREDITS WON summary after a vault-triggered bonus (over a million credits).",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "4618030c-1d0a-4c18-96c0-e1fa337da0bc",
+			"file": "CapitalGains_CashVault_MC_WinValues_Landscape.png",
+			"role": "key_art",
+			"subject": "money-charge-winner-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of a full Money Charge board with the WINNER panel showing just over $10,000 (the Grand).",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only. Shows how a Grand board looks; the recorded videos show the same moment in motion."
+		},
+		{
+			"assetId": "fbef0747-bffc-4572-a7af-c86169b069a7",
+			"file": "CapitalGains_MC_EntrancePrompt_Landscape.png",
+			"role": "key_art",
+			"subject": "money-charge-prompt-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the MONEY CHARGE FEATURE prompt triggered from the base game, with 7 symbols collected.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "0b12932a-ad20-42fa-bb53-0712269b4250",
+			"file": "CapitalGains_MC_Mini_Minor_Major_Grand_Landscape.png",
+			"role": "key_art",
+			"subject": "money-charge-jackpot-symbols-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of a Money Charge board with Mini, Minor, Major and Grand jackpot symbols among the cash values.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "cfca1dce-749d-4d71-b404-cdfdfce6d656",
+			"file": "CapitalGains_MC_SummaryPrompt_Landscape.png",
+			"role": "key_art",
+			"subject": "money-charge-summary-landscape",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the Money Charge result: CONGRATULATIONS ... CREDITS WON in landscape, the WINNER panel in portrait.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "494ff494-ad7c-4afb-bc9b-f40d79f60415",
+			"file": "CapitalGains_CashVault_TwoVaultOptions_Portrait.png",
+			"role": "key_art",
+			"subject": "vault-pick-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the vault pick: SELECT A VAULT over two gold vault doors.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "7a112eba-a1a8-4be1-86ae-37ac4f5ddc29",
+			"file": "CapitalGains_CashVault_FS_Portrait.png",
+			"role": "key_art",
+			"subject": "vault-pick-free-spins-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the vault pick with the right vault opened on a free spins award (number of free spins and added wilds).",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "249797ac-36b9-402d-9227-c67cd8a8d40a",
+			"file": "CapitalGains_CashVault_MC_Portrait.png",
+			"role": "key_art",
+			"subject": "vault-pick-money-charge-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the vault pick with the right vault opened on the Money Charge Bonus.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "42432e70-1ed7-40bf-a0b9-1e980ce3463b",
+			"file": "CapitalGains_CashVault_FS_EntrancePrompt_Portrait.png",
+			"role": "key_art",
+			"subject": "free-spins-awarded-portrait",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the red FREE SPINS AWARDED prompt over the reels.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "d459a892-912a-4ae8-b567-4951e462b9e4",
+			"file": "CapitalGains_CashVault_ExtraFS_Portrait.png",
+			"role": "key_art",
+			"subject": "extra-free-spins-portrait",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the EXTRA FREE SPINS WON prompt during free spins, on the red free-spins background.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "a873b18d-3879-42e5-861d-5e37a288c692",
+			"file": "CapitalGains_CashVault_FS_SummaryPrompt_Portrait.png",
+			"role": "key_art",
+			"subject": "free-spins-summary-portrait",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the free spins CONGRATULATIONS ... CREDITS WON summary.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "6d632afd-0b1a-4f58-a4a9-e1c09f684135",
+			"file": "CapitalGains_CashVault_MC_EntrancePrompt_Portrait.png",
+			"role": "key_art",
+			"subject": "vault-money-charge-prompt-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the MONEY CHARGE FEATURE start prompt after the vault pick, with the collect meter at 0.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "218a397d-0ef3-4813-8296-c8e1f920d52e",
+			"file": "CapitalGains_CashVault_MC_SummuryPrompt_Portrait.png",
+			"role": "key_art",
+			"subject": "vault-money-charge-summary-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the Money Charge CONGRATULATIONS ... CREDITS WON summary after a vault-triggered bonus (over a million credits).",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "7e7dd1dd-8c1f-438f-b976-452939f017be",
+			"file": "CapitalGains_CashVault_MC_WinValues_Portrait.png",
+			"role": "key_art",
+			"subject": "money-charge-winner-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of a full Money Charge board with the WINNER panel showing just over $10,000 (the Grand).",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only. Shows how a Grand board looks; the recorded videos show the same moment in motion."
+		},
+		{
+			"assetId": "ee0704e0-a777-4a2f-a930-77afeafb0ec2",
+			"file": "CapitalGains_MC_EntrancePrompt_Portrait.png",
+			"role": "key_art",
+			"subject": "money-charge-prompt-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the MONEY CHARGE FEATURE prompt triggered from the base game, with 7 symbols collected.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "76a4cc6b-9c69-41bc-afec-def00e02dd5c",
+			"file": "CapitalGains_MC_Mini_Minor_Major_Grand_Portrait.png",
+			"role": "key_art",
+			"subject": "money-charge-jackpot-symbols-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of a Money Charge board with Mini, Minor, Major and Grand jackpot symbols among the cash values.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "f43c730e-7787-4ce3-9574-3e6e30cf0daf",
+			"file": "CapitalGains_MC_SummaryPrompt_Portrait.png",
+			"role": "key_art",
+			"subject": "money-charge-summary-portrait",
+			"alpha": false,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the Money Charge result: CONGRATULATIONS ... CREDITS WON in landscape, the WINNER panel in portrait.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "133aa5dc-6585-4add-bd54-d6233cf5fb81",
+			"file": "CapitalGains_CashVault_DuringFS_Landscape.png",
+			"role": "key_art",
+			"subject": "free-spins-landscape",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape screenshot of the Cash Vault free spins: red background, extra wilds on the reels.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		},
+		{
+			"assetId": "08e8600e-824a-40de-9ee0-faec6fc5233f",
+			"file": "CapitalGains_CashVault_FS_duringFS_Portrait.png",
+			"role": "key_art",
+			"subject": "free-spins-portrait",
+			"alpha": false,
+			"palette": [
+				"red",
+				"gold",
+				"green"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait screenshot of the Cash Vault free spins: red background, extra wilds on the reels.",
+			"notes": "Screenshot with the game's UI, credits and demo balance; reference only."
+		}
+	],
+	"motion": [
+		{
+			"motionFileId": "709d1b72-64c5-454e-a858-b00bcdeb91eb",
+			"file": "CapGains_DK_1080x1920.mp4",
+			"device": "mobile_portrait",
+			"width": 1080,
+			"height": 1920,
+			"fps": 30,
+			"duration": 20.033,
+			"segments": [
+				{
+					"start": 3.2,
+					"end": 8.9,
+					"quality": 3,
+					"events": {
+						"spin_start": 3.3,
+						"reel_stops": [
+							4.3,
+							4.6,
+							5.1,
+							5.8,
+							6.6
+						],
+						"reels_stop": 6.6,
+						"still_grid": [
+							6.6,
+							6.7
+						]
+					},
+					"win": {
+						"start": 6.7,
+						"count_end": 8.8,
+						"amount": 230,
+						"bet": 100,
+						"unit": "coins"
+					},
+					"notes": "Three Cash Vault scatters land on reels 2, 3 and 4; the screen dims to the vaults, they flash, and the WIN box shows 230 credits (Scatter Wins Bonus) before the vault pick. The scatter award is small; the moment is the trigger, not the amount."
+				},
+				{
+					"start": 14.0,
+					"end": 17.75,
+					"quality": 3,
+					"events": {
+						"spin_start": 14.2,
+						"reel_stops": [
+							14.6
+						],
+						"reels_stop": 14.6,
+						"still_grid": [
+							14.6,
+							15.0
+						]
+					},
+					"win": {
+						"start": 15.4,
+						"count_end": 17.6,
+						"amount": 10139,
+						"bet": 1,
+						"unit": "currency"
+					},
+					"notes": "Money Charge bonus: a respin lands a second money symbol, then the edit jumps straight to the finished board (15 symbols, Grand won) and the WINNER panel counts from $10,124 to $10,139. There is a visible cut at 15.2 s. The Grand jackpot is $10,000 at this bet."
+				}
+			],
+			"cautions": [
+				"Edited demo for DK (likely DraftKings): opens on a logo card (0 to 3.0 s), has an orange money-pile border around the game, and ends on MEGA WIN with a PLAY NOW button (from 17.8 s). Use only the cropped game area between 3.2 and 17.7 s; check with the client before using it for another operator.",
+				"Total bet, balance and credits bar under the reels shows demo amounts; crop it.",
+				"The bonus has an edit jump from 2 symbols collected to a full board at about 15.2 s.",
+				"A small clock in the game's top-left corner; the crop leaves it out."
+			],
+			"crop": [
+				40,
+				200,
+				1000,
+				1420
+			]
+		},
+		{
+			"motionFileId": "942bd763-361f-430e-bd0f-8cd6e47fae62",
+			"file": "CapGains_DK_1920x1080.mp4",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 20.033,
+			"segments": [
+				{
+					"start": 3.2,
+					"end": 8.9,
+					"quality": 3,
+					"events": {
+						"spin_start": 3.3,
+						"reel_stops": [
+							4.3,
+							4.6,
+							5.1,
+							5.8,
+							6.6
+						],
+						"reels_stop": 6.6,
+						"still_grid": [
+							6.6,
+							6.7
+						]
+					},
+					"win": {
+						"start": 6.7,
+						"count_end": 8.8,
+						"amount": 230,
+						"bet": 100,
+						"unit": "coins"
+					},
+					"notes": "Three Cash Vault scatters land on reels 2, 3 and 4; the screen dims to the vaults, they flash, and the WIN box shows 230 credits (Scatter Wins Bonus) before the vault pick. The scatter award is small; the moment is the trigger, not the amount."
+				},
+				{
+					"start": 14.4,
+					"end": 17.95,
+					"quality": 3,
+					"events": {
+						"spin_start": 14.6,
+						"reel_stops": [
+							15.0
+						],
+						"reels_stop": 15.0,
+						"still_grid": [
+							15.0,
+							15.4
+						]
+					},
+					"win": {
+						"start": 15.6,
+						"count_end": 17.6,
+						"amount": 10033,
+						"bet": 1,
+						"unit": "currency"
+					},
+					"notes": "Money Charge bonus: a respin lands a second money symbol, then the edit jumps straight to the finished board (15 symbols, Grand won) and the WINNER panel counts from $10,026 to $10,033. There is a visible cut at 15.5 s. The Grand jackpot is $10,000 at this bet."
+				}
+			],
+			"cautions": [
+				"Edited demo for DK (likely DraftKings): opens on a logo card (0 to 3.0 s), the game sits inside an orange vault-door border with bank-note piles in the corners, and it ends on MEGA WIN with a PLAY NOW button (from 18.0 s). Check before using for another operator.",
+				"Left panel shows total bet, balance and credits, and the bottom bar has bet, autoplay, max bet and denomination buttons; the crop keeps only the reels and logo.",
+				"The crop leaves out the Money Charge Jackpots meters on the left.",
+				"The bonus has an edit jump from 2 symbols collected to a full board at about 15.5 s."
+			],
+			"crop": [
+				780,
+				100,
+				940,
+				760
+			]
+		},
+		{
+			"motionFileId": "e2d52f0f-c76a-4dfd-80f4-12d703e1e7ca",
+			"file": "CapGains100kWin_Demo.mp4",
+			"device": "mobile_portrait",
+			"width": 1080,
+			"height": 1920,
+			"fps": 30,
+			"duration": 65.0,
+			"segments": [
+				{
+					"start": 4.8,
+					"end": 8.6,
+					"quality": 3,
+					"events": {
+						"spin_start": 4.9,
+						"reel_stops": [
+							5.0,
+							5.0,
+							5.6,
+							5.9,
+							6.2
+						],
+						"reels_stop": 6.2,
+						"still_grid": [
+							6.2,
+							8.6
+						]
+					},
+					"notes": "Trigger spin: two 100s land on reels 1 and 2, then 300s, a MINI and 200s land on reels 3 to 5 for six money symbols, which sets off the Money Charge bonus (lightning across the screen from about 8.7 s). No win amount; usable as a build-up shot."
+				},
+				{
+					"start": 18.0,
+					"end": 33.4,
+					"quality": 5,
+					"events": {
+						"spin_start": 18.0,
+						"reel_stops": [
+							18.7
+						],
+						"reels_stop": 18.7,
+						"still_grid": [
+							18.7,
+							19.4
+						]
+					},
+					"win": {
+						"start": 20.2,
+						"count_end": 32.8,
+						"amount": 100420,
+						"bet": 10,
+						"unit": "currency"
+					},
+					"notes": "The last respin of the Money Charge bonus lands the GRAND symbol in the 15th position, filling the board. After a fade (19.5 to 20.1 s) the WINNER panel tallies each coin; the $100,000 Grand drops in at about 24.0 s ($160 to $100,160) and the total ends at $100,420 on a $10 bet. Best window: about 18.4 to 24.4 s, which shows the board filling and the Grand landing."
+				}
+			],
+			"cautions": [
+				"Opens on a logo card and a lightning transition (0 to 3.5 s); start after 3.6 s.",
+				"Total bet, balance, bet and credits bar under the reels shows demo amounts; crop it.",
+				"A phone clock in the top-left corner; the crop leaves it out.",
+				"The WINNER count is slow (about 12 s for the full tally), so pick the window around the Grand landing at 24.0 s.",
+				"After the bonus (34 to 65 s) the base game counts up 1,004,200 credits with fireworks over the bet bar; not segmented."
+			],
+			"crop": [
+				0,
+				100,
+				1080,
+				1600
+			]
+		},
+		{
+			"motionFileId": "336bc011-2fad-47d8-8f9a-bda8d08c001c",
+			"file": "CapGains_Penn_Demo.mp4",
+			"device": "desktop",
+			"width": 1280,
+			"height": 720,
+			"fps": 29.97,
+			"duration": 15.048,
+			"segments": [
+				{
+					"start": 5.2,
+					"end": 8.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 5.3,
+						"reel_stops": [
+							6.5,
+							6.5,
+							7.0,
+							7.4,
+							7.8
+						],
+						"reels_stop": 7.8,
+						"still_grid": [
+							7.8,
+							8.0
+						]
+					},
+					"notes": "Money Charge trigger spin: two 100s land on reels 1 and 2, reels 3 to 5 spin on in anticipation and add 400, 1500, 200, 300 and 100 for six money symbols. No win amount; the MONEY CHARGE FEATURE prompt follows."
+				},
+				{
+					"start": 11.6,
+					"end": 13.3,
+					"quality": 2,
+					"events": {
+						"spin_start": 11.6,
+						"reel_stops": [
+							12.3
+						],
+						"reels_stop": 12.3,
+						"still_grid": [
+							12.4,
+							13.2
+						]
+					},
+					"notes": "Last Money Charge respin: the final empty position fills, completing the 15-symbol board (Grand). The video then cuts to a MEGA WIN screen without showing the amount, so there is no win counter to use."
+				}
+			],
+			"cautions": [
+				"Made for Penn: no Penn logo shows in the game frames, but the edit has a green border and opens on the vault pick; confirm before using it for another operator.",
+				"Credits, bet, total bet and a large balance ($7.6M demo) sit bottom left; the crop leaves them out.",
+				"Fast-cut demo: the vault pick (0 to 5.1 s) and the bonus (8.0 to 13.2 s) are trimmed, and it ends on MEGA WIN with no amount.",
+				"Same footage as CapitalGains_Demo_Landscape.mp4, 4 s shorter at the start."
+			],
+			"crop": [
+				490,
+				60,
+				770,
+				610
+			]
+		},
+		{
+			"motionFileId": "4cda2512-8f3a-4f38-b027-753695db0156",
+			"file": "CapitalGains_Demo_Landscape.mp4",
+			"device": "desktop",
+			"width": 1280,
+			"height": 720,
+			"fps": 29.97,
+			"duration": 20.053,
+			"segments": [
+				{
+					"start": 9.2,
+					"end": 12.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 9.3,
+						"reel_stops": [
+							10.5,
+							10.5,
+							11.0,
+							11.4,
+							11.8
+						],
+						"reels_stop": 11.8,
+						"still_grid": [
+							11.8,
+							12.0
+						]
+					},
+					"notes": "Money Charge trigger spin: two 100s land on reels 1 and 2, reels 3 to 5 spin on in anticipation and add 400, 1500, 200, 300 and 100 for six money symbols. No win amount; the MONEY CHARGE FEATURE prompt follows."
+				},
+				{
+					"start": 15.6,
+					"end": 17.25,
+					"quality": 2,
+					"events": {
+						"spin_start": 15.6,
+						"reel_stops": [
+							16.3
+						],
+						"reels_stop": 16.3,
+						"still_grid": [
+							16.4,
+							17.2
+						]
+					},
+					"notes": "Last Money Charge respin: the final empty position fills, completing the 15-symbol board (Grand). The video then cuts to a MEGA WIN screen without showing the amount, so there is no win counter to use."
+				}
+			],
+			"cautions": [
+				"Opens on a logo card (0 to 2.9 s) and a long vault-pick shuffle (3.2 to 9.0 s).",
+				"Credits, bet, total bet and a large demo balance sit bottom left; the crop leaves them out.",
+				"Ends on MEGA WIN with no amount (17.4 s on).",
+				"Thin green border around the whole frame; the crop stays inside it."
+			],
+			"crop": [
+				490,
+				60,
+				770,
+				610
+			]
+		},
+		{
+			"motionFileId": "8fd4fa22-a52d-458a-9c0c-13d3a7de4a41",
+			"file": "CapitalGains_Demo_Portrait.mp4",
+			"device": "mobile_portrait",
+			"width": 720,
+			"height": 1280,
+			"fps": 29.97,
+			"duration": 20.053,
+			"segments": [
+				{
+					"start": 9.2,
+					"end": 12.2,
+					"quality": 3,
+					"events": {
+						"spin_start": 9.3,
+						"reel_stops": [
+							10.5,
+							10.6,
+							11.1,
+							11.6,
+							12.1
+						],
+						"reels_stop": 12.1,
+						"still_grid": [
+							12.1,
+							12.2
+						]
+					},
+					"notes": "Money Charge trigger spin: two 200s land on reels 1 and 2, then 300, 100 and 200 values fill in through reels 3 to 5; the MONEY CHARGE FEATURE prompt follows at 12.2 s. No win amount."
+				},
+				{
+					"start": 15.8,
+					"end": 17.1,
+					"quality": 2,
+					"events": {
+						"spin_start": 15.8,
+						"reel_stops": [
+							16.2
+						],
+						"reels_stop": 16.2,
+						"still_grid": [
+							16.3,
+							17.0
+						]
+					},
+					"notes": "Last Money Charge respin fills the 15th position (Grand). The video cuts to MEGA WIN at 17.2 s without an amount."
+				}
+			],
+			"cautions": [
+				"Opens on a logo card (0 to 2.9 s) and a vault-pick shuffle (3.2 to 9.1 s).",
+				"Thin green border around the frame; the crop stays inside it.",
+				"The reels run to the bottom edge, so there is no bet bar to crop, but the grid's last row sits right at the frame edge.",
+				"Ends on MEGA WIN with no amount."
+			],
+			"crop": [
+				0,
+				110,
+				720,
+				1170
+			]
+		},
+		{
+			"motionFileId": "81907cf8-c3e5-4378-a4ba-1d209de013ac",
+			"file": "CapitalGains_FanDuel_Demo.mp4",
+			"device": "desktop",
+			"width": 1280,
+			"height": 720,
+			"fps": 29.97,
+			"duration": 26.927,
+			"segments": [
+				{
+					"start": 2.9,
+					"end": 6.5,
+					"quality": 3,
+					"events": {
+						"spin_start": 2.9,
+						"reel_stops": [
+							3.3,
+							3.6,
+							3.9,
+							4.4,
+							4.85
+						],
+						"reels_stop": 4.85,
+						"still_grid": [
+							4.85,
+							6.5
+						]
+					},
+					"notes": "Three Cash Vault scatters land on reels 2, 3 and 4; the vaults flash and the WIN box counts to 230 credits (4.9 to 6.0 s) before the vault pick. The video cuts to the vault pick at 6.5 s, too soon for a win window, so no win block."
+				},
+				{
+					"start": 17.2,
+					"end": 22.9,
+					"quality": 4,
+					"events": {
+						"spin_start": 17.2,
+						"reel_stops": [
+							17.9
+						],
+						"reels_stop": 17.9,
+						"still_grid": [
+							18.0,
+							19.0
+						]
+					},
+					"win": {
+						"start": 19.2,
+						"count_end": 22.0,
+						"amount": 10005,
+						"bet": 1,
+						"unit": "currency"
+					},
+					"notes": "The last Money Charge respin lands the GRAND symbol and fills the board. The WINNER panel counts $2 to $5, then jumps to $10,005 as the Grand is added at 22.0 s. Big, clear moment on a $1 bet."
+				}
+			],
+			"cautions": [
+				"Made for FanDuel: no FanDuel marks appear in the game frames, but confirm before using it for another operator.",
+				"Opens on a logo card (0 to 2.8 s) and ends on MEGA WIN (23.0 s on).",
+				"Balance ($266.23 demo), total bet, credits and win sit bottom left with a 'Wins 200!!' scatter line; the crop leaves them out.",
+				"Fast-cut demo: the vault pick and the early bonus respins are trimmed (about 6.5 to 16 s)."
+			],
+			"crop": [
+				490,
+				40,
+				780,
+				650
+			]
+		},
+		{
+			"motionFileId": "c33c5796-b04e-4d59-93f6-9acd0bb46b15",
+			"file": "CapGains_iLottery_Pitch_Base.mp4",
+			"device": "mobile_portrait",
+			"width": 1080,
+			"height": 1920,
+			"fps": 30,
+			"duration": 15.3,
+			"segments": [
+				{
+					"start": 0,
+					"end": 4.4,
+					"quality": 3,
+					"events": {
+						"spin_start": 0,
+						"reel_stops": [
+							0.5,
+							0.5,
+							0.5,
+							0.9,
+							1.0
+						],
+						"reels_stop": 1.0,
+						"still_grid": [
+							1.0,
+							1.3
+						]
+					},
+					"notes": "Symbols drop in; three Cash Vault scatters land on reels 1 to 3 and flash (1.3 to 4.4 s), leading to the vault pick, which opens on 6 free spins with 50 added wilds. No amount shown."
+				},
+				{
+					"start": 13.2,
+					"end": 15.3,
+					"quality": 2,
+					"events": {
+						"spin_start": 13.2,
+						"reel_stops": [
+							13.9,
+							14.1,
+							14.1,
+							14.3,
+							14.4
+						],
+						"reels_stop": 14.4,
+						"still_grid": [
+							14.4,
+							15.3
+						]
+					},
+					"notes": "First free spin on the red free-spins background: symbols drop in with several wilds. No win; recording ends at 15.3 s."
+				}
+			],
+			"cautions": [
+				"iLottery build: a large PLAY button, prize chart, autoplay, bet and balance panel fill the lower 40% of the frame; crop it.",
+				"Jackpot meters show dollar values with cents ($5,000.00 Grand) unlike the casino builds.",
+				"A phone clock in the top-right corner overlaps the crop's top edge; mask it.",
+				"The game logo here is the plain Capital Gains logo without the Money Charge lockup."
+			],
+			"crop": [
+				0,
+				10,
+				1080,
+				1210
+			]
+		},
+		{
+			"motionFileId": "eea55fc3-b100-426d-8092-c4691a5e4615",
+			"file": "CapGains_iLottery_Pitch_Feature.mp4",
+			"device": "mobile_portrait",
+			"width": 1080,
+			"height": 1920,
+			"fps": 30,
+			"duration": 18.9,
+			"segments": [
+				{
+					"start": 0,
+					"end": 6.4,
+					"quality": 3,
+					"events": {
+						"spin_start": 0,
+						"reel_stops": [
+							0.6,
+							0.8,
+							0.9,
+							1.0,
+							1.2
+						],
+						"reels_stop": 1.2,
+						"still_grid": [
+							1.2,
+							1.3
+						]
+					},
+					"win": {
+						"start": 1.3,
+						"count_end": 1.5,
+						"amount": 0.1,
+						"bet": 1.0,
+						"unit": "currency"
+					},
+					"notes": "Symbols drop in; a K-K-Wild line pays $0.10, then six money symbols burst into place along the top row and right side (4.0 to 4.8 s) and trigger the Money Charge feature. The win is tiny; the moment is the money symbols arriving."
+				}
+			],
+			"cautions": [
+				"iLottery build: a large PLAY button, prize chart, autoplay, bet and balance panel fill the lower 40% of the frame; crop it.",
+				"A phone clock in the top-right corner overlaps the crop's top edge; mask it.",
+				"The bonus respins (8.4 to 18.9 s) are recorded but the video ends before the result, so they are not segmented."
+			],
+			"crop": [
+				0,
+				10,
+				1080,
+				1210
+			]
+		}
+	],
+	"gaps": [
+		{
+			"item": "Win screen pieces",
+			"level": "required",
+			"note": "No big-win or MEGA WIN banner, WINNER panel, jackpot plaques or coin PNGs. The recorded MEGA WIN and WINNER moments can stand in, but separate pieces let the win module be rebuilt cleanly."
+		},
+		{
+			"item": "Money symbol and jackpot symbol cut-outs",
+			"level": "required",
+			"note": "The green money coins (cash values, MINI, MINOR, MAJOR, GRAND) drive the main feature but exist only inside screenshots and videos. Transparent PNGs of a blank coin and each jackpot label are needed for the win module and hook."
+		},
+		{
+			"item": "Clean recording of a complete Money Charge bonus",
+			"level": "recommended",
+			"note": "Only CapGains100kWin_Demo.mp4 shows the bonus end to end; the other demos cut from mid-bonus to the result or end on MEGA WIN without an amount. A clean, unbranded mobile and desktop recording with ordinary line wins would give the script more choices."
+		},
+		{
+			"item": "Ordinary line-win spins",
+			"level": "recommended",
+			"note": "Almost every recorded spin is a feature trigger. The only line win is $0.10 in the iLottery recording. A few base-game spins with visible line wins and a 2 to 3 second still grid are missing."
+		},
+		{
+			"item": "Frameless cut-outs of the high symbols",
+			"level": "recommended",
+			"note": "Diamond, gold bars, cash stacks, coins, wild and vault exist only as framed reel tiles at 462 px. Larger transparent cut-outs (2000 px) would make better hooks and packshots; the vault door opening is an obvious hook."
+		},
+		{
+			"item": "Larger background",
+			"level": "recommended",
+			"note": "The vault-porthole background is 1024 px square and CG Background.png is a plain gradient; a 4K, UI-free scene works for both 9:16 and 1.91:1."
+		},
+		{
+			"item": "Unbranded footage",
+			"level": "recommended",
+			"note": "The usable videos were cut for DK, Penn and FanDuel (with borders, logo cards and PLAY NOW end cards). Operator-neutral recordings avoid having to check each one."
+		},
+		{
+			"item": "Game number font",
+			"level": "recommended",
+			"note": "Lets the win counter use the game's own figures instead of the brand font."
+		},
+		{
+			"item": "Provider brand guide",
+			"level": "recommended",
+			"note": "None uploaded. Add AGS's guide if there is one, or note that there isn't."
+		}
+	]
+}

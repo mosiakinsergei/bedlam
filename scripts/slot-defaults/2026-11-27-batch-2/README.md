@@ -1,0 +1,39 @@
+# Built-slot defaults, batch 2 (2026-11-27)
+
+The 12 games with campaigns that the audit of 2026-11-27 rated weak (`../audit-2026-11-27/REPORT.md`), each with its own change. 5 Lions Megaways, the thirteenth, is left out: the owner matched it by hand on 2026-11-24.
+
+Applied to production on 2026-11-30 on the owner's go, after the engine fixes it relies on were deployed (PR 169): all 12 rows landed and the stored values match `after/`. The Time Travel bookmark from just before is `000004b1-00000006-00005133-c76e2897b8e875f71232816dc84243a4`. `apply.sql` writes each game's default spec and game UI list, only while the row is still at the revision this was written against; `revert.sql` puts the old ones back. Campaigns that saved their own slot keep it.
+
+- `changes/<slug>.mjs`: the change, with its one-sentence reason.
+- `notes/<slug>.md`: what changed, what the final render showed, and what still differs from the real game.
+- `before/`, `after/`: the stored spec and game UI list on each side.
+- `BRIEF.md`: how each change was written and checked. `compare.py <slug>` renders a change from production art beside the real stills and the old render.
+
+Each change passed the engine's own check with no errors and was rendered in 9:16 and 16:9 beside the reference stills; the 9:16 sheets were looked at again for the whole batch on 2026-11-27. They were rendered with this branch's engine fixes, so apply after the branch is deployed.
+
+## Accepted as applied (still open to change)
+
+- **Bell Link badge (40 Burning Hot Bell Link, 40 Super Hot Bell Link):** drawn as a one-plate jackpot element, because the engine has no plain image element; the slot builder lists it as "Jackpots". Neither game plays a Bell Link round: the packages have no bell-with-value art.
+- **Amounts that are plausible, not sourced:** 40 Burning Hot Bell Link's jackpots (25,000 / 5,000 / 500 / 100), 5 Dazzling Hot's wins and jackpots (the package has no paytable).
+- **40 Super Hot Bell Link** loses its BIG WIN title (EGT fruit slots have none) and was written from facts alone: it has no reference stills.
+- **5 Dazzling Hot** follows the plain edition in its facts; its reference stills are the Bell Link edition.
+- **Big Bass Bonanza:** the fish values are ordered so the spec's seed gives 2,000; a different seed needs the total read off a render again.
+- **Le Viking:** the prize board is a row of jackpot plates with each coin's top prize; amounts use a rounder face so coin values read.
+- **Money Train 5:** the base spin's small WIN amount and the Collector on the win screen are gone; the owner's Orbitron lettering is untouched.
+- **Wolf Fury Fire Blitz:** the Wolf collects in a base spin (in the game he starts a respin round of his own); the title is BIG WIN, not NICE WIN.
+- **Legacy of Dead** shows amounts in coins, as the game does.
+
+## The games
+
+- **Legacy of Dead** (`legacy-of-dead`): The pay line ran through two Anubis and three expanded Tutankhamun reels (not a win of this game) on a flat tan panel with small symbols; now the recorded signature spin plays: five golden altars on the top row for 35,200 coins, on dark wooden reels with symbols that fill their cells.
+- **5 Dazzling Hot** (`5-dazzling-hot`): The slot was wider than a 9:16 picture with small fruits and four blank black jackpot plates; now the five reels fit with margins, the fruits fill their cells, the 7-7-7-7-7 line is boxed in gold, and the Jackpot Cards plates carry values in their suits' colours (the plain edition of the facts, not the Bell Link one of the reference).
+- **Gates of Olympus 1000** (`gates-of-olympus-1000`): The symbols were drawn at about half their real size on an empty-looking board, Zeus was a small figure over the logo, and coins and a second Zeus covered the win title and amount; now the gems fill their cells, Zeus stands by the reels, the tumble adds up (18 + 100 + 30 at a 20 bet, times the 112x of the three orbs = 16,576) and the win screen is clear.
+- **Big Bass Bonanza** (`big-bass-bonanza`): The reels were wider than the screen, the fisherman trail was a row of tiny boxes that lit without a fisherman, the win amount (1,875.50) was not what the fish added up to (55) and the fisherman covered it; now the reels fit, the trail is wide with three fishermen lit and the fourth lighting when he lands, the EPIC WIN! amount is the sum of the fish he collects, and nothing covers it.
+- **Huff N' Even More Puff Grand** (`huff-n-even-more-puff-grand`): It played as a plain 243-ways slot: no hard hats, the jackpot ladder upside down with wrong values, a small wolf tangled in the amount. Now hats land in stacks and seven of them (6+ trigger) bring the win, the ladder is ULTRA $20,000 to MINI $40, and LEGENDARY WIN sits over the wolf's head with buzz saws flying.
+- **Eruption Blaze Cashingo** (`eruption-blaze-cashingo`): The 5x5 window was squashed to half its height by the redrawn frame, so symbols were tiny and the cash values unreadable, and the jackpots had no amounts. Now the reels are a near-square gold-edged black window with symbols filling the cells, readable cash fireballs, the four jackpots with the game's amounts, and the win amount right under the title.
+- **40 Super Hot Bell Link** (`40-super-hot-bell-link`): The logo was tiny, the win ribbon was cut by both edges, an invented BIG WIN title covered the reels and nothing said Bell Link. Now the logo is readable with the Bell Link badge beside it, the 7 is stacked like the fruit, and the win counts up as a plain gold amount, as EGT fruit slots do.
+- **40 Burning Hot Bell Link** (`40-burning-hot-bell-link`): The four jackpot plates were black pills with a small suit and no amounts, the star scatter was missing from the reels and nothing said Bell Link. Now the Jackpot Cards plates read spade, heart, diamond, club with amounts and red suits, the star is on the reels, the reels sit in a plain dark window instead of a riveted gold cabinet, and the Bell Link badge sits over the logo.
+- **Le Viking** (`le-viking`): Every text was dark brown on dark and unreadable, Smokey only showed on the win and Raid Spins had empty boxes and coin values outside each coin's range; now the lettering is the game's cream with a green edge, Smokey stands under the reels and goes berserk in Raid Spins, dead skulls fill the empty cells and each coin pays in its own range, adding up to the big win.
+- **Money Train 5** (`money-train-5`): The train car's own lettering was cut by both screen edges, the counters floated in the sky above it, values sat on the BONUS coin and on character tiles, and the round ended with spins left; now the whole car fits, SPINS LEFT and TOTAL WIN sit on the car under the window, three bonus coins start the round, values show on the game's value coin and on its SNIPER, COLLECTOR and ARMS DEALER plates, and the round runs out of spins before the total (which adds up to the BIG WIN).
+- **The Dog House Megaways 1000** (`the-dog-house-megaways-1000`): The big win landed on seven rows per reel, where every symbol was a speck, no dog-house wild ever took part, and the Megaways plate sat under the reels on top of the win amount; now the reels land 2 to 4 rows high with tall dog tiles as in the game, two dog-house wilds join the six-reel Rottweiler win, and the plate sits clear under the win amount.
+- **Wolf Fury Fire Blitz** (`wolf-fury-fire-blitz`): The jackpots were drawn twice with different amounts, the values on the fire coins were dark and unreadable, the Wolf never appeared and the round ended with spins left under a small NICE WIN; now one jackpot row shows the game's 25x, 50x, 150x and 1000x of the stake, coin values are white-gold on larger coins, the Wolf on reel 3 collects cash before Fire Spins start on a red board, and the round runs out to a BIG WIN that the coins and the MINOR add up to.

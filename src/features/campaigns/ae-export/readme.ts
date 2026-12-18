@@ -1,0 +1,78 @@
+import { FORMAT_NAMES, JSX_NAME } from "./naming";
+import type { AePackage } from "./types";
+
+/** README.txt for the motion designer opening the package. */
+export function buildReadme(pkg: AePackage) {
+	const resizes = pkg.comps.filter((c) => c.folder === "Resizes");
+	const fonts = pkg.fonts.map(
+		(f) =>
+			`- ${f.label} (PostScript name ${f.postscript})${f.file ? `: ${f.file}` : ""}${f.note ? `. ${f.note}` : ""}`,
+	);
+	return [
+		pkg.name,
+		"",
+		"An After Effects version of this Bedlam campaign's videos: the same",
+		"footage, timing, positions and text as Bedlam's renders.",
+		"",
+		"Open it",
+		"1. Install the fonts below first, so text layers get the right font.",
+		`2. Unzip this folder anywhere. In After Effects choose File > Scripts >`,
+		`   Run Script File... and pick "${JSX_NAME}" in this folder.`,
+		"3. The script builds the project and opens the first resize. It lists",
+		"   anything it couldn't import or set (fonts, footage) when it finishes.",
+		"   The cut-out slot take is a ProRes 4444 MOV with transparency, made",
+		"   from Bedlam's WebM (After Effects imports no WebM). SVG logos need",
+		"   an After Effects with SVG import; older versions show a magenta",
+		"   placeholder for them.",
+		"",
+		"Resizes",
+		...resizes.map(
+			(c) =>
+				`- ${c.name}: ${Math.round(c.duration * pkg.fps)} frames at ${pkg.fps} fps`,
+		),
+		"",
+		"Project layout",
+		`- ${pkg.name}/Sources: every file, by kind (Footage, Images, Shades, Audio, Reference).`,
+		"- Resizes: one comp per format. Layers bottom to top: background, the",
+		"  three sections, the win flood, the offer (PSMM), brand logo,",
+		"  disclaimer, flash, safe-zone guides and the hidden reference render.",
+		`- Sections: "<Format> - 1 Hook", "- 2 Gameplay", "- 3 Packshot", placed`,
+		"  one after the other in the resize, as in Bedlam.",
+		`- Elements: "<Format> - Copy Opening", "- Copy Closing", "- Disclaimer",`,
+		`  "- Offer", "- Hook Character", "- Packshot Image", "- Sound" (the music,`,
+		"  effects and voice on their cues, when the campaign has sound).",
+		"",
+		"Layer names start with their group: BG, HOOK, SLOT, WIN, PACK, COPY,",
+		"OFFER, LOGO, DISCLAIMER, FX, GUIDE, REF, SECTION. Layer comments say",
+		"what Bedlam does with each one.",
+		"",
+		"Editable",
+		"- Copy, the win amount, the offer and the disclaimer are text layers in",
+		"  the brand's styles (font, size, colour, outline, glow, tracking).",
+		"- Music, sound effects and the voice are audio layers in the Sound comp,",
+		"  at Bedlam's levels (Audio Levels keyframes for fades).",
+		"- Clips, stills, logos and badges are the original files as footage.",
+		"  Video is not re-encoded.",
+		"- Animations are keyframes: the hook's dive, the slot's zoom in and out,",
+		"  the win counter's count-up (an expression) and pop, the logo and copy",
+		"  coming in, the flash and the flood.",
+		"- GUIDE Safe Zones (guide layer) shows the channel's safe zones from the",
+		"  owner's guides of 2026-10-23: green for text, logos and the offer, red",
+		"  for the disclaimer.",
+		"- REF Bedlam Render (hidden guide layer, when the campaign has renders)",
+		"  is Bedlam's own video of the format, to compare against.",
+		"",
+		"Compliance",
+		"The disclaimer text, badges and AI label come from the market's",
+		"approved compliance settings. Keep them exactly as they are.",
+		"",
+		"Fonts",
+		...(fonts.length ? fonts : ["- None."]),
+		"",
+		"Not rebuilt",
+		...pkg.notes.map((n) => `- ${n}`),
+		"",
+		`Formats in this package: ${pkg.formats.map((f) => FORMAT_NAMES[f]).join(", ")}.`,
+		"",
+	].join("\r\n");
+}

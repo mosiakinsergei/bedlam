@@ -1,0 +1,530 @@
+{
+	"catalog": {
+		"slug": "sweet-bonanza-1000",
+		"provider": "pragmatic-play",
+		"providerName": "Pragmatic Play",
+		"dir": "pragmatic-play/sweet-bonanza-1000",
+		"name": "Sweet Bonanza 1000",
+		"fields": {
+			"name": "Sweet Bonanza 1000",
+			"slug": "sweet-bonanza-1000",
+			"provider": "Pragmatic Play",
+			"category": "slot",
+			"grid": "6x5",
+			"pays": "pay anywhere (scatter pays), 8 to 12+ matching symbols anywhere on screen, tumble yes",
+			"features": "tumble after every win; 4 or more lollipop scatters trigger 10 free spins, 3 or more more lollipops during the round add 5 spins; candy bomb multipliers (2x up to 1000x) land in free spins, stay through the tumbles and are added together, then applied to the total win; super free spins where every bomb is at least 20x; bonus buy 100x (free spins) and 500x (super free spins); ante bet 1.25x",
+			"max_win": "25000x",
+			"characters": "none",
+			"win_screens": "Nice!, Mega!, Superb!, Sensational! (seen in provider screenshots and recordings; no separate title art in the pack; no thresholds given)",
+			"notes": "Sorted from the Pragmatic Play media pack on 2026-10-23, re-checked for v2 on 2026-10-24. Bet multiplier 20, min/max bet $0.20-$240, base game hit frequency 1 in 2.33, free spins 1 in 450, >1000x 1 in 83,557. The provider files named \"Character 1-3\" are just the scatter, heart and purple candy symbols. Symbol tiers follow the Sweet Bonanza series paytable (heart > purple > green > blue candy; apple > plum > watermelon > grapes > banana). Clips: win amounts in EUR, bet \u20ac50; the landscape win-01 recording has a German UI (\"GEWINN\").",
+			"paytable": "high-heart.png > high-purple-candy.png > high-green-candy.png > high-blue-candy.png > low-apple.png > low-plum.png > low-watermelon.png > low-grapes.png > low-banana.png | specials: scatter.png, special-multiplier-bomb.png, multiplier-1000x.png",
+			"pixi_notes": "Sweet Bonanza's 6x5 pay-anywhere tumble grid on a purple reel panel with a candy-stripe border, set in a pink-and-lilac cloud candyland. 8+ matching symbols anywhere pop together and the rest fall, chaining tumble wins. In free spins golden candy bombs land with values up to 1000x (at least 20x in super free spins), sit on the grid through the tumbles and are summed and applied to the tumble total at the end; the lollipop scatters landing four at a time start the round. Big wins end in Nice!/Mega!/Superb!/Sensational! titles with coins. Palette: purple, pink, gold and candy colours.",
+			"mechanic_class": "tumble",
+			"mechanic_detail": "A 6x5 pay-anywhere grid: 8+ matching fruits and candies anywhere pay and pop, the rest tumble down; candy bombs multiply in free spins.",
+			"slot_method": "pixi",
+			"slot_method_confidence": "high",
+			"slot_method_reason": "Tumble grid; complete symbol set and backgrounds in the package."
+		},
+		"symbols": [
+			{
+				"id": "high-blue-candy.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/high-blue-candy.png",
+				"tier": "high",
+				"words": "blue candy",
+				"w": 1264,
+				"h": 1277,
+				"bbox": [0, 98, 1251, 1213],
+				"color": "#007aff"
+			},
+			{
+				"id": "high-green-candy.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/high-green-candy.png",
+				"tier": "high",
+				"words": "green candy",
+				"w": 1156,
+				"h": 1067,
+				"bbox": [0, 0, 1156, 1067],
+				"color": "#22df09"
+			},
+			{
+				"id": "high-heart.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/high-heart.png",
+				"tier": "high",
+				"words": "heart",
+				"w": 1309,
+				"h": 1172,
+				"bbox": [0, 0, 1309, 1166],
+				"color": "#dc071d"
+			},
+			{
+				"id": "high-purple-candy.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/high-purple-candy.png",
+				"tier": "high",
+				"words": "purple candy",
+				"w": 1187,
+				"h": 1185,
+				"bbox": [9, 104, 1187, 1185],
+				"color": "#ca06e3"
+			},
+			{
+				"id": "low-apple.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/low-apple.png",
+				"tier": "low",
+				"words": "apple",
+				"w": 1304,
+				"h": 1194,
+				"bbox": [160, 0, 1301, 1194],
+				"color": "#c10e1d"
+			},
+			{
+				"id": "low-banana.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/low-banana.png",
+				"tier": "low",
+				"words": "banana",
+				"w": 1310,
+				"h": 902,
+				"bbox": [0, 0, 1310, 901],
+				"color": "#eeef10"
+			},
+			{
+				"id": "low-grapes.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/low-grapes.png",
+				"tier": "low",
+				"words": "grapes",
+				"w": 1308,
+				"h": 1068,
+				"bbox": [0, 0, 1308, 1067],
+				"color": "#2a26c6"
+			},
+			{
+				"id": "low-plum.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/low-plum.png",
+				"tier": "low",
+				"words": "plum",
+				"w": 1019,
+				"h": 1098,
+				"bbox": [0, 0, 1019, 1098],
+				"color": "#aa0d74"
+			},
+			{
+				"id": "low-watermelon.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/low-watermelon.png",
+				"tier": "low",
+				"words": "watermelon",
+				"w": 1160,
+				"h": 1007,
+				"bbox": [0, 1, 1159, 1006],
+				"color": "#047102"
+			},
+			{
+				"id": "multiplier-1000x.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/multiplier-1000x.png",
+				"tier": "multiplier",
+				"words": "1000x",
+				"w": 1481,
+				"h": 1300,
+				"bbox": [33, 0, 1446, 1300],
+				"color": "#9a4633"
+			},
+			{
+				"id": "scatter.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/scatter.png",
+				"tier": "scatter",
+				"words": "scatter",
+				"w": 1752,
+				"h": 2060,
+				"bbox": [1, 0, 1726, 2060],
+				"color": "#e51058"
+			},
+			{
+				"id": "special-multiplier-bomb.png",
+				"src": "pragmatic-play/sweet-bonanza-1000/slot/symbols/special-multiplier-bomb.png",
+				"tier": "special",
+				"words": "bomb",
+				"w": 1248,
+				"h": 1276,
+				"bbox": [1, 0, 1248, 1275],
+				"color": "#c3710b"
+			}
+		],
+		"frame": {
+			"w": 2348,
+			"h": 1562,
+			"bbox": [3, 3, 2338, 1559],
+			"type": "window",
+			"window": [34, 30, 2304, 1530],
+			"src": "pragmatic-play/sweet-bonanza-1000/slot/frame.png",
+			"reelsBg": "pragmatic-play/sweet-bonanza-1000/slot/reels-background.png",
+			"palette": ["#f6e9e3", "#f0786b", "#f39f93", "#e8cbc6"]
+		},
+		"backgrounds": [
+			{
+				"id": "background-landscape-free-spins.jpg",
+				"src": "pragmatic-play/sweet-bonanza-1000/backgrounds/background-landscape-free-spins.jpg",
+				"w": 3554,
+				"h": 1998
+			},
+			{
+				"id": "background-landscape.jpg",
+				"src": "pragmatic-play/sweet-bonanza-1000/backgrounds/background-landscape.jpg",
+				"w": 5000,
+				"h": 1998
+			},
+			{
+				"id": "background-portrait.jpg",
+				"src": "pragmatic-play/sweet-bonanza-1000/backgrounds/background-portrait.jpg",
+				"w": 1080,
+				"h": 1920
+			}
+		],
+		"characters": [],
+		"logo": {
+			"src": "pragmatic-play/sweet-bonanza-1000/logo/logo.png",
+			"w": 4707,
+			"h": 654,
+			"bbox": [6, 17, 4704, 650],
+			"palette": ["#972542", "#ceb484", "#ba6b6e", "#fed82b", "#fffd2c"]
+		},
+		"icon": "pragmatic-play/sweet-bonanza-1000/logo/icon.png",
+		"effects": [],
+		"winScreens": [],
+		"reference": {
+			"big-win": "pragmatic-play/sweet-bonanza-1000/gameplay/reference/big-win.jpg",
+			"reels": "pragmatic-play/sweet-bonanza-1000/gameplay/reference/reels.jpg",
+			"win": "pragmatic-play/sweet-bonanza-1000/gameplay/reference/win.jpg"
+		},
+		"mechanic": "tumble",
+		"coin": null,
+		"clips": [
+			{
+				"src": "pragmatic-play/sweet-bonanza-1000/gameplay/portrait/big-win-01.mp4",
+				"orientation": "portrait",
+				"name": "big-win-01.mp4"
+			},
+			{
+				"src": "pragmatic-play/sweet-bonanza-1000/gameplay/portrait/win-01.mp4",
+				"orientation": "portrait",
+				"name": "win-01.mp4"
+			},
+			{
+				"src": "pragmatic-play/sweet-bonanza-1000/gameplay/landscape/big-win-01.mp4",
+				"orientation": "landscape",
+				"name": "big-win-01.mp4"
+			},
+			{
+				"src": "pragmatic-play/sweet-bonanza-1000/gameplay/landscape/win-01.mp4",
+				"orientation": "landscape",
+				"name": "win-01.mp4"
+			}
+		],
+		"palette": {
+			"background": [
+				"#38ddfd",
+				"#f0dbcd",
+				"#f1f9d3",
+				"#a0f6e5",
+				"#867ccb",
+				"#80bad7"
+			],
+			"logo": ["#972542", "#ceb484", "#ba6b6e", "#fed82b", "#fffd2c"]
+		},
+		"borrowed": [],
+		"animated": []
+	},
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 6,
+			"rows": 5,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "tumble",
+			"spinTime": 1.15,
+			"stagger": 0.08,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": { "intro": 0.4, "hold": 1.4, "outro": 0.5 },
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#80bad7",
+			"animate": true,
+			"ambient": "candy",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "glass",
+				"fill": "#fff3df",
+				"fillAlpha": 0.9,
+				"edge": "#c9a44c",
+				"edge2": "#fff2c0",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{ "id": "low-apple.png", "weight": 3 },
+				{ "id": "low-banana.png", "weight": 3 },
+				{ "id": "low-grapes.png", "weight": 3 },
+				{ "id": "low-plum.png", "weight": 3 },
+				{ "id": "low-watermelon.png", "weight": 3 },
+				{ "id": "high-blue-candy.png", "weight": 2 },
+				{ "id": "high-green-candy.png", "weight": 2 },
+				{ "id": "high-heart.png", "weight": 2 },
+				{ "id": "high-purple-candy.png", "weight": 2 },
+				{ "id": "scatter.png", "weight": 0.4 },
+				{ "id": "multiplier-1000x.png", "weight": 0.25 }
+			],
+			"fill": 0.78,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 4.8,
+				"hold": null,
+				"spinTime": null,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "low-banana.png",
+						"count": 8,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "high-purple-candy.png",
+						"count": 8,
+						"win": true
+					}
+				],
+				"win": "auto",
+				"amount": 6.2,
+				"hold": null,
+				"spinTime": 0.75,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": true,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 1.8,
+				"spinTime": 0.8,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "high-blue-candy.png",
+						"count": 10,
+						"win": true
+					},
+					{
+						"type": "scatter",
+						"symbol": "multiplier-1000x.png",
+						"count": 1,
+						"win": true
+					}
+				],
+				"cascade": true,
+				"respin": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "candy",
+			"color": "#ff9b31",
+			"color2": "#ffe04a",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ffc84a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "NICE!",
+			"amount": 1875.5,
+			"countUp": 2.88,
+			"duration": 4.6,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "luckiest",
+				"fill": ["#f319a4", "#29d6f0", "#8af21e", "#f5363e"],
+				"outlines": [
+					{ "color": "#fff1d5", "width": 0.035 },
+					{ "color": "#ffb82e", "width": 0.07 },
+					{ "color": "#a91c30", "width": 0.11 }
+				],
+				"extrude": { "depth": 0.16, "angle": 90, "color": "#9b173e" },
+				"bevel": 0.75,
+				"highlight": "#fff8dc",
+				"glow": "#ff8c32",
+				"arc": 0.04,
+				"tilt": 0,
+				"size": 1.5,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "cloud",
+				"size": 0.75,
+				"fill": ["#f02dcc", "#c300be"],
+				"outline": "#8c147f",
+				"outlineWidth": 0.07,
+				"highlight": "#ffafff",
+				"amount": {
+					"fill": ["#ffffff", "#ffd8f8"],
+					"outline": "#9b157f",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "dim",
+				"colors": ["#54209c", "#180c3d"],
+				"rays": 12,
+				"rayColor": "#ffba55",
+				"dim": 0.53,
+				"tint": 0.14,
+				"blur": 0,
+				"spin": 0.15
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": ["#ffbb24", "#fff078", "#d96a08"],
+				"emblem": "star",
+				"letter": "",
+				"outline": "#a74400"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 1,
+					"top": 0.2,
+					"header": true,
+					"title": 0.347,
+					"amount": 0.468,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.782,
+					"x": 0.078,
+					"logo": "top",
+					"title": 0.362,
+					"amount": 0.613,
+					"y": -0.063
+				},
+				"headerCharacters": []
+			},
+			"pacing": { "title": 0.5, "plaque": 0.25, "coins": 0 }
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [0, 0],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 105,
+				"size": [56, 98],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [40, 110],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": { "zoom": 0.04, "punch": 0.05, "shake": 0.2, "focusWin": false },
+		"post": { "bloom": 0.6 },
+		"colors": { "accent": "#ff9b31", "glow": "#ff7ad9" },
+		"logo": { "show": false }
+	}
+}

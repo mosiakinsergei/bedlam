@@ -1,0 +1,646 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 4,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": {
+			"lives": 3,
+			"counter": true,
+			"counterText": "RESPINS",
+			"board": "#0a0c10",
+			"plates": false,
+			"jackpots": [],
+			"collect": true,
+			"totalText": "TOTAL WIN",
+			"blank": null
+		},
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.2,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#a08e5c",
+			"animate": true,
+			"ambient": "embers",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 1.1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "metal",
+				"fill": "#777d80",
+				"fillAlpha": 0.82,
+				"edge": "#4d555a",
+				"edge2": "#b5bdc0",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-club.png",
+					"weight": 3
+				},
+				{
+					"id": "low-diamond.png",
+					"weight": 3
+				},
+				{
+					"id": "low-heart.png",
+					"weight": 3
+				},
+				{
+					"id": "low-spade.png",
+					"weight": 3
+				},
+				{
+					"id": "high-collector.png",
+					"weight": 2
+				},
+				{
+					"id": "high-necromancer.png",
+					"weight": 2
+				},
+				{
+					"id": "high-payer.png",
+					"weight": 2
+				},
+				{
+					"id": "high-sniper.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				}
+			],
+			"fill": 0.94,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 1,
+						"symbol": "low-diamond.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							3
+						],
+						"cells": [
+							[
+								4,
+								1
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"special-payer.png"
+						],
+						"count": 1,
+						"values": [
+							20
+						],
+						"cells": [
+							[
+								3,
+								2
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							15
+						],
+						"cells": [
+							[
+								3,
+								0
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"special-payer.png"
+						],
+						"count": 1,
+						"values": [
+							1
+						],
+						"cells": [
+							[
+								0,
+								0
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							20
+						],
+						"cells": [
+							[
+								3,
+								3
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"special-payer.png"
+						],
+						"count": 1,
+						"values": [
+							2
+						],
+						"cells": [
+							[
+								2,
+								3
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 1.1,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"special-payer.png"
+						],
+						"count": 1,
+						"values": [
+							5
+						],
+						"cells": [
+							[
+								2,
+								0
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							50
+						],
+						"cells": [
+							[
+								1,
+								1
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							15
+						],
+						"cells": [
+							[
+								1,
+								0
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							10
+						],
+						"cells": [
+							[
+								0,
+								3
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [],
+				"win": "none",
+				"amount": null,
+				"hold": 3.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "glow",
+			"color": "#ffd23a",
+			"color2": "#ffffff",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ffd23a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 0,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "BIG WIN",
+			"amount": 141,
+			"countUp": 2.2,
+			"duration": 4,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "orbitron",
+				"fill": [
+					"#fff0a6",
+					"#ffd34e",
+					"#e99a18"
+				],
+				"outlines": [
+					{
+						"color": "#3a2208",
+						"width": 0.04
+					}
+				],
+				"extrude": {
+					"depth": 0.05,
+					"angle": 90,
+					"color": "#5a3208"
+				},
+				"bevel": 0.5,
+				"highlight": "#fff9d9",
+				"glow": "#268cff",
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.72,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.38,
+				"fill": [
+					"#b87916",
+					"#f3c34c"
+				],
+				"outline": "#704313",
+				"outlineWidth": 0.05,
+				"highlight": "#fff0a6",
+				"amount": {
+					"fill": [
+						"#fff0a0",
+						"#f6bd32",
+						"#d87812"
+					],
+					"outline": "#3a2208",
+					"font": "orbitron"
+				}
+			},
+			"backdrop": {
+				"style": "glow",
+				"colors": [
+					"#176dff",
+					"#07152e"
+				],
+				"rays": 0,
+				"rayColor": "#ffffff",
+				"dim": 0.8,
+				"tint": 0.3,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#d99a37",
+					"#f6d47c",
+					"#70451d"
+				],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#4b2c15"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.92,
+					"top": 0.19,
+					"header": false,
+					"title": 0.2,
+					"amount": 0.75,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.601,
+					"x": 0,
+					"logo": "none",
+					"title": 0.16,
+					"amount": 0.75,
+					"y": -0.056
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.5,
+				"plaque": 0.25,
+				"coins": 0.8
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "shower",
+				"element": "coin",
+				"count": 105,
+				"size": [
+					56,
+					96
+				],
+				"speed": 1,
+				"gravity": 1,
+				"spin": 1,
+				"start": "show+0.80",
+				"end": null,
+				"origin": "top",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			},
+			{
+				"type": "embers",
+				"element": "ember",
+				"count": 40,
+				"size": [
+					10,
+					30
+				],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "show+0.2",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "add",
+				"tint": "#ff8a2a",
+				"opacity": 1,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "collector.png",
+				"at": "win",
+				"side": "left",
+				"height": 0.78,
+				"enter": "slide"
+			}
+		],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#ffd23a",
+			"glow": "#ffd23a"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "meter",
+			"id": "station-track",
+			"on": true,
+			"at": "below",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"label": "STATION TRACK",
+			"segments": 12,
+			"start": 0,
+			"advance": "spin",
+			"icons": []
+		}
+	]
+}

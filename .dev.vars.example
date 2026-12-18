@@ -1,0 +1,11 @@
+# Local development only. Copy to .dev.vars (git-ignored).
+# DEV_IDENTITY_EMAIL is honoured only by `npm run dev` on localhost; production
+# builds compile it out and require a verified Cloudflare Access JWT.
+DEV_IDENTITY_EMAIL=admin@example.com
+ADMIN_EMAILS=admin@example.com
+
+# Email sign-in locally: leave DEV_IDENTITY_EMAIL out, list who may sign in,
+# and the sign-in link is printed to the dev server's console instead of being
+# emailed. Turnstile uses Cloudflare's always-pass test keys in dev.
+# ALLOWED_EMAIL_DOMAINS=example.com
+# ALLOWED_EMAILS=someone@example.org

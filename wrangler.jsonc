@@ -1,0 +1,88 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "addx-library",
+	"compatibility_date": "2025-09-02",
+	"compatibility_flags": ["nodejs_compat"],
+	// TanStack Start's entry plus the scheduled describing of gameplay videos.
+	"main": "./src/server.ts",
+	"triggers": { "crons": ["*/5 * * * *"] },
+	// Cloudflare Access protects the custom hostname. workers.dev stays off.
+	// Preview URLs (`wrangler versions upload --preview-alias …`) are on and
+	// covered by the same Access application as production.
+	"workers_dev": false,
+	"preview_urls": true,
+	// The hostname must be covered by your existing Cloudflare Access application.
+	// `npm run prod:check` fails while this is still the placeholder.
+	"observability": { "enabled": true },
+	// Plain-text variables edited in the dashboard (Workers → addx-library →
+	// Settings → Variables) survive deploys. These are managed there, not here:
+	// ALLOWED_EMAIL_DOMAINS (e.g. "example.com, example.org"), ALLOWED_EMAILS
+	// (single addresses outside those domains), AUTH_EMAIL_FROM (sender on a
+	// Resend-verified domain, e.g. "Games Library <sign-in@example.com>") and
+	// TURNSTILE_SITE_KEY (the invisible widget's public site key).
+	// Variables defined in "vars" below still take their value from this file.
+	"keep_vars": true,
+	"vars": {
+		// From the existing Access application that protects the hostname
+		// (Zero Trust → Access → Applications). The Worker validates the
+		// Cf-Access-Jwt-Assertion header Access injects; it does not create
+		// or replace the Access policy.
+		// Team domain, e.g. https://your-team.cloudflareaccess.com
+		"ACCESS_TEAM_DOMAIN": "https://mrktngdsgn.cloudflareaccess.com",
+		// That application's Application Audience (AUD) tag. Several tags may be
+		// listed, separated by commas.
+		"ACCESS_AUD": "fadc20e7447d131a808cd81e3c2208fd918fdfee03028644893d6dd6c91d5003",
+		"ADMIN_EMAILS": "bocharov.i@brainrocket.com, zhidkov.a@brainrocket.com, mosiakin.s@brainrocket.com, mikhailovskaia.a@bigstars.com, moisei.k@brainrocket.com, paidak.b@brainrocket.com, kolomiitseva.t@brainrocket.com, mykhalko.n@brainrocket.com, pliuta.d@brainrocket.com, grishchenko.a@brainrocket.com, alikhanyan.a@brainrocket.com, bakhmarov.d@brainrocket.com, serikov.d@brainrocket.com, hakobyan.go@artest.com, makaryan.h@artest.com, almazov.i@brainrocket.com, kurovskii.i@brainrocket.com, palacio.j@brainrocket.com, lanh.ol@brainrocket.com, medvediev.o@brainrocket.com, trimailov.s@brainrocket.com, dynnik.v@brainrocket.com, khramov.v@brainrocket.com",
+		// Email sign-in (better-auth). The production origin; sign-in links,
+		// cookies and Turnstile tokens are issued for it alone. Preview URLs
+		// stay behind Access.
+		"ALLOWED_EMAIL_DOMAINS": "brainrocket.com, smartstate.com, soft2bet.com, medieragency.com, artest.com, bigstars.com, brigital.com, mail.system-login.io, vistabridge.media, nordicmarcom.com, @odakodu.com, @sky-gate.com",
+		"ALLOWED_EMAILS": "iliabocharow@gmail.com",
+		"TURNSTILE_SITE_KEY": "0x4AAAAAAFV-JFoyjqHTw39h",
+		"AUTH_EMAIL_FROM": "Bedlam Ultimate <bedlam@send.mdesign.team>",
+		"BETTER_AUTH_URL": "https://bedlam.mdesign.team",
+		// Worker preview URLs (`<version>-addx-library.mrktng-design.workers.dev`)
+		// sign in on their own host. The Turnstile widget must list
+		// mrktng-design.workers.dev too.
+		"PREVIEW_HOST_SUFFIX": "-addx-library.mrktng-design.workers.dev",
+		// Optional Jira base URL for task links, e.g. https://your-org.atlassian.net
+		"JIRA_BASE_URL": "",
+		// Per-file upload limit in bytes (25 MiB default).
+		"MAX_UPLOAD_BYTES": "26214400",
+		// Per-file limit for motion files (video, audio, AE projects), sent in
+		// 32 MiB chunks (5 GiB default).
+		"MAX_MOTION_UPLOAD_BYTES": "5368709120"
+	},
+	// Secrets for email sign-in, set with `wrangler secret put`:
+	// BETTER_AUTH_SECRET (32+ random bytes), RESEND_API_KEY and
+	// TURNSTILE_SECRET_KEY. Without the first, no sign-in session is valid
+	// and only Access identities get in.
+	// ADMIN_EMAILS (comma-separated) is intentionally a plain var above.
+	// Without it everyone is a viewer. The hostname is attached in the
+	// Cloudflare dashboard, so there is no `routes` entry. (A
+	// `secrets.required` declaration would stop wrangler loading
+	// DEV_IDENTITY_EMAIL from .dev.vars in local dev.)
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "bedlam",
+			// Replace with the id printed by `npx wrangler d1 create bedlam`.
+			"database_id": "4e9ab6a3-8f4b-4c19-91a9-d2278c20e598",
+			"migrations_dir": "migrations"
+		}
+	],
+	// The render Worker (render/wrangler.jsonc) that makes campaign videos.
+	// Deploy it first: `npx wrangler deploy -c render/wrangler.jsonc`.
+	"services": [
+		{ "binding": "RENDERER", "service": "addx-render", "entrypoint": "Renderer" }
+	],
+	// Shrinks large library images before the vision model describes them.
+	"images": { "binding": "IMAGES" },
+	"r2_buckets": [
+		{
+			"binding": "MEDIA",
+			// Private bucket; never enable public access or an r2.dev URL.
+			"bucket_name": "bedlam-media"
+		}
+	]
+}

@@ -1,0 +1,810 @@
+{
+	"schema": 1,
+	"game": {
+		"slug": "legacy-of-dead",
+		"description": "Play'n GO slot set in an Egyptian tomb. Horus, Tutankhamun, Anubis and an undead pharaoh are the high symbols, gem-inlaid royals the low ones, and a golden scarab altar is the scatter. The look is warm gold and torchlight against deep browns and royal blue.",
+		"theme": [
+			"egypt",
+			"tomb",
+			"treasure"
+		],
+		"mechanic": "5 reels x 3 rows, 10 fixed paylines",
+		"features": [
+			"3 or more altar scatters award free spins",
+			"One random special symbol expands to cover its reel during free spins",
+			"Free spins can be retriggered",
+			"Gamble feature after a win (not for ads)"
+		],
+		"max_win_x": 5000,
+		"default_treatment": "floating-frame",
+		"win_style": {
+			"font": "serif",
+			"gradient": [
+				"#FFF6D0",
+				"#F5D27A",
+				"#D9A33A",
+				"#9C6A1A"
+			],
+			"stroke": "#2A1606",
+			"glow": "#FFB84D99"
+		}
+	},
+	"assets": [
+		{
+			"assetId": "ace1de07-3a11-4ca3-b89a-bf24d611b3fd",
+			"file": "legacyofdead_Logo.png",
+			"role": "logo",
+			"subject": "game-logo",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold",
+				"sand"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "Horizontal Legacy of Dead wordmark in red and gold lettering in front of a small pyramid."
+		},
+		{
+			"assetId": "86771d43-5b11-43b2-a247-c71af8b816e2",
+			"file": "legacyofdead_logo_stacked.png",
+			"role": "logo",
+			"subject": "game-logo-stacked",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold",
+				"sand"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Stacked Legacy of Dead wordmark (LEGACY over OF DEAD) with the pyramid behind; fits square and vertical layouts."
+		},
+		{
+			"assetId": "4893d6e7-e392-4976-9bb2-86a77f5032a9",
+			"file": "legacyofdead_Background.png",
+			"role": "background",
+			"subject": "temple-hall",
+			"alpha": false,
+			"palette": [
+				"amber",
+				"gold",
+				"deep-brown",
+				"torch-orange"
+			],
+			"can_do": [
+				"slow push-in toward the altar",
+				"torch flames flicker",
+				"light rays from the far doorway",
+				"dust drifts in the light"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay",
+				"hook"
+			],
+			"description": "The game's backdrop: a torch-lit Egyptian temple hall with columns on both sides and steps leading to a glowing altar platform. No UI or text; 4000 x 3800 survives both 9:16 and 1.91:1 crops."
+		},
+		{
+			"assetId": "49c38419-46f2-4844-b11b-4d255d443eee",
+			"file": "legacyofdead_HP1_Horus.png",
+			"role": "symbol",
+			"subject": "horus",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"royal-blue",
+				"gold",
+				"red"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"spreads its wings",
+				"sun disc flares",
+				"rises out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Highest-paying symbol: a jewelled Horus falcon with spread blue-scaled wings, a red sun disc and ankhs in its talons, on a framed hieroglyph tile.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "5a5352ab-15c4-4b5b-9568-769717549dc4",
+			"file": "legacyofdead_HP2_Tutankhamun.png",
+			"role": "symbol",
+			"subject": "tutankhamun",
+			"tier": "high",
+			"pose": "portrait",
+			"framing": "head",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"royal-blue",
+				"purple"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"eyes light up",
+				"golden shine sweeps across the mask",
+				"slowly turns toward the camera"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Tutankhamun's golden death mask with a blue and gold striped nemes headdress, on a purple framed tile.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "1bf09134-c5d2-4ce7-b7e0-9368ee4b4df8",
+			"file": "legacyofdead_HP3_Anubis.png",
+			"role": "symbol",
+			"subject": "anubis",
+			"tier": "high",
+			"pose": "portrait",
+			"framing": "head",
+			"alpha": true,
+			"palette": [
+				"black",
+				"gold",
+				"red",
+				"jade-green"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"turns his head toward the camera",
+				"eyes glow gold",
+				"ears twitch"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make him attack or bare teeth"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Anubis, the jackal-headed god: black head with a gold eye and a red and gold striped headdress, on a green framed tile.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "10515ea3-7c5d-4d76-918a-5ab7598993a0",
+			"file": "legacyofdead_HP4_Mummy.png",
+			"role": "symbol",
+			"subject": "mummy-pharaoh",
+			"tier": "high",
+			"pose": "portrait",
+			"framing": "half_body",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"royal-blue",
+				"bone-grey"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"eyes glow",
+				"raises the crook",
+				"sits up out of a sarcophagus"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make it gory or frightening"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Undead pharaoh with white eyes and a wrinkled face, wearing a blue and gold cobra crown and holding the crook, on a blue framed tile.",
+			"notes": "Framed tile exactly as it appears on the reels; there is no frameless version."
+		},
+		{
+			"assetId": "f5239777-82cc-4b21-aae8-b03bdade643c",
+			"file": "legacyofdead_LP1_10.png",
+			"role": "symbol",
+			"subject": "ten",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying 10 royal in glossy blue with gold trim and a gold diamond inlay; transparent background."
+		},
+		{
+			"assetId": "d8a28fdf-c7ea-4ba9-8955-cba2d3a29aaa",
+			"file": "legacyofdead_LP2_J.png",
+			"role": "symbol",
+			"subject": "jack",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying J royal in glossy green with gold trim and a gold diamond inlay; transparent background."
+		},
+		{
+			"assetId": "c15c37a0-f5ad-4e19-87b6-512f44dfa3d4",
+			"file": "legacyofdead_LP3_Q.png",
+			"role": "symbol",
+			"subject": "queen",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying Q royal in glossy purple with gold trim and a gold diamond inlay; transparent background."
+		},
+		{
+			"assetId": "e1cd1cbf-4699-4943-8a84-584ca99b0e21",
+			"file": "legacyofdead_LP4_K.png",
+			"role": "symbol",
+			"subject": "king",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"teal",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying K royal in glossy teal with gold trim and a gold diamond inlay; transparent background."
+		},
+		{
+			"assetId": "ec05292c-76c4-4c14-b857-b42805ae2b38",
+			"file": "legacyofdead_LP5_A.png",
+			"role": "symbol",
+			"subject": "ace",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying A royal in glossy red with gold trim and a gold diamond inlay; transparent background."
+		},
+		{
+			"assetId": "9eab3661-88a9-4284-bc44-bb8134abc41a",
+			"file": "legacyofdead_Scatter_altar.png",
+			"role": "symbol",
+			"subject": "altar-scatter",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"red",
+				"amber"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"gem flashes",
+				"brazier flames rise",
+				"light beam shoots up from the altar"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook",
+				"packshot"
+			],
+			"description": "The scatter: a golden altar with a winged scarab, a red gem and a flaming brazier, in its red and gold reel frame. Three or more trigger free spins; it was the symbol that filled the top row in the recorded big win."
+		},
+		{
+			"assetId": "becee002-c53d-4292-926d-555b06a5be5a",
+			"file": "legacyofdead_altar.png",
+			"role": "prop",
+			"subject": "altar",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"red"
+			],
+			"can_do": [
+				"floats",
+				"gem flashes"
+			],
+			"must_not": [
+				"scale above its size"
+			],
+			"use_in": [],
+			"description": "The scatter altar on its own without the frame: gold, scarab, red gem, small brazier.",
+			"notes": "Only 265 x 240 px and has a stray blue line along the bottom edge. Too small for ads; a larger cut-out of the altar would be useful."
+		},
+		{
+			"assetId": "647967f3-7a27-45e6-9674-e6dd664f2743",
+			"file": "legacyofdead_reels.png",
+			"role": "frame",
+			"subject": "reel-frame",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"deep-brown",
+				"gold",
+				"royal-blue"
+			],
+			"can_do": [
+				"floats in front of the background",
+				"slides in"
+			],
+			"must_not": [
+				"stretch to a different reel count"
+			],
+			"use_in": [
+				"gameplay_overlay"
+			],
+			"description": "Empty five-reel frame: dark brown reel columns separated by gold and blue beaded dividers, matching the game."
+		},
+		{
+			"assetId": "da8a6305-04c7-4376-baee-6ae4cdd2fd71",
+			"file": "legacyofdead_ospt.png",
+			"role": "panel",
+			"subject": "cartouche-plaque",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"sand",
+				"red"
+			],
+			"can_do": [
+				"scales in",
+				"gem flashes"
+			],
+			"must_not": [],
+			"use_in": [
+				"win_module",
+				"packshot"
+			],
+			"description": "Empty oval gold cartouche with a sand-coloured centre and a red gem on its right end; a natural backing for a win amount or offer."
+		},
+		{
+			"assetId": "d5affdc8-8491-47c8-b445-7ebbec8b6e7e",
+			"file": "legacyofdead_popup.png",
+			"role": "panel",
+			"subject": "papyrus-scroll",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"parchment",
+				"gold",
+				"teal"
+			],
+			"can_do": [
+				"unrolls",
+				"scales in"
+			],
+			"must_not": [],
+			"use_in": [
+				"win_module",
+				"packshot"
+			],
+			"description": "Empty papyrus scroll with faint hieroglyphs and lotus corners; a backing for short copy."
+		},
+		{
+			"assetId": "793e9a77-b601-4ab0-b8bc-a5fa6dceb592",
+			"file": "legacyofdead_paytable.png",
+			"role": "panel",
+			"subject": "leather-panel",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"brown",
+				"gold"
+			],
+			"can_do": [
+				"scales in"
+			],
+			"must_not": [],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Empty brown leather panel with a studded gold border, used by the game behind its paytable."
+		},
+		{
+			"assetId": "7013c06d-0bfd-4452-a5c7-a5d3ca9953cf",
+			"file": "legacyofdead_Gamble.png",
+			"role": "panel",
+			"subject": "gamble-panel",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"brown",
+				"gold",
+				"red"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The game's gamble screen: pick a colour (pays x2) or a suit (pays x4).",
+			"notes": "Not for ads: promoting the gamble feature is a compliance risk."
+		},
+		{
+			"assetId": "85f772b4-95e9-427f-b55f-890953984de5",
+			"file": "legacyofdead_poster_horizontal.jpg",
+			"role": "key_art",
+			"subject": "poster-horizontal",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"amber",
+				"deep-brown"
+			],
+			"can_do": [
+				"slow push-in",
+				"light beams sweep"
+			],
+			"must_not": [
+				"crop off the logo",
+				"place copy over the logo"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Landscape key art: the golden altar under light beams in the temple hall, with the logo across the bottom."
+		},
+		{
+			"assetId": "635d0bb1-c13a-456f-94a5-825d1e114890",
+			"file": "legacyofdead_poster_vertical.jpg",
+			"role": "key_art",
+			"subject": "poster-vertical",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"amber",
+				"deep-brown"
+			],
+			"can_do": [
+				"slow push-in",
+				"light beams sweep"
+			],
+			"must_not": [
+				"crop off the logo",
+				"place copy over the logo"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Portrait key art: the golden altar under light beams in the temple hall, with the logo across the bottom. Suits Reels and Stories."
+		},
+		{
+			"assetId": "4dd6305e-300f-4419-842d-f6102bb4f5fc",
+			"file": "legacyofdead_webclip_icon_1500.png",
+			"role": "key_art",
+			"subject": "game-icon",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"red",
+				"royal-blue"
+			],
+			"can_do": [
+				"scales in",
+				"spins in"
+			],
+			"must_not": [
+				"recolour",
+				"crop"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Round game icon: the golden altar in a blue roundel with the stacked logo over the bottom edge."
+		},
+		{
+			"assetId": "4c877a33-4c65-4611-9844-f9ad304a5c6c",
+			"file": "legacyofdead_webclip_icon_500.png",
+			"role": "key_art",
+			"subject": "game-icon-500",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"red",
+				"royal-blue"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The round game icon at 500 px.",
+			"notes": "Same art as the 1500 px icon; use that one."
+		},
+		{
+			"assetId": "ac365afa-b455-461a-ac65-2da152487273",
+			"file": "legacyofdead_webclip_icon_300.png",
+			"role": "key_art",
+			"subject": "game-icon-300",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"red",
+				"royal-blue"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The round game icon at 300 px.",
+			"notes": "Same art as the 1500 px icon; use that one."
+		}
+	],
+	"motion": [
+		{
+			"motionFileId": "31882ccc-195e-4c58-b534-09d5e8557f73",
+			"file": "LoD_US_BW_desktop.mp4",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 9.967,
+			"segments": [
+				{
+					"start": 0,
+					"end": 9.967,
+					"quality": 4,
+					"events": {
+						"spin_start": 0.333,
+						"reel_stops": [
+							1.867,
+							2.133,
+							4.2,
+							5.667,
+							5.967
+						],
+						"reels_stop": 5.967,
+						"still_grid": [
+							5.967,
+							6.167
+						]
+					},
+					"win": {
+						"start": 6.167,
+						"count_end": 9.0,
+						"amount": 35200,
+						"bet": 50,
+						"unit": "coins"
+					},
+					"notes": "Two altars land on reels 1 and 2, reels 3 to 5 spin on in anticipation, and five altars fill the top row. The win line pays 25,000 and the counter climbs to 35,200 coins with a coin shower. The grid holds still for only 0.2 s before the win presentation starts, so the recorded win is the win module here."
+				}
+			],
+			"cautions": [
+				"The game's balance and bet bar shows US dollar amounts from a demo account; crop or mask it.",
+				"Browser-style status strip along the very bottom edge; crop it."
+			],
+			"crop": [
+				300,
+				30,
+				1320,
+				835
+			]
+		},
+		{
+			"motionFileId": "0a1ad401-45e0-4b3d-b109-17958ec1af20",
+			"file": "LoD_US_BW_MLandscape.mp4",
+			"device": "mobile_landscape",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 9.967,
+			"segments": [
+				{
+					"start": 0,
+					"end": 9.967,
+					"quality": 4,
+					"events": {
+						"spin_start": 0.767,
+						"reel_stops": [
+							2.267,
+							2.533,
+							4.533,
+							6.033,
+							6.333
+						],
+						"reels_stop": 6.333,
+						"still_grid": [
+							6.333,
+							6.567
+						]
+					},
+					"win": {
+						"start": 6.567,
+						"count_end": 9.1,
+						"amount": 35200,
+						"bet": 50,
+						"unit": "coins"
+					},
+					"notes": "Two altars land on reels 1 and 2, reels 3 to 5 spin on in anticipation, and five altars fill the top row. The win line pays 25,000 and the counter climbs to 35,200 coins with a coin shower. The grid holds still for only 0.2 s before the win presentation starts, so the recorded win is the win module here."
+				}
+			],
+			"cautions": [
+				"The game's balance and bet bar shows US dollar amounts from a demo account; crop or mask it.",
+				"A green touch indicator shows over the right side before the spin (0 to 0.7 s)."
+			],
+			"crop": [
+				250,
+				20,
+				1430,
+				940
+			]
+		},
+		{
+			"motionFileId": "f8151698-f7b2-4d64-bae7-b502ee5c703c",
+			"file": "LoD_US_BW_MPortrait.mp4",
+			"device": "mobile_portrait",
+			"width": 1080,
+			"height": 1920,
+			"fps": 30,
+			"duration": 10.0,
+			"segments": [
+				{
+					"start": 0,
+					"end": 10.0,
+					"quality": 4,
+					"events": {
+						"spin_start": 0.467,
+						"reel_stops": [
+							1.967,
+							2.033,
+							4.3,
+							5.767,
+							6.067
+						],
+						"reels_stop": 6.067,
+						"still_grid": [
+							6.067,
+							6.267
+						]
+					},
+					"win": {
+						"start": 6.267,
+						"count_end": 9.1,
+						"amount": 35200,
+						"bet": 50,
+						"unit": "coins"
+					},
+					"notes": "Two altars land on reels 1 and 2, reels 3 to 5 spin on in anticipation, and five altars fill the top row. The win line pays 25,000 and the counter climbs to 35,200 coins with a coin shower. The grid holds still for only 0.2 s before the win presentation starts, so the recorded win is the win module here."
+				}
+			],
+			"cautions": [
+				"The game's balance and bet bar shows US dollar amounts from a demo account; crop or mask it.",
+				"The message bar under the reels says 'Unlimited Free Spins!' during the spin (demo text); mask it, an ad must not show it.",
+				"A green touch indicator shows under the reels before the spin (0 to 0.4 s)."
+			],
+			"crop": [
+				0,
+				260,
+				1080,
+				860
+			]
+		}
+	],
+	"gaps": [
+		{
+			"item": "Win screen pieces",
+			"level": "required",
+			"note": "No big-win banner, win type or coin PNGs. The recorded win can stand in for the pilot, but separate pieces let the win module be rebuilt cleanly for each format."
+		},
+		{
+			"item": "Frameless cut-outs of the high symbols",
+			"level": "recommended",
+			"note": "Horus, Tutankhamun, Anubis and the pharaoh exist only as framed reel tiles. Transparent cut-outs at 2000 px or more make better hook start frames and packshots. The game has no separate main character."
+		},
+		{
+			"item": "Larger altar cut-out",
+			"level": "recommended",
+			"note": "The frameless altar is only 265 px wide."
+		},
+		{
+			"item": "More spins per video",
+			"level": "recommended",
+			"note": "Each video holds one big-win spin. A few ordinary spins that end on a still grid for 2 to 3 seconds would give the script more to choose from."
+		},
+		{
+			"item": "Game number font",
+			"level": "recommended",
+			"note": "Lets the win counter use the game's own figures instead of the brand font."
+		},
+		{
+			"item": "Provider brand guide",
+			"level": "recommended",
+			"note": "None uploaded. Add Play'n GO's guide if there is one, or note that there isn't."
+		}
+	]
+}

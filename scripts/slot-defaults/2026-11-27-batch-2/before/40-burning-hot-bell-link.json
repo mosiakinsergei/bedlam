@@ -1,0 +1,380 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 4,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.2,
+			"stagger": 0.12,
+			"bounce": 0.35,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#4b8502",
+			"animate": true,
+			"ambient": "embers",
+			"dim": 0.34,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "panel",
+			"scale": 0.98,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "gold",
+				"fill": "#061c10",
+				"fillAlpha": 1,
+				"edge": "#80651f",
+				"edge2": "#c6a848",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-cherry.png",
+					"weight": 3
+				},
+				{
+					"id": "low-lemon.png",
+					"weight": 3
+				},
+				{
+					"id": "low-orange.png",
+					"weight": 3
+				},
+				{
+					"id": "low-plum.png",
+					"weight": 3
+				},
+				{
+					"id": "high-bell.png",
+					"weight": 2
+				},
+				{
+					"id": "high-grapes.png",
+					"weight": 2
+				},
+				{
+					"id": "high-seven.png",
+					"weight": 2
+				},
+				{
+					"id": "high-watermelon.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.96,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 1,
+						"symbol": "low-lemon.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 125,
+				"hold": 2.8,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "reel",
+						"reel": 1,
+						"symbol": "wild.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "reel",
+						"reel": 3,
+						"symbol": "wild.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "cells",
+						"cells": [
+							[
+								0,
+								2
+							],
+							[
+								2,
+								2
+							],
+							[
+								4,
+								2
+							]
+						],
+						"symbol": "high-seven.png",
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "flames",
+			"color": "#c51010",
+			"color2": "#ffd27a",
+			"dimOthers": 0.4,
+			"payline": true,
+			"lineColor": "#ff6a1a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": false,
+			"afterSpin": -1,
+			"title": null,
+			"amount": null,
+			"countUp": 2,
+			"duration": 3,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "titan",
+				"fill": [
+					"#174b08",
+					"#48a91a",
+					"#a5e45b",
+					"#1d5b0b"
+				],
+				"outlines": [
+					{
+						"color": "#d9be55",
+						"width": 0.045
+					},
+					{
+						"color": "#14250a",
+						"width": 0.035
+					}
+				],
+				"extrude": {
+					"depth": 0.08,
+					"angle": 90,
+					"color": "#173a08"
+				},
+				"bevel": 0.75,
+				"highlight": "#e4f4a0",
+				"glow": null,
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.72,
+				"stack": false,
+				"shine": false
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.5,
+				"fill": [
+					"#f8dc71",
+					"#d1a836"
+				],
+				"outline": "#6a420b",
+				"outlineWidth": 0.05,
+				"highlight": "#fff0a3",
+				"amount": {
+					"fill": [
+						"#fff7b0",
+						"#f2ca55"
+					],
+					"outline": "#613b08",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "glow",
+				"colors": [
+					"#ed00f2",
+					"#ed00f2"
+				],
+				"rays": 0,
+				"rayColor": "#ed00f2",
+				"dim": 0,
+				"tint": 1,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "flat",
+				"colors": [
+					"#e9bd28",
+					"#fff17c",
+					"#a66308"
+				],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#80500a"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.92,
+					"top": 0.283,
+					"header": true,
+					"title": 0.33,
+					"amount": 0.57,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.854,
+					"x": 0,
+					"logo": "top",
+					"title": 0.05,
+					"amount": 0.86,
+					"y": -0.069
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.1,
+				"plaque": 0,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "embers",
+				"element": "ember",
+				"count": 30,
+				"size": [
+					10,
+					30
+				],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "land:1",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "add",
+				"tint": "#ff8a2a",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.03,
+			"shake": 0.1,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.4
+		},
+		"colors": {
+			"accent": "#ff6a1a",
+			"glow": "#ff6a1a"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "jackpots",
+			"id": "jackpots",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"items": [
+				{
+					"label": "♣",
+					"value": null,
+					"color": "#111111"
+				},
+				{
+					"label": "♦",
+					"value": null,
+					"color": "#111111"
+				},
+				{
+					"label": "♥",
+					"value": null,
+					"color": "#111111"
+				},
+				{
+					"label": "♠",
+					"value": null,
+					"color": "#111111"
+				}
+			],
+			"layout": "row",
+			"art": null
+		}
+	]
+}

@@ -1,0 +1,938 @@
+{
+	"schema": 1,
+	"game": {
+		"slug": "break-the-sweet-bank",
+		"description": "Octoplay slot set in a pink candy shop in a snowy sweet village. The symbols are glossy jelly pig heads (gold with a bow tie, pink with glasses, red, green and blue) and candy treats (waffles, cupcakes, donuts, macarons). A row of piggy banks sits above the reels and cracks open to reveal multipliers, and a rainbow lollipop with a pig snout is the Super Bonus symbol. The gold pig with a purple bow tie is the mascot. The look is pastel pink, cream and mint with glossy saturated candy colours.",
+		"theme": [
+			"candy",
+			"piggy-bank",
+			"sweets",
+			"winter"
+		],
+		"mechanic": "6 reels x 5 rows, tumbling wins for clusters of matching symbols anywhere on the grid (pay rule inferred from the footage)",
+		"features": [
+			"Winning symbols disappear and new ones tumble in until no more wins land",
+			"Piggy banks above each reel crack open to reveal multipliers (x3 seen in the footage)",
+			"Super Bonus lollipop symbols lead to a Bonus Game where the piggy-bank multipliers stay for the whole feature",
+			"Extra Chance button for a higher-cost bet (not for ads)"
+		],
+		"default_treatment": "floating-frame",
+		"win_style": {
+			"font": "rounded",
+			"gradient": [
+				"#FFFDE6",
+				"#FFEA5C",
+				"#FFC21A",
+				"#F59400"
+			],
+			"stroke": "#D3127A",
+			"glow": "#FFFFFFB3"
+		}
+	},
+	"assets": [
+		{
+			"assetId": "2a8e45ab-d9bf-41ea-a053-7232061ed9ec",
+			"file": "logo1.png",
+			"role": "logo",
+			"subject": "game-logo-pig",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"hot-pink",
+				"gold",
+				"sky-blue"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"bounces in"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "Stacked Break the Sweet Bank wordmark: glossy green BREAK, a small blue 'the', hot-pink SWEET and gold BANK, each with a cream and pink candy outline. The gold piggy-bank mascot with a purple bow tie sits between BREAK and the. Transparent background, 765 x 955."
+		},
+		{
+			"assetId": "bb4966c1-3a02-4a1d-819e-7570570af653",
+			"file": "logo2.png",
+			"role": "logo",
+			"subject": "game-logo-lollipop",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"hot-pink",
+				"gold",
+				"rainbow"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"bounces in",
+				"lollipop spins"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "The same stacked wordmark with the rainbow swirl lollipop (pig snout in the centre) between BREAK and the instead of the pig. Transparent background, 765 x 955.",
+			"notes": "The in-game logo is a different, wide one-line lockup (BREAK the over SWEET-lollipop-BANK); neither PNG matches it exactly."
+		},
+		{
+			"assetId": "6bee3af9-36e5-419d-ad2e-c8f6cc293462",
+			"file": "BSB pigggy.png",
+			"role": "symbol",
+			"subject": "gold-pig",
+			"tier": "high",
+			"pose": "portrait",
+			"framing": "head",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"purple",
+				"pink"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"bounces",
+				"winks",
+				"bow tie wiggles",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the face",
+				"make it look frightening"
+			],
+			"use_in": [
+				"hook",
+				"win_module",
+				"packshot"
+			],
+			"description": "Glossy gold jelly pig head with whiskers and a purple bow tie, outlined in pink. It is the yellow pig symbol on the reels and the mascot in the logo, so it doubles as the game's character.",
+			"notes": "Only 596 x 528 px; fine as a small accent or win-module icon, soft if scaled to fill a hook frame."
+		},
+		{
+			"assetId": "07717f15-e5d2-4df1-9f32-d02e29f73c22",
+			"file": "BSB Candy.png",
+			"role": "symbol",
+			"subject": "lollipop-bonus",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"rainbow",
+				"hot-pink",
+				"pink"
+			],
+			"can_do": [
+				"spins",
+				"glows when it lands",
+				"sparkles",
+				"pulses"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"add 'bonus' wording without the operator's approval"
+			],
+			"use_in": [
+				"hook",
+				"win_module",
+				"transition"
+			],
+			"description": "Rainbow swirl lollipop with a pink pig snout in the centre, outlined in pink; transparent background. It is the bonus symbol's artwork without the 'SUPER BONUS' lettering it carries on the reels, and the O in the in-game logo.",
+			"notes": "528 x 530 px; good as a spinning transition wipe or small accent."
+		},
+		{
+			"assetId": "4b4b560a-973f-4141-be54-f97cff1d2f2a",
+			"file": "bg.jpg",
+			"role": "background",
+			"subject": "candy-village-street",
+			"alpha": false,
+			"palette": [
+				"snow-white",
+				"pink",
+				"mint",
+				"sky-blue"
+			],
+			"can_do": [
+				"slow push-in down the street",
+				"snow falls",
+				"light glows from the far end"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"hook",
+				"gameplay_overlay"
+			],
+			"description": "Snowy candy village street: gingerbread and frosted cake houses with candy-cane trims on both sides, a snowy path with a candy-stripe edge leading to a bright white haze in the centre. No logo or text, 1000 x 1000. The bright empty centre is a natural place for the logo or the reels.",
+			"notes": "Only 1000 px square, so it softens in 1080 x 1920 and needs letterboxing or a crop for 1.91:1. It is not the in-game backdrop (the game uses a pink candy shop with trumpet-playing pig statues)."
+		},
+		{
+			"assetId": "18b088ee-390c-49ae-8cd0-861ca8d68d80",
+			"file": "breakTheSweetBank1000x1000Char.jpg",
+			"role": "key_art",
+			"subject": "tile-square-pig",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [
+				"slow push-in",
+				"snow drifts down"
+			],
+			"must_not": [
+				"crop off the logo",
+				"place copy over the logo"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Square key art: the colour logo with the gold pig mascot over the snowy candy village street. 1000 x 1000."
+		},
+		{
+			"assetId": "bbcd930a-9548-44d6-b593-788bc5f5834f",
+			"file": "breakTheSweetBank1000x1000NoChar.jpg",
+			"role": "key_art",
+			"subject": "tile-square-lollipop",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [
+				"slow push-in",
+				"snow drifts down"
+			],
+			"must_not": [
+				"crop off the logo",
+				"place copy over the logo"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Square key art: the colour logo with the rainbow lollipop instead of the pig, over the snowy candy village street. 1000 x 1000."
+		},
+		{
+			"assetId": "f8968d41-015d-430f-ad49-179ce5441455",
+			"file": "breakTheSweetBank1000x1000Wht.jpg",
+			"role": "key_art",
+			"subject": "tile-square-white-logo",
+			"alpha": false,
+			"palette": [
+				"snow-white",
+				"black",
+				"gold",
+				"pink"
+			],
+			"can_do": [
+				"slow push-in",
+				"snow drifts down"
+			],
+			"must_not": [
+				"crop off the logo",
+				"place copy over the logo"
+			],
+			"use_in": [
+				"packshot"
+			],
+			"description": "Square key art: the logo in plain white letters with black outlines and the gold pig, over the snowy candy village street. 1000 x 1000.",
+			"notes": "Use where the colour logo clashes with the brand; the colour version is the default."
+		},
+		{
+			"assetId": "9dfa8799-df82-42ba-9a1d-39167062066b",
+			"file": "breakTheSweetBank1x1Char.jpg",
+			"role": "key_art",
+			"subject": "tile-square-pig-512",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The square pig key art at 512 px.",
+			"notes": "Same art as the 1000 px tile; use that one."
+		},
+		{
+			"assetId": "68388638-f2c3-4182-a43a-12631e63ac36",
+			"file": "breakTheSweetBank1x1NoChar.jpg",
+			"role": "key_art",
+			"subject": "tile-square-lollipop-512",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The square lollipop key art at 512 px.",
+			"notes": "Same art as the 1000 px tile; use that one."
+		},
+		{
+			"assetId": "ccbd415e-2153-47a4-927c-3c3217e6a2fd",
+			"file": "breakTheSweetBank1x1Wht.jpg",
+			"role": "key_art",
+			"subject": "tile-square-white-logo-512",
+			"alpha": false,
+			"palette": [
+				"snow-white",
+				"black",
+				"gold",
+				"pink"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The square white-logo key art at 512 px.",
+			"notes": "Same art as the 1000 px tile; use that one."
+		},
+		{
+			"assetId": "b06035bb-3bae-4d59-82ad-63a00f213b65",
+			"file": "breakTheSweetBank3x4Char.jpg",
+			"role": "key_art",
+			"subject": "tile-portrait-pig",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait 3:4 lobby tile: the colour logo with the gold pig over the candy village. 354 x 472.",
+			"notes": "Lobby tile; too small for ads."
+		},
+		{
+			"assetId": "e16fa287-77d3-4801-800b-9a041e5dbd3b",
+			"file": "breakTheSweetBank3x4NoChar.jpg",
+			"role": "key_art",
+			"subject": "tile-portrait-lollipop",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait 3:4 lobby tile: the colour logo with the lollipop over the candy village. 354 x 472.",
+			"notes": "Lobby tile; too small for ads."
+		},
+		{
+			"assetId": "985596b4-7f7c-47f4-b926-4614a93560be",
+			"file": "breakTheSweetBank3x4Wht.jpg",
+			"role": "key_art",
+			"subject": "tile-portrait-white-logo",
+			"alpha": false,
+			"palette": [
+				"snow-white",
+				"black",
+				"gold",
+				"pink"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Portrait 3:4 lobby tile: the white logo with the gold pig over the candy village. 354 x 472.",
+			"notes": "Lobby tile; too small for ads."
+		},
+		{
+			"assetId": "98e47e58-e191-41ff-9e28-d61288951f74",
+			"file": "breakTheSweetBank4x3Char.jpg",
+			"role": "key_art",
+			"subject": "tile-landscape-pig",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape 4:3 lobby tile: the colour logo with the gold pig between candy houses. 472 x 354.",
+			"notes": "Lobby tile; too small for ads."
+		},
+		{
+			"assetId": "6b559dbe-9c3d-43d0-8a71-c2f07274fc95",
+			"file": "breakTheSweetBank4x3NoChar.jpg",
+			"role": "key_art",
+			"subject": "tile-landscape-lollipop",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"green",
+				"gold",
+				"snow-white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape 4:3 lobby tile: the colour logo with the lollipop between candy houses. 472 x 354.",
+			"notes": "Lobby tile; too small for ads."
+		},
+		{
+			"assetId": "80c78362-8dfb-4517-9514-a039146cce61",
+			"file": "breakTheSweetBank4x3Wht.jpg",
+			"role": "key_art",
+			"subject": "tile-landscape-white-logo",
+			"alpha": false,
+			"palette": [
+				"snow-white",
+				"black",
+				"gold",
+				"pink"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Landscape 4:3 lobby tile: the white logo with the gold pig between candy houses. 472 x 354.",
+			"notes": "Lobby tile; too small for ads."
+		},
+		{
+			"assetId": "142e9bf5-6717-42a1-95c9-75a39441b1f4",
+			"file": "sweet-bank-slot-win.png",
+			"role": "win_screen",
+			"subject": "base-game-win-screenshot",
+			"alpha": false,
+			"palette": [
+				"pink",
+				"gold",
+				"cream",
+				"mint"
+			],
+			"can_do": [],
+			"must_not": [
+				"show the browser or macOS chrome",
+				"show the demo balance or bet bar"
+			],
+			"use_in": [],
+			"description": "4K screenshot of a base-game win: the pink candy shop backdrop with trumpet-playing pig statues, the row of gold and crystal piggy banks above the 6x5 grid, a Super Bonus lollipop on reel 2 and the 20.00 win banner over the reels and in the top counter.",
+			"notes": "Full desktop screenshot with Firefox, the macOS menu bar, a tab sidebar and the demo balance bar (opaque, no transparency). Reference for the in-game look and as a style reference for generated scenes; not a clean asset for compositing."
+		},
+		{
+			"assetId": "b7bf1287-7980-4bf2-ab0f-7b498e59a0b2",
+			"file": "bsb_win_banner_empty.png",
+			"role": "win_screen",
+			"subject": "win-banner",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"pink",
+				"red",
+				"white"
+			],
+			"can_do": [
+				"scales in",
+				"pops in with a bounce",
+				"stripes shimmer"
+			],
+			"must_not": [
+				"stretch or skew",
+				"show a currency the market doesn't use"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "The game's on-grid win banner: a rounded rectangle with a red and white candy-stripe border and an empty translucent pink centre, ready for the win amount. 1027 x 251.",
+			"notes": "Cut from sweet-bank-slot-win.png (a 4K screenshot), so the edges are soft and the number was removed and the centre refilled with flat translucent pink. Set the amount in the game's gold numerals style (gold fill, dark red outline)."
+		},
+		{
+			"assetId": "725c8913-4d4d-4315-8179-15fb3dd89e1b",
+			"file": "bsb_win_counter_empty.png",
+			"role": "win_screen",
+			"subject": "win-counter",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"magenta",
+				"red",
+				"white"
+			],
+			"can_do": [
+				"scales in",
+				"counter ticks up inside it"
+			],
+			"must_not": [
+				"stretch or skew"
+			],
+			"use_in": [
+				"win_module",
+				"packshot"
+			],
+			"description": "The game's win counter plaque from above the grid: a magenta panel with a candy-stripe border and white icing drips along the top, number removed. 770 x 210.",
+			"notes": "Cut from sweet-bank-slot-win.png (a 4K screenshot), so the edges are soft and the icing above the panel is cut off flat because it blended into the background."
+		},
+		{
+			"assetId": "692b4f9e-3470-4578-a52f-468e66013362",
+			"file": "bsb_piggy_bank_gold.png",
+			"role": "prop",
+			"subject": "piggy-bank-gold",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"amber"
+			],
+			"can_do": [
+				"cracks open to reveal a multiplier",
+				"wobbles",
+				"shines"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"scale far above its size"
+			],
+			"use_in": [
+				"win_module",
+				"transition"
+			],
+			"description": "A cracked gold piggy bank from the row above the reels, smiling, three-quarter view. The game cracks these open to reveal multipliers. 294 x 271.",
+			"notes": "Cut from sweet-bank-slot-win.png (a 4K screenshot), so the edges are soft and small; use as an accent, not full-screen."
+		},
+		{
+			"assetId": "dee71190-300c-40e9-95fa-9157f4c95e6f",
+			"file": "bsb_piggy_bank_crystal.png",
+			"role": "prop",
+			"subject": "piggy-bank-crystal",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"ice-blue",
+				"white",
+				"gold"
+			],
+			"can_do": [
+				"sparkles",
+				"shatters to reveal a multiplier",
+				"shines"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"scale far above its size"
+			],
+			"use_in": [
+				"win_module",
+				"transition"
+			],
+			"description": "The faceted crystal-blue piggy bank from the row above the reels, smiling. 302 x 286.",
+			"notes": "Cut from sweet-bank-slot-win.png (a 4K screenshot), so the edges are soft and small; use as an accent, not full-screen."
+		}
+	],
+	"motion": [
+		{
+			"motionFileId": "c7f6525c-ab17-4eb8-91b6-857fde618411",
+			"file": "Break the Sweet Bank.mov",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1152,
+			"fps": 54.44,
+			"duration": 156.327,
+			"segments": [
+				{
+					"start": 15.9,
+					"end": 31.2,
+					"quality": 4,
+					"events": {
+						"spin_start": 16.0,
+						"reel_stops": [
+							16.95,
+							17.05,
+							17.15,
+							17.25,
+							17.3,
+							17.4
+						],
+						"reels_stop": 17.4,
+						"still_grid": [
+							17.5,
+							17.9
+						]
+					},
+					"win": {
+						"start": 17.9,
+						"count_end": 29.0,
+						"amount": 8.4,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "New grid drops in column by column. Blue macarons pay first (0.80), then several tumbles of cupcakes, waffles and pigs; two piggy banks crack at 26.5 s and add their values. The top-right counter reaches 8.40 at 27.3 s and the on-grid banner counts to EUR 8.40 at 29.0 s. 2.1x the bet."
+				},
+				{
+					"start": 44.2,
+					"end": 48.6,
+					"quality": 2,
+					"events": {
+						"spin_start": 44.3,
+						"reel_stops": [
+							45.25,
+							45.3,
+							45.35,
+							45.4,
+							45.45,
+							45.55
+						],
+						"reels_stop": 45.55,
+						"still_grid": [
+							45.6,
+							46.1
+						]
+					},
+					"win": {
+						"start": 46.2,
+						"count_end": 47.4,
+						"amount": 2.8,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "Fast autoplay spin: a cluster of green pigs on reels 4 to 6 pops and the counter reaches 2.80 after one tumble. Less than the 4.00 stake and no closing banner."
+				},
+				{
+					"start": 61.1,
+					"end": 70.5,
+					"quality": 4,
+					"events": {
+						"spin_start": 61.2,
+						"reel_stops": [
+							62.15,
+							62.2,
+							62.25,
+							62.3,
+							62.35,
+							62.4
+						],
+						"reels_stop": 62.4,
+						"still_grid": [
+							62.5,
+							63.4
+						]
+					},
+					"win": {
+						"start": 63.5,
+						"count_end": 69.2,
+						"amount": 6.8,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "Blue macarons and yellow pigs pay first (2.80), a later tumble of blue pigs adds 4.00, and the banner counts to EUR 6.80 at 69.2 s. 1.7x the bet."
+				},
+				{
+					"start": 70.5,
+					"end": 80.0,
+					"quality": 3,
+					"events": {
+						"spin_start": 70.6,
+						"reel_stops": [
+							71.5,
+							71.55,
+							71.6,
+							71.65,
+							71.7,
+							71.75
+						],
+						"reels_stop": 71.75,
+						"still_grid": [
+							71.8,
+							72.8
+						]
+					},
+					"win": {
+						"start": 72.9,
+						"count_end": 78.6,
+						"amount": 5.2,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "A Super Bonus lollipop lands on reel 5. Blue macarons pay first (2.00), pink donuts and cupcakes tumble in for more, and the banner counts to EUR 5.20 at 78.6 s. 1.3x the bet."
+				},
+				{
+					"start": 85.1,
+					"end": 92.6,
+					"quality": 2,
+					"events": {
+						"spin_start": 85.2,
+						"reel_stops": [
+							86.15,
+							86.2,
+							86.25,
+							86.3,
+							86.35,
+							86.4
+						],
+						"reels_stop": 86.4,
+						"still_grid": [
+							86.5,
+							87.4
+						]
+					},
+					"win": {
+						"start": 87.5,
+						"count_end": 91.4,
+						"amount": 3.6,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "Blue macarons pay 0.80, then waffles and donuts tumble for 1.60 and 1.20; the counter reaches 3.60 at 91.4 s. Less than the stake and no closing banner."
+				},
+				{
+					"start": 106.1,
+					"end": 115.7,
+					"quality": 5,
+					"events": {
+						"spin_start": 106.2,
+						"reel_stops": [
+							107.15,
+							107.2,
+							107.25,
+							107.3,
+							107.35,
+							107.4
+						],
+						"reels_stop": 107.4,
+						"still_grid": [
+							107.5,
+							108.4
+						]
+					},
+					"win": {
+						"start": 108.5,
+						"count_end": 114.2,
+						"amount": 9.6,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "Best base-game win in the file. Cupcakes and waffles pay first (3.60), a big green-pig cluster tumbles in for 6.00, and the banner counts to EUR 9.60 at 114.2 s. 2.4x the bet."
+				},
+				{
+					"start": 118.1,
+					"end": 124.35,
+					"quality": 4,
+					"events": {
+						"spin_start": 118.2,
+						"reel_stops": [
+							119.15,
+							119.2,
+							119.25,
+							119.3,
+							119.35,
+							119.4
+						],
+						"reels_stop": 119.4,
+						"still_grid": [
+							119.5,
+							120.0
+						]
+					},
+					"win": {
+						"start": 120.1,
+						"count_end": 123.0,
+						"amount": 6.0,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "A Super Bonus lollipop lands on reel 6 and a large green-pig cluster pays 6.00 in one hit; the banner counts to EUR 6.00 at 123.0 s. Short and clean: 1.5x the bet."
+				},
+				{
+					"start": 124.35,
+					"end": 134.8,
+					"quality": 4,
+					"events": {
+						"spin_start": 124.4,
+						"reel_stops": [
+							125.35,
+							125.4,
+							125.45,
+							125.5,
+							125.55,
+							125.6
+						],
+						"reels_stop": 125.6,
+						"still_grid": [
+							125.7,
+							126.2
+						]
+					},
+					"win": {
+						"start": 126.3,
+						"count_end": 133.4,
+						"amount": 8.8,
+						"bet": 4,
+						"unit": "currency"
+					},
+					"notes": "A big red-pig cluster pays 6.00, a piggy bank above reel 2 cracks to show x3, more tumbles follow and the banner counts to EUR 8.80 at 133.4 s. The spin then triggers the Bonus Game (from 134.9 s). 2.2x the bet."
+				}
+			],
+			"cautions": [
+				"Screen recording of the desktop demo: BALANCE and WIN in euros at the top left and HELP / TOTAL BET / DEMO text along the bottom; the crop removes them.",
+				"The menu, autoplay, STAKE and EXTRA CHANCE buttons and the big spin button sit at the bottom right and touch the bottom edge of the reel frame; the crop stops just above them. Extra Chance is a higher-cost bet option, not for ads.",
+				"The macOS dock covers the bottom of the screen from about 3.5 to 6 s, and the stake selector (9 to 11.5 s) and autoplay settings panel (31.5 to 42.5 s) cover the reels; none of these fall inside a segment.",
+				"The mouse pointer is visible over the grid in places (for example 7 s and 29 s).",
+				"Variable frame rate screen capture (about 54 fps on average); conform to a constant rate before editing.",
+				"From 134.9 s to the end the recording shows only the Bonus Game intro screen with a START button, never pressed. Its piggy multipliers (x7, x6, x100) are an attract animation, not a real result; do not present them as a win.",
+				"Many quick dead spins between the segments (for example 14.0, 43.2, 48.7, 50.0 s)."
+			],
+			"crop": [
+				393,
+				15,
+				1164,
+				984
+			]
+		},
+		{
+			"motionFileId": "a1ed8bb3-4ae1-47c1-8269-23644c03d0f0",
+			"file": "sweet-bank-slot-win.mov",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1152,
+			"fps": 54.7,
+			"duration": 32.745,
+			"segments": [
+				{
+					"start": 6.6,
+					"end": 25.5,
+					"quality": 5,
+					"events": {
+						"spin_start": 6.7,
+						"reel_stops": [
+							7.75,
+							7.8,
+							7.85,
+							7.9,
+							7.95,
+							8.0
+						],
+						"reels_stop": 8.0,
+						"still_grid": [
+							8.0,
+							9.0
+						]
+					},
+					"win": {
+						"start": 9.1,
+						"count_end": 23.9,
+						"amount": 57,
+						"bet": 10,
+						"unit": "currency"
+					},
+					"notes": "Best win in the library for this game. Red pigs pay first and the counter climbs through 17.00, 29.00, 32.00 and 42.00 over several tumbles with the Super Bonus lollipop held on reel 2. A last cluster takes the on-grid banner from 28.21 to 57.00 at 23.9 s, and a EUR 57.00 toast shows at 25.3 s. 5.7x the EUR 10 bet."
+				},
+				{
+					"start": 26.8,
+					"end": 31.1,
+					"quality": 2,
+					"events": {
+						"spin_start": 26.9,
+						"reel_stops": [
+							27.5,
+							27.55,
+							27.6,
+							27.65,
+							27.7,
+							27.75
+						],
+						"reels_stop": 27.75,
+						"still_grid": [
+							27.8,
+							28.7
+						]
+					},
+					"win": {
+						"start": 28.8,
+						"count_end": 29.6,
+						"amount": 5,
+						"bet": 10,
+						"unit": "currency"
+					},
+					"notes": "A cluster of cupcakes and red pigs pays 5.00 in one hit; EUR 5.00 toast at 31.0 s. Less than the stake."
+				}
+			],
+			"cautions": [
+				"Starts mid-win: the first 4.4 s finish a spin already in progress (20.00 total, EUR 20.00 toast at 4.4 s) with no visible spin start, so it has no segment.",
+				"Game-only capture without browser chrome, but the demo BALANCE / WIN bar sits top left and HELP / TOTAL BET / DEMO along the bottom; the crop removes them.",
+				"The menu, spin count, STAKE and EXTRA CHANCE buttons touch the bottom right of the reel frame; the crop stops just above them and trims the lowest row slightly. Extra Chance is a higher-cost bet option, not for ads.",
+				"Quick dead spins at 4.4 to 6.6 s and 25.6 to 26.8 s.",
+				"Variable frame rate screen capture (about 55 fps on average); conform to a constant rate before editing."
+			],
+			"crop": [
+				393,
+				15,
+				1164,
+				984
+			]
+		}
+	],
+	"gaps": [
+		{
+			"item": "Win screen pieces",
+			"level": "recommended",
+			"note": "Banner, counter and piggy banks are now cut from the screenshot (bsb_win_*, bsb_piggy_bank_*). Clean source PNGs at higher resolution, a big-win title and coin art would still look sharper."
+		},
+		{
+			"item": "Bonus Game footage",
+			"level": "recommended",
+			"note": "No bonus round recording is available (Eli, 2026-10-06), so the 57.00 base-game win in sweet-bank-slot-win.mov is the hero moment. Neither recording plays the Bonus Game: the first stops on its intro screen and the second is base game only. Add one if a recording becomes possible."
+		},
+		{
+			"item": "Larger cut-outs of the pig and lollipop",
+			"level": "recommended",
+			"note": "BSB pigggy and BSB Candy are under 600 px. Transparent versions at 2000 px or more would make better hook frames and packshots."
+		},
+		{
+			"item": "Symbol set and piggy-bank PNGs",
+			"level": "recommended",
+			"note": "Only the gold pig and the lollipop are supplied. The other jelly pigs (red, green, blue, pink with glasses), the candy low symbols, the Super Bonus symbol with its lettering and the piggy banks above the reels (gold, cracked, crystal blue) are missing."
+		},
+		{
+			"item": "In-game backdrop and reel frame",
+			"level": "recommended",
+			"note": "The pink candy shop with its awning, trumpet-playing pig statues and empty reel frame appear only in the screenshot and footage, not as clean assets; bg.jpg is a different, snowy village scene at only 1000 px."
+		},
+		{
+			"item": "Wide key art",
+			"level": "recommended",
+			"note": "Key art exists only as squares up to 1000 px and small 4:3 / 3:4 tiles. A 1920 x 1080 and a 1080 x 1920 version (or a layered PSD) are needed for landscape and Stories end cards."
+		},
+		{
+			"item": "In-game one-line logo",
+			"level": "recommended",
+			"note": "The game shows a wide one-line logo with the lollipop as the O; only the stacked versions are in the library."
+		},
+		{
+			"item": "Provider brand guide",
+			"level": "recommended",
+			"note": "None uploaded. Add Octoplay's guide if there is one, or note that there isn't."
+		}
+	]
+}

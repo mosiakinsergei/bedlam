@@ -1,0 +1,65 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+	"vcs": {
+		"enabled": false,
+		"clientKind": "git",
+		"useIgnoreFile": false
+	},
+	"files": {
+		"ignoreUnknown": false,
+		"includes": [
+			"**/src/**/*",
+			"**/.vscode/**/*",
+			"**/index.html",
+			"**/vite.config.ts",
+			"!**/src/routeTree.gen.ts",
+			"!**/src/components/ui",
+			"!**/games-lists",
+			"!**/src/styles.css"
+		]
+	},
+	"formatter": {
+		"enabled": true,
+		"indentStyle": "tab"
+	},
+	"assist": { "actions": { "source": { "organizeImports": "on" } } },
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"preset": "recommended"
+		}
+	},
+	"overrides": [
+		{
+			"includes": [
+				"**/src/render/built-slot/engine/**",
+				"**/src/server/ai/built-slot-director.ts"
+			],
+			"linter": {
+				"rules": {
+					"style": { "useTemplate": "off" },
+					"complexity": {
+						"useOptionalChain": "off",
+						"noCommaOperator": "off"
+					},
+					"suspicious": {
+						"useIterableCallbackReturn": "off",
+						"noAssignInExpressions": "off",
+						"noImplicitAnyLet": "off",
+						"noGlobalIsFinite": "off",
+						"noGlobalIsNan": "off"
+					},
+					"correctness": {
+						"noUnusedFunctionParameters": "off",
+						"noUnusedVariables": "off"
+					}
+				}
+			}
+		}
+	],
+	"javascript": {
+		"formatter": {
+			"quoteStyle": "double"
+		}
+	}
+}

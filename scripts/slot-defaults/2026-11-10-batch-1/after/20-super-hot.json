@@ -1,0 +1,354 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 3,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.2,
+			"stagger": 0.12,
+			"bounce": 0.35,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#922718",
+			"animate": true,
+			"ambient": "embers",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "panel",
+			"scale": 1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "metal",
+				"fill": "#14060a",
+				"fillAlpha": 0.82,
+				"edge": "#d23a1a",
+				"edge2": "#ffd27a",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-cherry.png",
+					"weight": 3
+				},
+				{
+					"id": "low-lemon.png",
+					"weight": 3
+				},
+				{
+					"id": "low-orange.png",
+					"weight": 3
+				},
+				{
+					"id": "low-plum.png",
+					"weight": 3
+				},
+				{
+					"id": "high-grapes.png",
+					"weight": 2
+				},
+				{
+					"id": "high-watermelon.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.86,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 0,
+						"symbol": "low-lemon.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 188,
+				"hold": 2.8,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 1,
+						"symbol": "wild.png",
+						"from": 0,
+						"count": 5,
+						"win": true
+					},
+					{
+						"type": "row",
+						"row": 0,
+						"symbol": "high-watermelon.png",
+						"from": 0,
+						"count": 5,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "flames",
+			"color": "#ff6a1a",
+			"color2": "#ffd27a",
+			"dimOthers": 0.4,
+			"payline": true,
+			"lineColor": "#ff6a1a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": false,
+			"afterSpin": -1,
+			"title": null,
+			"amount": null,
+			"countUp": 2,
+			"duration": 3,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "bowlby",
+				"fill": [
+					"#fff0a0",
+					"#f39b20",
+					"#dc3515"
+				],
+				"outlines": [
+					{
+						"color": "#451b10",
+						"width": 0.06
+					},
+					{
+						"color": "#e2cb6b",
+						"width": 0.025
+					}
+				],
+				"extrude": {
+					"depth": 0.08,
+					"angle": 90,
+					"color": "#451b10"
+				},
+				"bevel": 0.35,
+				"highlight": "#fff5c8",
+				"glow": null,
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.4,
+				"stack": false,
+				"shine": false
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.5,
+				"fill": [
+					"#611710",
+					"#350d09"
+				],
+				"outline": "#451b10",
+				"outlineWidth": 0.04,
+				"highlight": "#e2cb6b",
+				"amount": {
+					"fill": [
+						"#fff0a0",
+						"#f39b20"
+					],
+					"outline": "#451b10",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "dim",
+				"colors": [
+					"#611710",
+					"#350d09"
+				],
+				"rays": 0,
+				"rayColor": "#bc321e",
+				"dim": 0.18,
+				"tint": 0.08,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "flat",
+				"colors": [
+					"#f2e98e",
+					"#d16a1e",
+					"#922718"
+				],
+				"emblem": "star",
+				"letter": "",
+				"outline": "#451b10"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.92,
+					"top": 0.335,
+					"header": true,
+					"title": 0.5,
+					"amount": 0.68,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.7,
+					"x": 0,
+					"logo": "top",
+					"title": 0.5,
+					"amount": 0.68,
+					"y": 0
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.1,
+				"plaque": 0,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "embers",
+				"element": "ember",
+				"count": 30,
+				"size": [
+					10,
+					30
+				],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "land:1",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "add",
+				"tint": "#ff8a2a",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.03,
+			"shake": 0.1,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.4
+		},
+		"colors": {
+			"accent": "#ff6a1a",
+			"glow": "#ff6a1a"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "jackpots",
+			"id": "jackpots",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"items": [
+				{
+					"label": "CLUBS",
+					"value": null,
+					"color": "#171717"
+				},
+				{
+					"label": "DIAMONDS",
+					"value": null,
+					"color": "#171717"
+				},
+				{
+					"label": "HEARTS",
+					"value": null,
+					"color": "#171717"
+				},
+				{
+					"label": "SPADES",
+					"value": null,
+					"color": "#171717"
+				}
+			],
+			"layout": "row",
+			"art": null
+		}
+	]
+}

@@ -1,0 +1,370 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 3,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#d8dff1",
+			"animate": true,
+			"ambient": "glitter",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 1.1,
+			"y": -18,
+			"tilt": 0,
+			"panel": {
+				"style": "glass",
+				"fill": "#292878",
+				"fillAlpha": 0.35,
+				"edge": "#62dcff",
+				"edge2": "#b1faff",
+				"radius": 0.035,
+				"dividers": false
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-10.png",
+					"weight": 3
+				},
+				{
+					"id": "low-a.png",
+					"weight": 3
+				},
+				{
+					"id": "low-j.png",
+					"weight": 3
+				},
+				{
+					"id": "low-k.png",
+					"weight": 3
+				},
+				{
+					"id": "low-q.png",
+					"weight": 3
+				},
+				{
+					"id": "high-bait-box.png",
+					"weight": 2
+				},
+				{
+					"id": "high-flamingo.png",
+					"weight": 2
+				},
+				{
+					"id": "high-rod.png",
+					"weight": 2
+				},
+				{
+					"id": "high-speedboat.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.78,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 0,
+						"symbol": "low-a.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 1.8,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 1,
+						"symbol": "high-bait-box.png",
+						"from": 0,
+						"count": 5,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "neon",
+			"color": "#e249ff",
+			"color2": "#ffd0f4",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#f4dbff",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "EPIC WIN",
+			"amount": 1875.5,
+			"countUp": 1.82,
+			"duration": 3.4,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "bowlby",
+				"fill": [
+					"#ff3b0b",
+					"#ff7a0b",
+					"#ffc21d",
+					"#fff044"
+				],
+				"outlines": [
+					{
+						"color": "#ffcf37",
+						"width": 0.025
+					},
+					{
+						"color": "#170d25",
+						"width": 0.085
+					}
+				],
+				"extrude": {
+					"depth": 0.13,
+					"angle": 90,
+					"color": "#432016"
+				},
+				"bevel": 0.45,
+				"highlight": "#fff3a1",
+				"glow": "#d82cff",
+				"arc": 0.38,
+				"tilt": 0,
+				"size": 1.32,
+				"stack": false,
+				"shine": false
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.8,
+				"fill": [
+					"#ffffff"
+				],
+				"outline": "#17101f",
+				"outlineWidth": 0.06,
+				"highlight": "#ffffff",
+				"amount": {
+					"fill": [
+						"#ffffff"
+					],
+					"outline": "#17101f",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "burst",
+				"colors": [
+					"#8d4cda",
+					"#21134f"
+				],
+				"rays": 0,
+				"rayColor": "#d947ff",
+				"dim": 0.15,
+				"tint": 0.22,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "art",
+				"colors": [
+					"#ffd15a",
+					"#f7a928",
+					"#a65318"
+				],
+				"emblem": "currency",
+				"letter": "€",
+				"outline": "#8d4a19"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.82,
+					"top": 0.23,
+					"header": true,
+					"title": 0.35,
+					"amount": 0.53,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.593,
+					"x": 0.01,
+					"logo": "top",
+					"title": 0.34,
+					"amount": 0.6,
+					"y": -0.039
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.3,
+				"plaque": 0.35,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 102,
+				"size": [
+					56,
+					111
+				],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "fisherman-neon-cowboy.png",
+				"at": "win",
+				"side": "right",
+				"height": 0.95,
+				"enter": "slide"
+			}
+		],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#e249ff",
+			"glow": "#ff3ad8"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": []
+}

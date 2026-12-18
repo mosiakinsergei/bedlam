@@ -1,0 +1,602 @@
+{
+	"catalog": {
+		"slug": "extra-chili",
+		"provider": "big-time-gaming",
+		"providerName": "Big Time Gaming",
+		"dir": "big-time-gaming/extra-chili",
+		"name": "Extra Chili",
+		"fields": {
+			"name": "Extra Chili",
+			"slug": "extra-chili",
+			"provider": "Big Time Gaming",
+			"category": "slot",
+			"grid": "Megaways: 6 reels, 2-7 symbols per reel, changing every spin, plus BTG's extra horizontal reel of 4 positions BELOW reels 2-5 (each reel alone or together with the extra reel holds up to 7 symbols); up to 117,649 Megaways (the provider sheet calls it \"6 x 7\")",
+			"pays": "Megaways, left-to-right adjacent reels regardless of symbol size, payouts multiplied by stake; no fixed lines; Dual Reactions (cascades) yes",
+			"features": "Dual Reactions: winning symbols disappear and new ones cascade from the top of the reels and from the right, the chillies on the bottom extra reel slide right to left to refill the reels above; Free Spins: land 3 scatters that spell H-O-T to win 8 free spins, every extra scatter adds 4 more; unlimited win multiplier in free spins that starts at 1x and rises by +1 after every reaction; free-spin scatters can land on the extra reel and award more spins; Free Spins Gamble: after the trigger a wheel lets you Collect or Gamble to raise 8 free spins up to 24 (first gamble 50/50, later stages 60/40 in the player's favour); Bonus Buy: 8 free spins for 40x stake",
+			"max_win": "24,236x stake",
+			"characters": "none",
+			"win_screens": "BIG WIN!, SUPER WIN!, MEGA WIN! (title plus a large gold counting amount over the reels, seen in the provider gameplay; no title art in the pack); regular wins show a big gold counting amount without a title; the win multiplier step-up shows a huge gold \"x5\"",
+			"notes": "Sorted from the BTG promo pack on 2026-10-24. The game is called \"Extra Chilli\" (two Ls) everywhere in the pack; the Bedlam slug/name use \"Chili\". Volatility very high, RTP 96.30%-96.63%, stake 0.20-20. Setting: a Mexican street market; the reels sit inside a wooden market stall under a red-and-white striped awning, hung with garlic and chilli strings. Free spins switch to an evening market background. Win amounts in the clips are in coins at stake 1.00. The provider gameplay is landscape only (desktop, 24 fps); there is no portrait or mobile recording.",
+			"paytable": "high-purple-chilli, high-red-chilli, high-blue-chilli, high-green-chilli, low-a, low-k, low-q, low-j, low-10, low-9; specials: wild, special-scatter-h, special-scatter-o, special-scatter-t, special-plus-4-spins, special-free-spins-scatter (purple is the top symbol per the provider sheet; the order of the other three chillies is not given)",
+			"pixi_notes": "Megaways grid of 6 tall wooden reel columns whose row count changes every spin (2-7 cells, squashed or stretched to fill the column), with a separate 4-cell horizontal reel along the bottom under reels 2-5 that scrolls right to left; show the \"XXXX MEGAWAYS\" counter plate above the reels. Spins drop symbols in; wins pop with splintering wood and green/red sparks, then Dual Reactions refill from the top and from the right (the bottom reel slides left). Symbols are glassy faceted crystal chillies (purple, red, blue, green) and gold-trimmed coloured card royals A-9 on dark wooden tiles; the wild is a bundle of fireworks with a WILD banner; H, O and T gold letter cards are the scatters. Signature moments: huge gold 3D numbers counting up in the middle of the reels while gold coins and coloured gem confetti burst out; in free spins a giant gold \"x5\" multiplier slam after each reaction and a \"BIG WIN!\" title over the counter. Colours: warm sunlit market, red-and-white awning, wood browns, gold, with jewel-tone chillies; free spins go to a golden evening light.",
+			"mechanic_class": "megaways",
+			"mechanic_detail": "Six Megaways reels with 2-7 rows each plus a horizontal extra reel spin; wins cascade (Dual Reactions) and free spins add unlimited multipliers.",
+			"slot_method": "pixi",
+			"slot_method_confidence": "medium",
+			"slot_method_reason": "Megaways with cascades and an extra horizontal reel; complete symbol set and backgrounds in the package, but the variable rows and extra reel make the layout demanding."
+		},
+		"symbols": [
+			{
+				"id": "high-blue-chilli.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/high-blue-chilli.png",
+				"tier": "high",
+				"words": "blue chilli",
+				"w": 1000,
+				"h": 1400,
+				"bbox": [18, 17, 977, 1379],
+				"color": "#35669d"
+			},
+			{
+				"id": "high-green-chilli.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/high-green-chilli.png",
+				"tier": "high",
+				"words": "green chilli",
+				"w": 1000,
+				"h": 1400,
+				"bbox": [17, 20, 976, 1381],
+				"color": "#4f852b"
+			},
+			{
+				"id": "high-purple-chilli.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/high-purple-chilli.png",
+				"tier": "high",
+				"words": "purple chilli",
+				"w": 1000,
+				"h": 1400,
+				"bbox": [18, 14, 977, 1379],
+				"color": "#96209f"
+			},
+			{
+				"id": "high-red-chilli.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/high-red-chilli.png",
+				"tier": "high",
+				"words": "red chilli",
+				"w": 1000,
+				"h": 1400,
+				"bbox": [20, 19, 979, 1381],
+				"color": "#9f221f"
+			},
+			{
+				"id": "low-10.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/low-10.png",
+				"tier": "low",
+				"words": "10",
+				"w": 500,
+				"h": 500,
+				"bbox": [6, 72, 496, 426],
+				"color": "#a26b31"
+			},
+			{
+				"id": "low-9.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/low-9.png",
+				"tier": "low",
+				"words": "9",
+				"w": 500,
+				"h": 500,
+				"bbox": [79, 43, 434, 452],
+				"color": "#606d5a"
+			},
+			{
+				"id": "low-a.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/low-a.png",
+				"tier": "low",
+				"words": "a",
+				"w": 500,
+				"h": 500,
+				"bbox": [7, 39, 491, 465],
+				"color": "#8c308a"
+			},
+			{
+				"id": "low-j.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/low-j.png",
+				"tier": "low",
+				"words": "j",
+				"w": 500,
+				"h": 500,
+				"bbox": [45, 31, 444, 470],
+				"color": "#656b2f"
+			},
+			{
+				"id": "low-k.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/low-k.png",
+				"tier": "low",
+				"words": "k",
+				"w": 500,
+				"h": 500,
+				"bbox": [20, 44, 482, 457],
+				"color": "#a53028"
+			},
+			{
+				"id": "low-q.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/low-q.png",
+				"tier": "low",
+				"words": "q",
+				"w": 500,
+				"h": 500,
+				"bbox": [27, 22, 476, 485],
+				"color": "#4f535b"
+			},
+			{
+				"id": "special-free-spins-scatter.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/special-free-spins-scatter.png",
+				"tier": "special",
+				"words": "free spins scatter",
+				"w": 794,
+				"h": 937,
+				"bbox": [44, 56, 750, 902],
+				"color": "#98582c"
+			},
+			{
+				"id": "special-plus-4-spins.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/special-plus-4-spins.png",
+				"tier": "special",
+				"words": "plus 4 spins",
+				"w": 800,
+				"h": 1333,
+				"bbox": [0, 0, 800, 1333],
+				"color": "#ebc76a"
+			},
+			{
+				"id": "special-scatter-h.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/special-scatter-h.png",
+				"tier": "special",
+				"words": "scatter h",
+				"w": 800,
+				"h": 1333,
+				"bbox": [0, 0, 800, 1333],
+				"color": "#e6c36a"
+			},
+			{
+				"id": "special-scatter-o.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/special-scatter-o.png",
+				"tier": "special",
+				"words": "scatter o",
+				"w": 800,
+				"h": 1333,
+				"bbox": [0, 0, 800, 1333],
+				"color": "#e9c56a"
+			},
+			{
+				"id": "special-scatter-t.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/special-scatter-t.png",
+				"tier": "special",
+				"words": "scatter t",
+				"w": 800,
+				"h": 1333,
+				"bbox": [0, 0, 800, 1333],
+				"color": "#eac669"
+			},
+			{
+				"id": "wild.png",
+				"src": "big-time-gaming/extra-chili/slot/symbols/wild.png",
+				"tier": "wild",
+				"words": "wild",
+				"w": 1277,
+				"h": 1278,
+				"bbox": [109, 53, 1137, 1199],
+				"color": "#c72528"
+			}
+		],
+		"frame": null,
+		"backgrounds": [
+			{
+				"id": "background-landscape-free-spins.jpg",
+				"src": "big-time-gaming/extra-chili/backgrounds/background-landscape-free-spins.jpg",
+				"w": 2048,
+				"h": 1152
+			},
+			{
+				"id": "background-landscape.jpg",
+				"src": "big-time-gaming/extra-chili/backgrounds/background-landscape.jpg",
+				"w": 2048,
+				"h": 1152
+			},
+			{
+				"id": "background-portrait-free-spins.jpg",
+				"src": "big-time-gaming/extra-chili/backgrounds/background-portrait-free-spins.jpg",
+				"w": 1152,
+				"h": 2048
+			},
+			{
+				"id": "background-portrait.jpg",
+				"src": "big-time-gaming/extra-chili/backgrounds/background-portrait.jpg",
+				"w": 1152,
+				"h": 2048
+			},
+			{
+				"id": "background-square.jpg",
+				"src": "big-time-gaming/extra-chili/backgrounds/background-square.jpg",
+				"w": 2048,
+				"h": 2048
+			}
+		],
+		"characters": [],
+		"logo": {
+			"src": "big-time-gaming/extra-chili/logo/logo.png",
+			"w": 1878,
+			"h": 1241,
+			"bbox": [0, 5, 1878, 1241],
+			"palette": ["#4f3116", "#a2773b", "#a82c1e", "#dbb668", "#faeda1"]
+		},
+		"icon": "big-time-gaming/extra-chili/logo/icon.png",
+		"effects": [
+			{
+				"id": "slot/effects/cloud.png",
+				"src": "big-time-gaming/extra-chili/slot/effects/cloud.png",
+				"w": 4500,
+				"h": 1487,
+				"bbox": [0, 238, 4454, 1485]
+			},
+			{
+				"id": "slot/effects/pattern-border-frame.png",
+				"src": "big-time-gaming/extra-chili/slot/effects/pattern-border-frame.png",
+				"w": 1972,
+				"h": 1927,
+				"bbox": [0, 0, 1972, 1927]
+			},
+			{
+				"id": "slot/effects/sun-glow.png",
+				"src": "big-time-gaming/extra-chili/slot/effects/sun-glow.png",
+				"w": 341,
+				"h": 376,
+				"bbox": [0, 20, 320, 358]
+			},
+			{
+				"id": "slot/effects/wood-texture.jpg",
+				"src": "big-time-gaming/extra-chili/slot/effects/wood-texture.jpg",
+				"w": 2000,
+				"h": 2000,
+				"bbox": [0, 0, 2000, 2000]
+			}
+		],
+		"winScreens": [],
+		"reference": {
+			"big-win": "big-time-gaming/extra-chili/gameplay/reference/big-win.jpg",
+			"reels": "big-time-gaming/extra-chili/gameplay/reference/reels.jpg",
+			"win": "big-time-gaming/extra-chili/gameplay/reference/win.jpg"
+		},
+		"mechanic": "megaways",
+		"coin": null,
+		"clips": [
+			{
+				"src": "big-time-gaming/extra-chili/gameplay/landscape/big-win-01.mp4",
+				"orientation": "landscape",
+				"name": "big-win-01.mp4"
+			},
+			{
+				"src": "big-time-gaming/extra-chili/gameplay/landscape/win-01.mp4",
+				"orientation": "landscape",
+				"name": "win-01.mp4"
+			},
+			{
+				"src": "big-time-gaming/extra-chili/gameplay/landscape/win-02.mp4",
+				"orientation": "landscape",
+				"name": "win-02.mp4"
+			}
+		],
+		"palette": {
+			"background": [
+				"#573621",
+				"#5c84a1",
+				"#944021",
+				"#ab5938",
+				"#76b9c6",
+				"#eadfb1"
+			],
+			"logo": ["#4f3116", "#a2773b", "#a82c1e", "#dbb668", "#faeda1"]
+		},
+		"borrowed": [],
+		"animated": []
+	},
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 6,
+			"rows": 7,
+			"reelRows": [4, 6, 3, 7, 5, 2],
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": { "from": 1, "count": 4, "place": "bottom" }
+		},
+		"reels": {
+			"mode": "megaways",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": { "intro": 0.4, "hold": 1.4, "outro": 0.5 },
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#eadfb1",
+			"animate": true,
+			"ambient": "embers",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "panel",
+			"scale": 0.94,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "wood",
+				"fill": "#76502a",
+				"fillAlpha": 1,
+				"edge": "#8b5a2c",
+				"edge2": "#b38a4c",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{ "id": "low-10.png", "weight": 3 },
+				{ "id": "low-9.png", "weight": 3 },
+				{ "id": "low-a.png", "weight": 3 },
+				{ "id": "low-j.png", "weight": 3 },
+				{ "id": "low-k.png", "weight": 3 },
+				{ "id": "low-q.png", "weight": 3 },
+				{ "id": "high-blue-chilli.png", "weight": 2 },
+				{ "id": "high-green-chilli.png", "weight": 2 },
+				{ "id": "high-purple-chilli.png", "weight": 2 },
+				{ "id": "high-red-chilli.png", "weight": 2 },
+				{ "id": "wild.png", "weight": 0.5 }
+			],
+			"fill": 0.96,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.5,
+				"hold": null,
+				"spinTime": null,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{ "type": "ways", "symbol": "low-9.png", "reels": 3, "win": true }
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "ways",
+						"symbol": "high-red-chilli.png",
+						"reels": 4,
+						"win": true
+					}
+				],
+				"win": "auto",
+				"amount": 6.2,
+				"hold": null,
+				"spinTime": 0.75,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": true,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 1.8,
+				"spinTime": 0.8,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "ways",
+						"symbol": "high-red-chilli.png",
+						"reels": 6,
+						"win": true
+					}
+				],
+				"cascade": true,
+				"respin": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "glow",
+			"color": "#ff4a2a",
+			"color2": "#fff0c0",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ff4a2a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "BIG WIN!",
+			"amount": 2760,
+			"countUp": 5,
+			"duration": 6.4,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "titan",
+				"fill": ["#fff4b0", "#f5d777", "#c58b32"],
+				"outlines": [
+					{ "color": "#76502a", "width": 0.055 },
+					{ "color": "#d6b45f", "width": 0.025 }
+				],
+				"extrude": { "depth": 0.12, "angle": 90, "color": "#694622" },
+				"bevel": 0.75,
+				"highlight": "#fffbd4",
+				"glow": "#fff0a0",
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.85,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.45,
+				"fill": ["#fff0aa", "#c58a2c"],
+				"outline": "#76502a",
+				"outlineWidth": 0.05,
+				"highlight": "#fffbd4",
+				"amount": {
+					"fill": ["#fff5d8", "#d9d1b8", "#a88952"],
+					"outline": "#76502a",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "dim",
+				"colors": ["#ffd86a", "#b86b20"],
+				"rays": 0,
+				"rayColor": "#fff0a0",
+				"dim": 0.2,
+				"tint": 0.08,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": ["#e5b952", "#f8dc83", "#9a6328"],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#80531f"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.9,
+					"top": 0.18,
+					"header": true,
+					"title": 0.43,
+					"amount": 0.6,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.754,
+					"x": -0.013,
+					"logo": "right",
+					"title": 0.4,
+					"amount": 0.6,
+					"y": 0.048
+				},
+				"headerCharacters": []
+			},
+			"pacing": { "title": 0.3, "plaque": 0, "coins": 0 }
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [0, 0],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 122,
+				"size": [56, 96],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [40, 110],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			},
+			{
+				"type": "embers",
+				"element": "ember",
+				"count": 40,
+				"size": [10, 30],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "show+0.2",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "add",
+				"tint": "#ff8a2a",
+				"opacity": 1,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": { "zoom": 0.04, "punch": 0.05, "shake": 0.2, "focusWin": false },
+		"post": { "bloom": 0.6 },
+		"colors": { "accent": "#ff4a2a", "glow": "#ff4a2a" },
+		"logo": { "show": false }
+	}
+}

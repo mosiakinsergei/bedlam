@@ -1,0 +1,61 @@
+{
+	"$schema": "../node_modules/wrangler/config-schema.json",
+	// Render Worker for the ad-automation pilot. Deploy it before binding it
+	// from the Games Library Worker (RENDERER in ../wrangler.jsonc):
+	//   npx wrangler deploy -c render/wrangler.jsonc
+	// It has no public route; only the Games Library Worker calls it.
+	"name": "addx-render",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-09-02",
+	"workers_dev": false,
+	"preview_urls": false,
+	"observability": { "enabled": true },
+	// Wakes stalled render queues (see Renderer.scheduled).
+	"triggers": { "crons": ["* * * * *"] },
+	"containers": [
+		{
+			"class_name": "RenderContainer",
+			// Built from the Dockerfile on every deploy. Workers Builds deploys
+			// this Worker from the repository (deploy command
+			// `npx wrangler deploy -c render/wrangler.jsonc`, watch paths render/*,
+			// src/render/* and src/features/automation/text-style-css.ts), so no
+			// local Docker is needed. The build context is the repository root.
+			"image": "./container/Dockerfile",
+			"image_build_context": "..",
+			"instance_type": "standard-4",
+			// Six render servers (SERVERS in src/index.ts), each file on its own,
+			// plus the single server used before, while it finishes its last file.
+			"max_instances": 7
+		},
+		{
+			// ffmpeg for the WebM previews of uploaded MOV files (see
+			// src/previews.ts). One at a time; standard-4 for its 4 vCPUs and
+			// the 20 GB disk a 5 GiB original and its preview need.
+			"class_name": "PreviewContainer",
+			"image": "./preview/Dockerfile",
+			"instance_type": "standard-4",
+			"max_instances": 1
+		}
+	],
+	"durable_objects": {
+		"bindings": [
+			{ "name": "RENDER_CONTAINER", "class_name": "RenderContainer" },
+			{ "name": "RENDER_RUNNER", "class_name": "RenderRunner" },
+			{ "name": "PREVIEW_CONTAINER", "class_name": "PreviewContainer" },
+			{ "name": "PREVIEW_RUNNER", "class_name": "PreviewRunner" }
+		]
+	},
+	"migrations": [
+		{ "tag": "v1", "new_sqlite_classes": ["RenderContainer", "RenderRunner"] },
+		{ "tag": "v2", "new_sqlite_classes": ["PreviewContainer", "PreviewRunner"] }
+	],
+	// The same database and bucket as the Games Library Worker.
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "bedlam",
+			"database_id": "4e9ab6a3-8f4b-4c19-91a9-d2278c20e598"
+		}
+	],
+	"r2_buckets": [{ "binding": "MEDIA", "bucket_name": "bedlam-media" }]
+}

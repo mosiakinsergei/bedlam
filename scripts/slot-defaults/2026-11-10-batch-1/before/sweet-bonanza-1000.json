@@ -1,0 +1,392 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 6,
+			"rows": 5,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "tumble",
+			"spinTime": 1.15,
+			"stagger": 0.08,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#80bad7",
+			"animate": true,
+			"ambient": "candy",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "glass",
+				"fill": "#fff3df",
+				"fillAlpha": 0.9,
+				"edge": "#c9a44c",
+				"edge2": "#fff2c0",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-apple.png",
+					"weight": 3
+				},
+				{
+					"id": "low-banana.png",
+					"weight": 3
+				},
+				{
+					"id": "low-grapes.png",
+					"weight": 3
+				},
+				{
+					"id": "low-plum.png",
+					"weight": 3
+				},
+				{
+					"id": "low-watermelon.png",
+					"weight": 3
+				},
+				{
+					"id": "high-blue-candy.png",
+					"weight": 2
+				},
+				{
+					"id": "high-green-candy.png",
+					"weight": 2
+				},
+				{
+					"id": "high-heart.png",
+					"weight": 2
+				},
+				{
+					"id": "high-purple-candy.png",
+					"weight": 2
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				},
+				{
+					"id": "multiplier-1000x.png",
+					"weight": 0.25
+				}
+			],
+			"fill": 0.78,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 4.8,
+				"hold": null,
+				"spinTime": null,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "low-banana.png",
+						"count": 8,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "high-purple-candy.png",
+						"count": 8,
+						"win": true
+					}
+				],
+				"win": "auto",
+				"amount": 6.2,
+				"hold": null,
+				"spinTime": 0.75,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": true,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 1.8,
+				"spinTime": 0.8,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "high-blue-candy.png",
+						"count": 10,
+						"win": true
+					},
+					{
+						"type": "scatter",
+						"symbol": "multiplier-1000x.png",
+						"count": 1,
+						"win": true
+					}
+				],
+				"cascade": true,
+				"respin": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "candy",
+			"color": "#ff9b31",
+			"color2": "#ffe04a",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ffc84a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "NICE!",
+			"amount": 1875.5,
+			"countUp": 2.88,
+			"duration": 4.6,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "luckiest",
+				"fill": [
+					"#f319a4",
+					"#29d6f0",
+					"#8af21e",
+					"#f5363e"
+				],
+				"outlines": [
+					{
+						"color": "#fff1d5",
+						"width": 0.035
+					},
+					{
+						"color": "#ffb82e",
+						"width": 0.07
+					},
+					{
+						"color": "#a91c30",
+						"width": 0.11
+					}
+				],
+				"extrude": {
+					"depth": 0.16,
+					"angle": 90,
+					"color": "#9b173e"
+				},
+				"bevel": 0.75,
+				"highlight": "#fff8dc",
+				"glow": "#ff8c32",
+				"arc": 0.04,
+				"tilt": 0,
+				"size": 1.5,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "cloud",
+				"size": 0.75,
+				"fill": [
+					"#f02dcc",
+					"#c300be"
+				],
+				"outline": "#8c147f",
+				"outlineWidth": 0.07,
+				"highlight": "#ffafff",
+				"amount": {
+					"fill": [
+						"#ffffff",
+						"#ffd8f8"
+					],
+					"outline": "#9b157f",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "dim",
+				"colors": [
+					"#54209c",
+					"#180c3d"
+				],
+				"rays": 12,
+				"rayColor": "#ffba55",
+				"dim": 0.53,
+				"tint": 0.14,
+				"blur": 0,
+				"spin": 0.15
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#ffbb24",
+					"#fff078",
+					"#d96a08"
+				],
+				"emblem": "star",
+				"letter": "",
+				"outline": "#a74400"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 1,
+					"top": 0.2,
+					"header": true,
+					"title": 0.347,
+					"amount": 0.468,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.782,
+					"x": 0.078,
+					"logo": "top",
+					"title": 0.362,
+					"amount": 0.613,
+					"y": -0.063
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.5,
+				"plaque": 0.25,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 105,
+				"size": [
+					56,
+					98
+				],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#ff9b31",
+			"glow": "#ff7ad9"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": []
+}

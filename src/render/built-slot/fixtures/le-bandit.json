@@ -1,0 +1,580 @@
+{
+	"catalog": {
+		"slug": "le-bandit",
+		"provider": "hacksaw-gaming",
+		"providerName": "Hacksaw Gaming",
+		"dir": "hacksaw-gaming/le-bandit",
+		"name": "Le Bandit",
+		"fields": {
+			"name": "Le Bandit",
+			"slug": "le-bandit",
+			"provider": "Hacksaw Gaming",
+			"category": "slot",
+			"grid": "6 reels x 5 rows, framed like a shop sign on a Paris street (base game at day, bonus at night / sunny park for Rainbow Treasures).",
+			"pays": "cluster pays, 5+ connecting symbols of a kind anywhere. Super Cascade (tumble): yes, every win removes ALL regular symbols of the winning type and new ones drop in. RTP 96.34% (also 94.23/92.17/88.36%), hit frequency 32.47%, volatility 3/5, bet 0.10-100.",
+			"features": "",
+			"max_win": "10,000x bet",
+			"characters": "Smokey Le Bandit, a grumpy racoon in a green leprechaun hat with a ginger beard and a crowbar.",
+			"win_screens": "Big Win, Mega Win, Super Mega Win, Epic Win (seen in the trailer), plus a \"Max Win 10,000x\" screen. No thresholds given and no title art supplied.",
+			"paytable": "high-top-hat.png (13+: 100x / 5: 1x), high-beer.png (50x), high-baguette.png (50x), high-cheese.png (25x), high-bear-trap.png (25x), low-a.png, low-k.png, low-q.png, low-j.png, low-10.png (all 15x for 13+, 0.1x for 5). Specials: wild.png (Wild Reward poster), scatter.png (FS camera), special-bronze-coin.png, special-silver-coin.png, special-gold-coin.png, special-four-leaf-clover.png, special-pot-of-gold.png. The Rainbow symbol is NOT in the pack.",
+			"pixi_notes": "Cluster tumble on a 6x5 grid in a wooden sign frame; cartoon ink-outline style. Wins pop and every symbol of that type clears (Super Cascade), leaving golden squares; a rainbow-and-clouds symbol then flips the golden squares into bronze/silver/gold $ coins, green clovers stamp x2-x10 multipliers on neighbours and black pots of gold suck up the coin values. Smokey stands at the right edge of the grid, reacting. Big win: the win tiers escalate on screen (green \"BIG WIN\", orange \"MEGA WIN\", blue \"SUPER MEGA WIN\", gold \"EPIC WIN\") with gold coins flying and a pot overflowing; max win shows Smokey with a 10,000x banner. Colours: sepia Paris street, warm cream, gold, leprechaun green, rainbow accents.",
+			"notes": "No gameplay in the pack; clips are cut from the production video \"Le Bandit.mp4\", which is a Hacksaw trailer (desktop 1920x1080 with the 18+/MGA/BeGambleAware bar at the bottom). The 6-reel desktop grid is about 955 px wide, so no portrait crop was possible: portrait clips are missing. Symbols come from SYMBOLS/Symbols.psd on a common 500x500 canvas; the layer named \"rainbow\" is actually the Wild. Character cut out of the slide PSD smart object (961x1181). Icon is the 500x500 thumbnail (no larger square English tile). The portrait background is a 9:16 crop of the 2500x1443 base background (811x1443). Gameplay 2026-10-24: three more base-game wins (win-02..04) from the owner-added 4K casino recording; production trailer clips kept.",
+			"mechanic_class": "cluster-grid",
+			"mechanic_detail": "A 6x5 cluster-pays grid where 5+ touching symbols pay and every symbol of the winning type clears (Super Cascade), leaving gold squares a rainbow turns into coins.",
+			"slot_method": "ai",
+			"slot_method_confidence": "high",
+			"slot_method_reason": "Cluster cascade grid, but the Rainbow symbol and frame are missing; good real gameplay now exists (4K casino recording)."
+		},
+		"symbols": [
+			{
+				"id": "high-baguette.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/high-baguette.png",
+				"tier": "high",
+				"words": "baguette",
+				"w": 500,
+				"h": 500,
+				"bbox": [66, 41, 435, 457],
+				"color": "#e1c279"
+			},
+			{
+				"id": "high-bear-trap.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/high-bear-trap.png",
+				"tier": "high",
+				"words": "bear trap",
+				"w": 500,
+				"h": 500,
+				"bbox": [48, 51, 450, 444],
+				"color": "#0d0e0f"
+			},
+			{
+				"id": "high-beer.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/high-beer.png",
+				"tier": "high",
+				"words": "beer",
+				"w": 500,
+				"h": 500,
+				"bbox": [95, 81, 403, 416],
+				"color": "#98541e"
+			},
+			{
+				"id": "high-cheese.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/high-cheese.png",
+				"tier": "high",
+				"words": "cheese",
+				"w": 500,
+				"h": 500,
+				"bbox": [35, 73, 466, 424],
+				"color": "#fdd102"
+			},
+			{
+				"id": "high-top-hat.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/high-top-hat.png",
+				"tier": "high",
+				"words": "top hat",
+				"w": 500,
+				"h": 500,
+				"bbox": [86, 87, 415, 407],
+				"color": "#301617"
+			},
+			{
+				"id": "low-10.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/low-10.png",
+				"tier": "low",
+				"words": "10",
+				"w": 500,
+				"h": 500,
+				"bbox": [44, 84, 454, 414],
+				"color": "#efc396"
+			},
+			{
+				"id": "low-a.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/low-a.png",
+				"tier": "low",
+				"words": "a",
+				"w": 500,
+				"h": 500,
+				"bbox": [123, 91, 371, 410],
+				"color": "#2f2b1d"
+			},
+			{
+				"id": "low-j.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/low-j.png",
+				"tier": "low",
+				"words": "j",
+				"w": 500,
+				"h": 500,
+				"bbox": [132, 92, 366, 408],
+				"color": "#e7d69a"
+			},
+			{
+				"id": "low-k.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/low-k.png",
+				"tier": "low",
+				"words": "k",
+				"w": 500,
+				"h": 500,
+				"bbox": [107, 90, 389, 411],
+				"color": "#d6e498"
+			},
+			{
+				"id": "low-q.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/low-q.png",
+				"tier": "low",
+				"words": "q",
+				"w": 500,
+				"h": 500,
+				"bbox": [115, 95, 380, 405],
+				"color": "#f3b496"
+			},
+			{
+				"id": "scatter.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/scatter.png",
+				"tier": "scatter",
+				"words": "scatter",
+				"w": 500,
+				"h": 500,
+				"bbox": [11, 6, 488, 492],
+				"color": "#572733"
+			},
+			{
+				"id": "special-bronze-coin.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/special-bronze-coin.png",
+				"tier": "special",
+				"words": "bronze coin",
+				"w": 500,
+				"h": 500,
+				"bbox": [109, 108, 390, 390],
+				"color": "#fec776"
+			},
+			{
+				"id": "special-four-leaf-clover.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/special-four-leaf-clover.png",
+				"tier": "special",
+				"words": "four leaf clover",
+				"w": 500,
+				"h": 500,
+				"bbox": [94, 89, 406, 413],
+				"color": "#00a91d"
+			},
+			{
+				"id": "special-gold-coin.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/special-gold-coin.png",
+				"tier": "special",
+				"words": "gold coin",
+				"w": 500,
+				"h": 500,
+				"bbox": [109, 108, 391, 390],
+				"color": "#fdce15"
+			},
+			{
+				"id": "special-pot-of-gold.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/special-pot-of-gold.png",
+				"tier": "special",
+				"words": "pot of gold",
+				"w": 500,
+				"h": 500,
+				"bbox": [88, 87, 414, 418],
+				"color": "#292220"
+			},
+			{
+				"id": "special-silver-coin.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/special-silver-coin.png",
+				"tier": "special",
+				"words": "silver coin",
+				"w": 500,
+				"h": 500,
+				"bbox": [109, 108, 390, 392],
+				"color": "#537881"
+			},
+			{
+				"id": "wild.png",
+				"src": "hacksaw-gaming/le-bandit/slot/symbols/wild.png",
+				"tier": "wild",
+				"words": "wild",
+				"w": 500,
+				"h": 500,
+				"bbox": [50, 34, 449, 466],
+				"color": "#544632"
+			}
+		],
+		"frame": null,
+		"backgrounds": [
+			{
+				"id": "background-landscape.png",
+				"src": "hacksaw-gaming/le-bandit/backgrounds/background-landscape.png",
+				"w": 2500,
+				"h": 1443
+			},
+			{
+				"id": "background-portrait.png",
+				"src": "hacksaw-gaming/le-bandit/backgrounds/background-portrait.png",
+				"w": 811,
+				"h": 1443
+			}
+		],
+		"characters": [
+			{
+				"id": "smokey.png",
+				"src": "hacksaw-gaming/le-bandit/characters/smokey.png",
+				"w": 961,
+				"h": 1181,
+				"bbox": [0, 0, 961, 1181]
+			}
+		],
+		"logo": {
+			"src": "hacksaw-gaming/le-bandit/logo/logo.png",
+			"w": 1845,
+			"h": 407,
+			"bbox": [0, 0, 1844, 406],
+			"palette": ["#020202", "#f1dbae", "#f6dfb1", "#6d654f", "#e3cfa4"]
+		},
+		"icon": "hacksaw-gaming/le-bandit/logo/icon.png",
+		"effects": [],
+		"winScreens": [],
+		"reference": {
+			"big-win": "hacksaw-gaming/le-bandit/gameplay/reference/big-win.jpg",
+			"reels": "hacksaw-gaming/le-bandit/gameplay/reference/reels.jpg",
+			"win": "hacksaw-gaming/le-bandit/gameplay/reference/win.jpg"
+		},
+		"mechanic": "cluster-grid",
+		"coin": null,
+		"clips": [
+			{
+				"src": "hacksaw-gaming/le-bandit/gameplay/landscape/big-win-01.mp4",
+				"orientation": "landscape",
+				"name": "big-win-01.mp4"
+			},
+			{
+				"src": "hacksaw-gaming/le-bandit/gameplay/landscape/feature-01.mp4",
+				"orientation": "landscape",
+				"name": "feature-01.mp4"
+			},
+			{
+				"src": "hacksaw-gaming/le-bandit/gameplay/landscape/win-01.mp4",
+				"orientation": "landscape",
+				"name": "win-01.mp4"
+			},
+			{
+				"src": "hacksaw-gaming/le-bandit/gameplay/landscape/win-02.mp4",
+				"orientation": "landscape",
+				"name": "win-02.mp4"
+			},
+			{
+				"src": "hacksaw-gaming/le-bandit/gameplay/landscape/win-03.mp4",
+				"orientation": "landscape",
+				"name": "win-03.mp4"
+			},
+			{
+				"src": "hacksaw-gaming/le-bandit/gameplay/landscape/win-04.mp4",
+				"orientation": "landscape",
+				"name": "win-04.mp4"
+			}
+		],
+		"palette": {
+			"background": [
+				"#daa878",
+				"#f5be95",
+				"#514c41",
+				"#eddebd",
+				"#f1cda9",
+				"#eebe95"
+			],
+			"logo": ["#020202", "#f1dbae", "#f6dfb1", "#6d654f", "#e3cfa4"]
+		},
+		"borrowed": [],
+		"animated": []
+	},
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 6,
+			"rows": 5,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "cluster",
+			"spinTime": 1.15,
+			"stagger": 0.08,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": { "intro": 0.4, "hold": 1.4, "outro": 0.5 },
+		"background": {
+			"file": "background-landscape.png",
+			"color": "#eebe95",
+			"animate": true,
+			"ambient": "none",
+			"dim": 0,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "panel",
+			"scale": 1.06,
+			"y": 10,
+			"tilt": 0,
+			"panel": {
+				"style": "gold",
+				"fill": "#51483b",
+				"fillAlpha": 0.82,
+				"edge": "#78683d",
+				"edge2": "#c8ac62",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{ "id": "low-10.png", "weight": 3 },
+				{ "id": "low-a.png", "weight": 3 },
+				{ "id": "low-j.png", "weight": 3 },
+				{ "id": "low-k.png", "weight": 3 },
+				{ "id": "low-q.png", "weight": 3 },
+				{ "id": "high-baguette.png", "weight": 2 },
+				{ "id": "high-bear-trap.png", "weight": 2 },
+				{ "id": "high-beer.png", "weight": 2 },
+				{ "id": "high-cheese.png", "weight": 2 },
+				{ "id": "high-top-hat.png", "weight": 2 },
+				{ "id": "wild.png", "weight": 0.5 },
+				{ "id": "scatter.png", "weight": 0.4 }
+			],
+			"fill": 0.92,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 3.2,
+				"hold": null,
+				"spinTime": null,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{ "type": "cluster", "symbol": "low-a.png", "count": 6, "win": true }
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "cluster",
+						"symbol": "high-top-hat.png",
+						"count": 6,
+						"win": true
+					}
+				],
+				"win": "auto",
+				"amount": 6.2,
+				"hold": null,
+				"spinTime": 0.75,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": true,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 1.8,
+				"spinTime": 0.8,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "cluster",
+						"symbol": "high-top-hat.png",
+						"count": 8,
+						"win": true
+					}
+				],
+				"cascade": true,
+				"respin": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "glow",
+			"color": "#ffd23a",
+			"color2": "#ffffff",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ffd23a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "EPIC WIN",
+			"amount": 2760,
+			"countUp": 2.6,
+			"duration": 7,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "rye",
+				"fill": ["#fff2c2", "#ffcf51", "#f29a1c"],
+				"outlines": [
+					{ "color": "#54220d", "width": 0.075 },
+					{ "color": "#a9430a", "width": 0.035 }
+				],
+				"extrude": { "depth": 0.12, "angle": 70, "color": "#64290d" },
+				"bevel": 0.35,
+				"highlight": "#fff7c2",
+				"glow": null,
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.95,
+				"stack": false,
+				"shine": false
+			},
+			"plaque": {
+				"shape": "frame",
+				"size": 0.8,
+				"fill": ["#fff3c4", "#ffe8a1"],
+				"outline": "#e87812",
+				"outlineWidth": 0.1,
+				"highlight": "#ffffff",
+				"amount": {
+					"fill": ["#fff4d2", "#fff0c7"],
+					"outline": "#e4a52a",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "dim",
+				"colors": ["#17494c", "#111c26"],
+				"rays": 0,
+				"rayColor": "#f6bd28",
+				"dim": 0.07,
+				"tint": 0.12,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "flat",
+				"colors": ["#ffad16", "#ffcd36", "#a94c00"],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#59300d"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.9,
+					"top": 0.2,
+					"header": true,
+					"title": 0.2,
+					"amount": 0.5,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.772,
+					"x": -0.003,
+					"logo": "top",
+					"title": 0.2,
+					"amount": 0.5,
+					"y": -0.052
+				},
+				"headerCharacters": []
+			},
+			"pacing": { "title": 0.5, "plaque": 0.25, "coins": 0 }
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [0, 0],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 135,
+				"size": [56, 111],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [40, 110],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "smokey.png",
+				"at": "win",
+				"side": "right",
+				"height": 0.78,
+				"enter": "slide"
+			}
+		],
+		"camera": { "zoom": 0.04, "punch": 0.05, "shake": 0.2, "focusWin": false },
+		"post": { "bloom": 0.6 },
+		"colors": { "accent": "#ffd23a", "glow": "#ffd23a" },
+		"logo": { "show": false }
+	}
+}

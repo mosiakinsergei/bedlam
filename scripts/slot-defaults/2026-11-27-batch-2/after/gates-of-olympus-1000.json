@@ -1,0 +1,459 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 6,
+			"rows": 5,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "tumble",
+			"spinTime": 0.85,
+			"stagger": 0.08,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.2,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#9d5f6b",
+			"animate": true,
+			"ambient": "storm",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 0.97,
+			"y": -10,
+			"tilt": 0,
+			"panel": {
+				"style": "metal",
+				"fill": "#14141c",
+				"fillAlpha": 0.8,
+				"edge": "#c9a44c",
+				"edge2": "#fff2c0",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-blue-gem.png",
+					"weight": 3
+				},
+				{
+					"id": "low-green-gem.png",
+					"weight": 3
+				},
+				{
+					"id": "low-purple-gem.png",
+					"weight": 3
+				},
+				{
+					"id": "low-red-gem.png",
+					"weight": 3
+				},
+				{
+					"id": "low-yellow-gem.png",
+					"weight": 3
+				},
+				{
+					"id": "high-chalice.png",
+					"weight": 2
+				},
+				{
+					"id": "high-crown.png",
+					"weight": 2
+				},
+				{
+					"id": "high-hourglass.png",
+					"weight": 2
+				},
+				{
+					"id": "high-ring.png",
+					"weight": 2
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.86,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 18,
+				"hold": null,
+				"spinTime": null,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "low-green-gem.png",
+						"count": 11,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "high-ring.png",
+						"count": 11,
+						"win": true
+					}
+				],
+				"win": "auto",
+				"amount": 118,
+				"hold": null,
+				"spinTime": 0.75,
+				"burst": true,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": true,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 148,
+				"hold": 2.8,
+				"spinTime": 0.8,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "scatter",
+						"symbol": "multiplier-100x.png",
+						"count": 1,
+						"win": false
+					},
+					{
+						"type": "scatter",
+						"symbol": "multiplier-10x.png",
+						"count": 1,
+						"win": false
+					},
+					{
+						"type": "scatter",
+						"symbol": "multiplier-2x.png",
+						"count": 1,
+						"win": false
+					},
+					{
+						"type": "scatter",
+						"symbol": "high-chalice.png",
+						"count": 9,
+						"win": true
+					}
+				],
+				"cascade": true,
+				"multiply": true,
+				"respin": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "lightning",
+			"color": "#f6c936",
+			"color2": "#e1f0ff",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#f6c936",
+			"popOut": true
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "SENSATIONAL!",
+			"amount": 16576,
+			"countUp": 2.27,
+			"duration": 4.1,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "lilita",
+				"fill": [
+					"#fff8c9",
+					"#7fcaff",
+					"#2478ed",
+					"#1746bb"
+				],
+				"outlines": [
+					{
+						"color": "#ffffff",
+						"width": 0.04
+					},
+					{
+						"color": "#ff5fa8",
+						"width": 0.08
+					}
+				],
+				"extrude": {
+					"depth": 0.14,
+					"angle": 90,
+					"color": "#c2183c"
+				},
+				"bevel": 0.55,
+				"highlight": "#fff1a3",
+				"glow": "#a322ff",
+				"arc": 0.2,
+				"tilt": 0,
+				"size": 0.82,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "frame",
+				"size": 0.72,
+				"fill": [
+					"#bb244e",
+					"#74102f",
+					"#4a0d29"
+				],
+				"outline": "#f5c94e",
+				"outlineWidth": 0.085,
+				"highlight": "#fff0a0",
+				"amount": {
+					"fill": [
+						"#fff67a",
+						"#ffd92b",
+						"#e8a91d"
+					],
+					"outline": "#52152a",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "burst",
+				"colors": [
+					"#8d20f2",
+					"#170b56"
+				],
+				"rays": 14,
+				"rayColor": "#e24bff",
+				"dim": 0.55,
+				"tint": 0.4,
+				"blur": 0,
+				"spin": 0.15
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#ffd52f",
+					"#ffad20",
+					"#c95613"
+				],
+				"emblem": "star",
+				"letter": "",
+				"outline": "#ffbd34"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.9,
+					"top": 0.25,
+					"header": true,
+					"title": 0.324,
+					"amount": 0.49,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.854,
+					"x": 0.006,
+					"logo": "right",
+					"title": 0.24,
+					"amount": 0.78,
+					"y": -0.023
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 1,
+				"plaque": 0.45,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 90,
+				"size": [
+					56,
+					117
+				],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "screen",
+				"layer": "over",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "characters/zeus-idle.gif",
+				"at": "start",
+				"side": "right",
+				"x": 0.86,
+				"y": 0.27,
+				"anchor": "bottom",
+				"height": 0.62,
+				"layer": "over-reels",
+				"flip": false,
+				"enter": "rise",
+				"exit": "none",
+				"until": null,
+				"formats": {
+					"4:5": {
+						"x": 0.88,
+						"y": 0.27,
+						"height": 0.5
+					},
+					"1:1": {
+						"x": 0.9,
+						"y": 0.27,
+						"height": 0.45
+					},
+					"16:9": {
+						"x": 0.91,
+						"y": 0.97,
+						"height": 0.66
+					}
+				}
+			}
+		],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#f6c936",
+			"glow": "#d25aff"
+		},
+		"logo": {
+			"show": false
+		},
+		"place": {
+			"logo": {
+				"dx": 0,
+				"dy": 0,
+				"scale": 1,
+				"formats": {
+					"9:16": {
+						"dx": -0.12,
+						"dy": 0,
+						"scale": 0.9
+					},
+					"4:5": {
+						"dx": -0.12,
+						"dy": 0,
+						"scale": 0.9
+					},
+					"1:1": {
+						"dx": -0.12,
+						"dy": 0,
+						"scale": 0.9
+					},
+					"16:9": {
+						"dx": -0.012,
+						"dy": -0.15,
+						"scale": 0.9
+					}
+				}
+			}
+		}
+	},
+	"hud": []
+}

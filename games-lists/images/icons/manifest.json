@@ -1,0 +1,1889 @@
+[
+  {
+    "slug": "3-pot-mystery-hold-and-win",
+    "game": "3 Pot Mystery Hold and Win",
+    "source": "3-pot-mystery-hold-and-win.png",
+    "logo": {
+      "file": "3-pot-mystery-hold-and-win/logo.webp",
+      "size": 384,
+      "bytes": 32514,
+      "sha256": "fd0e58e67dfc7b644a35c053cffc92c6883b317670e4af434e7cd3a8e31e06ac"
+    },
+    "thumb": {
+      "file": "3-pot-mystery-hold-and-win/thumb.webp",
+      "size": 128,
+      "bytes": 8814,
+      "sha256": "dc58284878aefc92c597fcc0646df406a7649f0e747c397ea4523f0db7f6b373"
+    }
+  },
+  {
+    "slug": "5-dazzling-hot",
+    "game": "5 Dazzling Hot",
+    "source": "5-dazzling-hot.webp",
+    "logo": {
+      "file": "5-dazzling-hot/logo.webp",
+      "size": 384,
+      "bytes": 41778,
+      "sha256": "c8d2d890c5a0993a82b0aa8e3461da08c49f8fe454f34254a19d488f7ba69bf2"
+    },
+    "thumb": {
+      "file": "5-dazzling-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4734,
+      "sha256": "cd1e5ef7fa87d04a87cfb4cb0cf5269f8c75f8cc608a0bcbed0ffac3d66dc610"
+    }
+  },
+  {
+    "slug": "7s-fire-blitz-hot-stepper",
+    "game": "7s Fire Blitz Hot Stepper",
+    "source": "7s-fire-blitz-hot-stepper.png",
+    "logo": {
+      "file": "7s-fire-blitz-hot-stepper/logo.webp",
+      "size": 384,
+      "bytes": 53344,
+      "sha256": "843e413719a783743626763de075c80cf86c7a2f267250d4a2676b172737ce21"
+    },
+    "thumb": {
+      "file": "7s-fire-blitz-hot-stepper/thumb.webp",
+      "size": 128,
+      "bytes": 8916,
+      "sha256": "fc82802675a7aadb82024de58ec0eb3618882ea3cf39fb2f83d8400581eba361"
+    }
+  },
+  {
+    "slug": "12-masks-of-fire-drums",
+    "game": "12 Masks of fire drums",
+    "source": "12-masks-of-fire-drums.jpg",
+    "logo": {
+      "file": "12-masks-of-fire-drums/logo.webp",
+      "size": 384,
+      "bytes": 25774,
+      "sha256": "8c03a521e8f1827a66475ad8f0f063acdcc4397a86127f5785f0fc01842e4fed"
+    },
+    "thumb": {
+      "file": "12-masks-of-fire-drums/thumb.webp",
+      "size": 128,
+      "bytes": 4230,
+      "sha256": "6fe4c8fb6f7dd5eb4127119cdaa4885120b1e691a418e3575a9df8a835e6050e"
+    }
+  },
+  {
+    "slug": "20-burning-hot",
+    "game": "20 Burning Hot",
+    "source": "20-burning-hot.webp",
+    "logo": {
+      "file": "20-burning-hot/logo.webp",
+      "size": 384,
+      "bytes": 26150,
+      "sha256": "a009feede7d21994047c39966a95fdf663afa2cbc42d1fde01d7167ed4d24138"
+    },
+    "thumb": {
+      "file": "20-burning-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4738,
+      "sha256": "a39e4d3ede7b5d983238f210a26d89bdd21f0b7d1d411e7b6ad9d65d2aa1397f"
+    }
+  },
+  {
+    "slug": "20-dazzling-hot",
+    "game": "20 Dazzling Hot",
+    "source": "20-dazzling-hot.webp",
+    "logo": {
+      "file": "20-dazzling-hot/logo.webp",
+      "size": 384,
+      "bytes": 41736,
+      "sha256": "6cd3382f562b8a9b1251c5071193ec49534c980625ed5bf4b0b6af12573e2273"
+    },
+    "thumb": {
+      "file": "20-dazzling-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4712,
+      "sha256": "37e90bee5fde03843cab97c31b81c191fd493fc16b54429e6b228cc3850320a9"
+    }
+  },
+  {
+    "slug": "20-super-hot",
+    "game": "20 Super Hot",
+    "source": "20-super-hot.webp",
+    "logo": {
+      "file": "20-super-hot/logo.webp",
+      "size": 384,
+      "bytes": 25838,
+      "sha256": "5c49a670ed65b4af5c03c7f20596f49f5ac0ff7bcbd777daefb5b55b8f55b1ea"
+    },
+    "thumb": {
+      "file": "20-super-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4674,
+      "sha256": "c4917f0d471ff6db4c88884a3ab7d94b7b401d7f1e8761505281e1b835ac5b0e"
+    }
+  },
+  {
+    "slug": "25-coins-grand-gold-edition",
+    "game": "25 Coins Grand Gold Edition",
+    "source": "25-coins-grand-gold-edition.png",
+    "logo": {
+      "file": "25-coins-grand-gold-edition/logo.webp",
+      "size": 384,
+      "bytes": 45112,
+      "sha256": "6a6b3c3bbf2cd576f8bde48d4cb315d667f605a8cdc4db98fe70e87161901075"
+    },
+    "thumb": {
+      "file": "25-coins-grand-gold-edition/thumb.webp",
+      "size": 128,
+      "bytes": 8136,
+      "sha256": "25b8db9d860476e128b77e28eab54e2fb9f1d90278852a97d70f37b4cab52f1c"
+    }
+  },
+  {
+    "slug": "40-burning-hot",
+    "game": "40 Burning Hot",
+    "source": "40-burning-hot.webp",
+    "logo": {
+      "file": "40-burning-hot/logo.webp",
+      "size": 384,
+      "bytes": 26132,
+      "sha256": "009be3257174af5b7f01743aebbe0e41ac3a2cac50c816af3552ddacda210abe"
+    },
+    "thumb": {
+      "file": "40-burning-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4676,
+      "sha256": "8730233716caf1c4e514e842c7bb0e88307379c9cf1b98ddc332144ed433333f"
+    }
+  },
+  {
+    "slug": "40-burning-hot-bell-link",
+    "game": "40 Burning Hot Bell Link",
+    "source": "40-burning-hot-bell-link.webp",
+    "logo": {
+      "file": "40-burning-hot-bell-link/logo.webp",
+      "size": 384,
+      "bytes": 20086,
+      "sha256": "b110ba808e6cd0f2645ec5cb49b3b6eb5be1dc067b3c4f7976fa3cc69be4eb12"
+    },
+    "thumb": {
+      "file": "40-burning-hot-bell-link/thumb.webp",
+      "size": 128,
+      "bytes": 3636,
+      "sha256": "9bba5a2331eca48047ba7c5b6fac1a73ebe76a2e435d3c5fc1f442de54b54ba4"
+    }
+  },
+  {
+    "slug": "40-super-hot",
+    "game": "40 Super Hot",
+    "source": "40-super-hot.webp",
+    "logo": {
+      "file": "40-super-hot/logo.webp",
+      "size": 384,
+      "bytes": 26038,
+      "sha256": "f3c0a1c34e0c14cd6753ba9e4d1966cc289e2422b9d0fc48b4326a360101b893"
+    },
+    "thumb": {
+      "file": "40-super-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4648,
+      "sha256": "b5a2b28ba5aa3f5f0ff55e2e103726f53257e749244bcabaaa99dca1e88ee285"
+    }
+  },
+  {
+    "slug": "88-fortunes",
+    "game": "88 Fortunes",
+    "source": "88-fortunes.jpg",
+    "logo": {
+      "file": "88-fortunes/logo.webp",
+      "size": 384,
+      "bytes": 24668,
+      "sha256": "709d442f856a8ca62aaf401b353cd3f1bdcdfd8485551d7ba102d9bab1d78e4f"
+    },
+    "thumb": {
+      "file": "88-fortunes/thumb.webp",
+      "size": 128,
+      "bytes": 4494,
+      "sha256": "c3db16ad158f5c65392a1a899fb39f7dad2b763916cfab5699ff8b552eec0919"
+    }
+  },
+  {
+    "slug": "100-super-hot",
+    "game": "100 Super Hot",
+    "source": "100-super-hot.webp",
+    "logo": {
+      "file": "100-super-hot/logo.webp",
+      "size": 384,
+      "bytes": 27104,
+      "sha256": "0ed4b9ebfec2f5faf3b727d12f56f0980c43bec813582ff55675c32ff1575300"
+    },
+    "thumb": {
+      "file": "100-super-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4880,
+      "sha256": "bb5dd36122cbe327cf1cc6ca1070ed9b480fa62af48b7fa4c6c423d3e6fdf452"
+    }
+  },
+  {
+    "slug": "adventures-beyond-wonderland-live",
+    "game": "Adventures Beyond Wonderland Live",
+    "source": "adventures-beyond-wonderland-live.webp",
+    "logo": {
+      "file": "adventures-beyond-wonderland-live/logo.webp",
+      "size": 384,
+      "bytes": 53498,
+      "sha256": "38987681f6f8ec853abd79f0a7c81acb05396e2f8dd2711722600ecbabe91ea0"
+    },
+    "thumb": {
+      "file": "adventures-beyond-wonderland-live/thumb.webp",
+      "size": 128,
+      "bytes": 9156,
+      "sha256": "b699f3bf12238527ced3442ba4665fdac8e59e72312aa1f0223cfc62039b144d"
+    }
+  },
+  {
+    "slug": "age-of-seth",
+    "game": "Age of Seth",
+    "source": "age-of-seth.png",
+    "logo": {
+      "file": "age-of-seth/logo.webp",
+      "size": 384,
+      "bytes": 30246,
+      "sha256": "9f453b99772b147152647e294de0aa3453410414044c7c5f65f947e81eea659a"
+    },
+    "thumb": {
+      "file": "age-of-seth/thumb.webp",
+      "size": 128,
+      "bytes": 5618,
+      "sha256": "91ed7ec93406385e54d2b527f5a43309c38bcd5506da850165e519319b4f9784"
+    }
+  },
+  {
+    "slug": "age-of-the-gods-god-of-storms",
+    "game": "Age of the Gods: God of Storms",
+    "source": "age-of-the-gods-god-of-storms.jpg",
+    "logo": {
+      "file": "age-of-the-gods-god-of-storms/logo.webp",
+      "size": 384,
+      "bytes": 29490,
+      "sha256": "2cba481e4b8a2cb913441a7a26d57a2588e318d4a2ea799586101b502623c8f1"
+    },
+    "thumb": {
+      "file": "age-of-the-gods-god-of-storms/thumb.webp",
+      "size": 128,
+      "bytes": 5272,
+      "sha256": "6a844e5723797362aa924628cc36f2eda42e2cbff08e8de3e5e4897ae54ce55c"
+    }
+  },
+  {
+    "slug": "area-link-dragon-ascension",
+    "game": "Area Link Dragon Ascension",
+    "source": "area-link-dragon-ascension.jpg",
+    "logo": {
+      "file": "area-link-dragon-ascension/logo.webp",
+      "size": 384,
+      "bytes": 18460,
+      "sha256": "54dca14bccf41f2a0135e768673682a571c349dbe493d7ebb3f08ebb63946195"
+    },
+    "thumb": {
+      "file": "area-link-dragon-ascension/thumb.webp",
+      "size": 128,
+      "bytes": 4098,
+      "sha256": "60b3dd01d9521e5867c47355a7205e63d6983445832808a4985b860845ff7f33"
+    }
+  },
+  {
+    "slug": "area-link-phoenix-firestorm",
+    "game": "Area Link Phoenix Firestorm",
+    "source": "area-link-phoenix-firestorm.jpg",
+    "logo": {
+      "file": "area-link-phoenix-firestorm/logo.webp",
+      "size": 384,
+      "bytes": 19172,
+      "sha256": "1834270189191b864f31b31b0a597ade4f610c01070f7f04192103d252b76a59"
+    },
+    "thumb": {
+      "file": "area-link-phoenix-firestorm/thumb.webp",
+      "size": 128,
+      "bytes": 4378,
+      "sha256": "13f9ed60c1f0729f2553cdeaddf81dd8a5c2737c1a7589e29b9d193b946fd9d3"
+    }
+  },
+  {
+    "slug": "auto-mega-roulette",
+    "game": "Auto Mega Roulette",
+    "source": "auto-mega-roulette.jpg",
+    "logo": {
+      "file": "auto-mega-roulette/logo.webp",
+      "size": 384,
+      "bytes": 14554,
+      "sha256": "3be2508b97220a8faf9aea138229464dda86e3981b0d10e46b78837d8549599b"
+    },
+    "thumb": {
+      "file": "auto-mega-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 2770,
+      "sha256": "f0e502666c69051a2ebb0762f5611a40247a6e4f7a416155272c63d4f47c83a9"
+    }
+  },
+  {
+    "slug": "big-bamboo",
+    "game": "Big Bamboo",
+    "source": "big-bamboo.jpg",
+    "logo": {
+      "file": "big-bamboo/logo.webp",
+      "size": 384,
+      "bytes": 16156,
+      "sha256": "f8016e06ee51d5b77b8904b5c56521ae286ce46c6d826ae139e667ed66e04c23"
+    },
+    "thumb": {
+      "file": "big-bamboo/thumb.webp",
+      "size": 128,
+      "bytes": 3268,
+      "sha256": "7e5916ab86ce0b85cc1f84db45e42f58d29c595ee7c9edb84a4216f6040811e3"
+    }
+  },
+  {
+    "slug": "big-bass-bonanza",
+    "game": "Big Bass Bonanza",
+    "source": "big-bass-bonanza.png",
+    "logo": {
+      "file": "big-bass-bonanza/logo.webp",
+      "size": 384,
+      "bytes": 32336,
+      "sha256": "9b08c0fb63f37456a5b13830a2192f94579f7f1f27fca1222f0ec7a127b9e3d4"
+    },
+    "thumb": {
+      "file": "big-bass-bonanza/thumb.webp",
+      "size": 128,
+      "bytes": 6338,
+      "sha256": "f71885392f17b062c5970945d8de5a3d92baff940612275332e8b9f87d3a1e6f"
+    }
+  },
+  {
+    "slug": "big-bass-bonanza-1000",
+    "game": "Big Bass Bonanza 1000",
+    "source": "big-bass-bonanza-1000.png",
+    "logo": {
+      "file": "big-bass-bonanza-1000/logo.webp",
+      "size": 384,
+      "bytes": 30288,
+      "sha256": "65a781d12c348191daef7be8dd1e4715238087656a9794b41cceccaaf8940134"
+    },
+    "thumb": {
+      "file": "big-bass-bonanza-1000/thumb.webp",
+      "size": 128,
+      "bytes": 6090,
+      "sha256": "1c22a2ea4d754140a738b5c16d5e1d2293b9486ad6aa9a4a8a3cd29f9d61c8ea"
+    }
+  },
+  {
+    "slug": "big-bass-splash",
+    "game": "Big Bass Splash",
+    "source": "big-bass-splash.png",
+    "logo": {
+      "file": "big-bass-splash/logo.webp",
+      "size": 384,
+      "bytes": 34868,
+      "sha256": "e04544c3e43699d8f50d83e70c31633b014b33e59a9366403e93e7ebc91a2145"
+    },
+    "thumb": {
+      "file": "big-bass-splash/thumb.webp",
+      "size": 128,
+      "bytes": 6464,
+      "sha256": "83ab8d5514f5f76a4b18ea6b8446f0c5b450d3b3247b0ea5cfa83b7d5900b3a2"
+    }
+  },
+  {
+    "slug": "big-bass-splash-1000",
+    "game": "Big Bass Splash 1000",
+    "source": "big-bass-splash-1000.png",
+    "logo": {
+      "file": "big-bass-splash-1000/logo.webp",
+      "size": 384,
+      "bytes": 38790,
+      "sha256": "b3ff82c08238243513064946e9c903df0028661e44f0e4f433f1f456db4dab39"
+    },
+    "thumb": {
+      "file": "big-bass-splash-1000/thumb.webp",
+      "size": 128,
+      "bytes": 6364,
+      "sha256": "12cdd3963f67f52c39dfd22b0aad4c9d5fff0e4f96bf7e0f4595c0d82c67e05c"
+    }
+  },
+  {
+    "slug": "big-bass-vegas-double-down-deluxe",
+    "game": "Big Bass Vegas Double Down Deluxe",
+    "source": "big-bass-vegas-double-down-deluxe.png",
+    "logo": {
+      "file": "big-bass-vegas-double-down-deluxe/logo.webp",
+      "size": 384,
+      "bytes": 38610,
+      "sha256": "9d96db4190891ab945beffd5a7321dc175d69536a1367907bffb275eb29d8ae8"
+    },
+    "thumb": {
+      "file": "big-bass-vegas-double-down-deluxe/thumb.webp",
+      "size": 128,
+      "bytes": 6888,
+      "sha256": "2180f252eda6101b9d21c883fb00ad074b54657a6df70ea1098c12655bc52ab7"
+    }
+  },
+  {
+    "slug": "blazing-bison-gold-blitz",
+    "game": "Blazing Bison Gold Blitz",
+    "source": "blazing-bison-gold-blitz.jpg",
+    "logo": {
+      "file": "blazing-bison-gold-blitz/logo.webp",
+      "size": 384,
+      "bytes": 41482,
+      "sha256": "4b0d5c8233b996c80c6e5cede9d693754debf0c653ff3c6db6e5da28cc90d611"
+    },
+    "thumb": {
+      "file": "blazing-bison-gold-blitz/thumb.webp",
+      "size": 128,
+      "bytes": 8562,
+      "sha256": "7a0887c2317e37a503b6ead02ae284c137de8cc1a86d0463fe3cdd460030e369"
+    }
+  },
+  {
+    "slug": "blazing-bison-unleashed",
+    "game": "Blazing Bison Unleashed",
+    "source": "blazing-bison-unleashed.jpg",
+    "logo": {
+      "file": "blazing-bison-unleashed/logo.webp",
+      "size": 384,
+      "bytes": 55538,
+      "sha256": "495c5bab492afff9a6b45d2eddabfce9da324ee32c32fe838186d2a63fb2eb75"
+    },
+    "thumb": {
+      "file": "blazing-bison-unleashed/thumb.webp",
+      "size": 128,
+      "bytes": 9710,
+      "sha256": "48d26462b78e7b1bee62a1989ad4d9aeb33b66d0425ee04c33408781c6b4a3bb"
+    }
+  },
+  {
+    "slug": "blue-wizard",
+    "game": "Blue Wizard",
+    "source": "blue-wizard.jpg",
+    "logo": {
+      "file": "blue-wizard/logo.webp",
+      "size": 384,
+      "bytes": 26242,
+      "sha256": "224fdeb4c29ff4b26640b79a97a6919d4a00eeb021ffb585850b839c909c1644"
+    },
+    "thumb": {
+      "file": "blue-wizard/thumb.webp",
+      "size": 128,
+      "bytes": 4376,
+      "sha256": "87ede93e33675b4318d1d38207fa8509049b87c40660eafe543f561372894da0"
+    }
+  },
+  {
+    "slug": "book-of-dead",
+    "game": "Book of Dead",
+    "source": "book-of-dead.webp",
+    "logo": {
+      "file": "book-of-dead/logo.webp",
+      "size": 384,
+      "bytes": 26642,
+      "sha256": "3f8e865677e4bd927177207435fa1ed66f8f68fe90e766e6555d9386dc5d518d"
+    },
+    "thumb": {
+      "file": "book-of-dead/thumb.webp",
+      "size": 128,
+      "bytes": 4820,
+      "sha256": "65d9f9e1ba27a780a3bb4e550d084c4e1f45e5f3ace8319c4b7150405c8c4aa0"
+    }
+  },
+  {
+    "slug": "break-the-sweet-bank",
+    "game": "Break the Sweet Bank",
+    "source": "break-the-sweet-bank.jpg",
+    "logo": {
+      "file": "break-the-sweet-bank/logo.webp",
+      "size": 384,
+      "bytes": 38024,
+      "sha256": "338cb186d43a66bcd4431ddc2bcd9e0489bc660155c392445906eaf0b058d97b"
+    },
+    "thumb": {
+      "file": "break-the-sweet-bank/thumb.webp",
+      "size": 128,
+      "bytes": 6690,
+      "sha256": "8c76e691fa58edf8eb0634395c556b05a0f6a21b0e89be5f5b47b19aa1b309e7"
+    }
+  },
+  {
+    "slug": "buffalo-blitz-iii",
+    "game": "Buffalo Blitz III",
+    "source": "buffalo-blitz-iii.jpg",
+    "logo": {
+      "file": "buffalo-blitz-iii/logo.webp",
+      "size": 384,
+      "bytes": 35134,
+      "sha256": "060346042092dd2b1a0cd47a865b361218b462ac22e2ee47b35985fe9f8042b6"
+    },
+    "thumb": {
+      "file": "buffalo-blitz-iii/thumb.webp",
+      "size": 128,
+      "bytes": 5718,
+      "sha256": "a416d50ebbf1f65778e7486aef129ae3511fb855181f2c3d7230ee13979c031c"
+    }
+  },
+  {
+    "slug": "burning-hot",
+    "game": "Burning Hot",
+    "source": "burning-hot.webp",
+    "logo": {
+      "file": "burning-hot/logo.webp",
+      "size": 384,
+      "bytes": 24822,
+      "sha256": "e220ecb19cfc1dab5dff23f982357e461bc00ac37cc0477d117ec90e54aa6cd9"
+    },
+    "thumb": {
+      "file": "burning-hot/thumb.webp",
+      "size": 128,
+      "bytes": 4620,
+      "sha256": "85b29c5eddd9ad13c0701954d785677c5b1c6321aff528ec8322beef56376c66"
+    }
+  },
+  {
+    "slug": "capital-gains",
+    "game": "Capital Gains",
+    "source": "capital-gains.jpg",
+    "logo": {
+      "file": "capital-gains/logo.webp",
+      "size": 384,
+      "bytes": 14260,
+      "sha256": "e57072b16072655c2ec9ab446b8586cb1de7fd23e967f95b6236522db2b8e9a9"
+    },
+    "thumb": {
+      "file": "capital-gains/thumb.webp",
+      "size": 128,
+      "bytes": 3252,
+      "sha256": "8ef2c6cb05b1b00503d74d696115de923ce5f95f78690b6a552d69daeb534f41"
+    }
+  },
+  {
+    "slug": "cash-eruption",
+    "game": "Cash Eruption",
+    "source": "cash-eruption.jpg",
+    "logo": {
+      "file": "cash-eruption/logo.webp",
+      "size": 384,
+      "bytes": 26248,
+      "sha256": "c91b100ce38b19d3154b43f44239e37f80adc3ecba1e7e0ff636477478c18a31"
+    },
+    "thumb": {
+      "file": "cash-eruption/thumb.webp",
+      "size": 128,
+      "bytes": 3860,
+      "sha256": "b7cfec9d3e2d4c07198df4378c47014fe35aa21db35c851033d563d09159dffa"
+    }
+  },
+  {
+    "slug": "cash-machine",
+    "game": "Cash Machine",
+    "source": "cash-machine.png",
+    "logo": {
+      "file": "cash-machine/logo.webp",
+      "size": 384,
+      "bytes": 14586,
+      "sha256": "7a22dd0e145522863865a64f11c025afea8895e6bf5f05902c42e101f2d00c25"
+    },
+    "thumb": {
+      "file": "cash-machine/thumb.webp",
+      "size": 128,
+      "bytes": 4046,
+      "sha256": "6fa1f406b03b0f2ce963ba68e1bc3df6414d04a6aac4517c636fba91936fbe45"
+    }
+  },
+  {
+    "slug": "cats",
+    "game": "Cats",
+    "source": "cats.png",
+    "logo": {
+      "file": "cats/logo.webp",
+      "size": 384,
+      "bytes": 33950,
+      "sha256": "28527a70e7e52610c678feb07ed5e3a118d6d01c601e4894abd4c373ca84fa55"
+    },
+    "thumb": {
+      "file": "cats/thumb.webp",
+      "size": 128,
+      "bytes": 7372,
+      "sha256": "08b0dd50c165d49cad98af59f55240805bb7ea2f81b9f26123129d1ede6c88ea"
+    }
+  },
+  {
+    "slug": "cleopatra",
+    "game": "Cleopatra",
+    "source": "cleopatra.png",
+    "logo": {
+      "file": "cleopatra/logo.webp",
+      "size": 384,
+      "bytes": 12712,
+      "sha256": "ac202ac2db6d6623be653e11eff77449d26f2b144e1868fbeee0014dc21f9d10"
+    },
+    "thumb": {
+      "file": "cleopatra/thumb.webp",
+      "size": 128,
+      "bytes": 3086,
+      "sha256": "888c42cc466f7ca769702f55e457d9a3ce6ad61a8970301035cf3bedaf6b15e6"
+    }
+  },
+  {
+    "slug": "crazy-coin-flip",
+    "game": "Crazy Coin Flip",
+    "source": "crazy-coin-flip.jpg",
+    "logo": {
+      "file": "crazy-coin-flip/logo.webp",
+      "size": 384,
+      "bytes": 44662,
+      "sha256": "5228a4373972208d4b8e1ee57827166825c2be40ed16a963ada118bc64045373"
+    },
+    "thumb": {
+      "file": "crazy-coin-flip/thumb.webp",
+      "size": 128,
+      "bytes": 6792,
+      "sha256": "1b9c4d68205d9cb8273f9f3818e52ac85623a7e5630e799fe9015b0a77c70daa"
+    }
+  },
+  {
+    "slug": "crazy-time",
+    "game": "Crazy Time",
+    "source": "crazy-time.jpg",
+    "logo": {
+      "file": "crazy-time/logo.webp",
+      "size": 384,
+      "bytes": 44104,
+      "sha256": "06501b7732c56b554413166b8c564d049c13c209a2d347f77fc3c3126e7873e5"
+    },
+    "thumb": {
+      "file": "crazy-time/thumb.webp",
+      "size": 128,
+      "bytes": 7424,
+      "sha256": "d5520341c488dd42c05381b618c95a1315be2aa669910156b82f7832be85fbc2"
+    }
+  },
+  {
+    "slug": "dice-roll",
+    "game": "Dice & Roll",
+    "source": "dice-roll.webp",
+    "logo": {
+      "file": "dice-roll/logo.webp",
+      "size": 384,
+      "bytes": 19882,
+      "sha256": "d194002f50c256b9880e2c9a12badc3b01f793a460d52435db4596e7394c4eb7"
+    },
+    "thumb": {
+      "file": "dice-roll/thumb.webp",
+      "size": 128,
+      "bytes": 3958,
+      "sha256": "065399c7905b639712bb8e9f03e2ad3ebd06799564c66b501c2bbf2404d80476"
+    }
+  },
+  {
+    "slug": "divine-fortune-gold",
+    "game": "Divine Fortune Gold",
+    "source": "divine-fortune-gold.jpg",
+    "logo": {
+      "file": "divine-fortune-gold/logo.webp",
+      "size": 384,
+      "bytes": 25900,
+      "sha256": "d0d60c342ac0f0a842f69426872f2f90c651f1591b1df83a973971d69b639a2c"
+    },
+    "thumb": {
+      "file": "divine-fortune-gold/thumb.webp",
+      "size": 128,
+      "bytes": 5336,
+      "sha256": "7de796021b17292805206268c0c2c485ab7ec5a41121b276ac9cdedd3ea70cc6"
+    }
+  },
+  {
+    "slug": "double-top-dollar",
+    "game": "Double Top Dollar",
+    "source": "double-top-dollar.jpg",
+    "logo": {
+      "file": "double-top-dollar/logo.webp",
+      "size": 384,
+      "bytes": 9786,
+      "sha256": "0108b5a87a161061f1e1fe59b21e6db782a97f4ad23fa29ba5e3b42e78c7410c"
+    },
+    "thumb": {
+      "file": "double-top-dollar/thumb.webp",
+      "size": 128,
+      "bytes": 2242,
+      "sha256": "20de8911316a43d56c528073d9bceb66cade1f214ef976642a67245ef5937f82"
+    }
+  },
+  {
+    "slug": "eastern-fury",
+    "game": "Eastern Fury",
+    "source": "eastern-fury.png",
+    "logo": {
+      "file": "eastern-fury/logo.webp",
+      "size": 384,
+      "bytes": 32776,
+      "sha256": "5671aba124c27ffe87fca0ae6302de5a03520546cdcfabdf818dcd518a459d9a"
+    },
+    "thumb": {
+      "file": "eastern-fury/thumb.webp",
+      "size": 128,
+      "bytes": 6044,
+      "sha256": "d75fb6dea26b99d183c19322f972f252565c7ab4bfbfb4072d33b9db6abb2e64"
+    }
+  },
+  {
+    "slug": "el-bandido-explosivo",
+    "game": "El Bandido Explosivo",
+    "source": "el-bandido-explosivo.jpg",
+    "logo": {
+      "file": "el-bandido-explosivo/logo.webp",
+      "size": 384,
+      "bytes": 45234,
+      "sha256": "05eef98c176b1d4201f8161843d86945f187aa347ea579ab87edb0e39804d895"
+    },
+    "thumb": {
+      "file": "el-bandido-explosivo/thumb.webp",
+      "size": 128,
+      "bytes": 8568,
+      "sha256": "162c535c4ee6dd91cb2d6603ff33cf981000c72b6d4dfa06f81a4c061e1784c0"
+    }
+  },
+  {
+    "slug": "el-bandido-explosivo-2",
+    "game": "El Bandido Explosivo 2",
+    "source": "el-bandido-explosivo-2.jpg",
+    "logo": {
+      "file": "el-bandido-explosivo-2/logo.webp",
+      "size": 384,
+      "bytes": 47148,
+      "sha256": "2390170403cf7179c3cb93a6f63a851b58ef8fdcacf01d18d6943e3af1c64585"
+    },
+    "thumb": {
+      "file": "el-bandido-explosivo-2/thumb.webp",
+      "size": 128,
+      "bytes": 8458,
+      "sha256": "e01123f970e72b7b673a245da3b5609b85ff3ac8b6f3604ff3e0fba3483d7cd6"
+    }
+  },
+  {
+    "slug": "eruption-blaze-cashingo",
+    "game": "Eruption Blaze CASHINGO",
+    "source": "eruption-blaze-cashingo.jpg",
+    "logo": {
+      "file": "eruption-blaze-cashingo/logo.webp",
+      "size": 384,
+      "bytes": 43956,
+      "sha256": "53905d189faf94efbf409988aff4c83fa6cbf32b86c5d54c8c92a2c7e4678e1e"
+    },
+    "thumb": {
+      "file": "eruption-blaze-cashingo/thumb.webp",
+      "size": 128,
+      "bytes": 7790,
+      "sha256": "87ea0e1b57d974b95e3f047f8503ff4c09419ccb7ec19f482e586db1d35fa350"
+    }
+  },
+  {
+    "slug": "extra-chili",
+    "game": "Extra Chili",
+    "source": "extra-chili.jpg",
+    "logo": {
+      "file": "extra-chili/logo.webp",
+      "size": 384,
+      "bytes": 22630,
+      "sha256": "ddb5180fe6e7ad56c314881dc1694ce443abe98da345930d4cf621e30b33bcef"
+    },
+    "thumb": {
+      "file": "extra-chili/thumb.webp",
+      "size": 128,
+      "bytes": 4206,
+      "sha256": "3434a8ae2b3b11756179b3c3587f4a8ce24169634ab596461ccad0cb01aa303e"
+    }
+  },
+  {
+    "slug": "extra-crown",
+    "game": "Extra Crown",
+    "source": "extra-crown.webp",
+    "logo": {
+      "file": "extra-crown/logo.webp",
+      "size": 384,
+      "bytes": 28628,
+      "sha256": "5c62fd0c4b200d165ead42602579e804d11bb79909c3cf5b62146888f467cf63"
+    },
+    "thumb": {
+      "file": "extra-crown/thumb.webp",
+      "size": 128,
+      "bytes": 5300,
+      "sha256": "092741a2e6c6182654b6173b1c04c085e0b1f44f175d5ae8e210e03961abefe6"
+    }
+  },
+  {
+    "slug": "eye-of-horus-gold-spins-megaways",
+    "game": "Eye of Horus Gold Spins Megaways",
+    "source": "eye-of-horus-gold-spins-megaways.jpg",
+    "logo": {
+      "file": "eye-of-horus-gold-spins-megaways/logo.webp",
+      "size": 384,
+      "bytes": 43126,
+      "sha256": "a943d9c6cd75ef1bda2d25ea3f019e06824a7ddf4289c036785e0255241419c1"
+    },
+    "thumb": {
+      "file": "eye-of-horus-gold-spins-megaways/thumb.webp",
+      "size": 128,
+      "bytes": 7676,
+      "sha256": "ba450cd87b1e9800e499e97bab16c52cc6026244d34139d84184b09b606be9a9"
+    }
+  },
+  {
+    "slug": "fire-blaze-red-wizard",
+    "game": "Fire Blaze Red Wizard",
+    "source": "fire-blaze-red-wizard.jpg",
+    "logo": {
+      "file": "fire-blaze-red-wizard/logo.webp",
+      "size": 384,
+      "bytes": 30286,
+      "sha256": "2ddbd4ae99d7fa67d73722f9fe91ac17d674b255e62bd9d93059bd0d03592717"
+    },
+    "thumb": {
+      "file": "fire-blaze-red-wizard/thumb.webp",
+      "size": 128,
+      "bytes": 5082,
+      "sha256": "b45c71eb1cc55e7dd1c451d0da7c0b928ff19a73491fb3a6562e19a879f1e2ef"
+    }
+  },
+  {
+    "slug": "first-person-baccarat",
+    "game": "First Person Baccarat",
+    "source": "first-person-baccarat.jpg",
+    "logo": {
+      "file": "first-person-baccarat/logo.webp",
+      "size": 384,
+      "bytes": 30848,
+      "sha256": "677fc5f62c8786709ecf6985c42f30cb2dd25245a3aaff113e7566fd3d05e59f"
+    },
+    "thumb": {
+      "file": "first-person-baccarat/thumb.webp",
+      "size": 128,
+      "bytes": 5862,
+      "sha256": "fd78dbfa1072a48510c4500f297aa80a269b50d6845caa0f658b07859bcdd897"
+    }
+  },
+  {
+    "slug": "fishin-pots-of-gold-gold-blitz",
+    "game": "Fishin' Pots of Gold: Gold Blitz",
+    "source": "fishin-pots-of-gold-gold-blitz.jpg",
+    "logo": {
+      "file": "fishin-pots-of-gold-gold-blitz/logo.webp",
+      "size": 384,
+      "bytes": 53814,
+      "sha256": "ca4b2cdd6aa07d6b2a927ea1309090e0d3ef45166bf767d3933fefa3d21fcc85"
+    },
+    "thumb": {
+      "file": "fishin-pots-of-gold-gold-blitz/thumb.webp",
+      "size": 128,
+      "bytes": 10368,
+      "sha256": "cc8b80229530b3b0ad68c71d37cc2e0ed230b97e829ebf0953bacd5a18ded359"
+    }
+  },
+  {
+    "slug": "free-bet-blackjack",
+    "game": "Free Bet Blackjack",
+    "source": "free-bet-blackjack.jpg",
+    "logo": {
+      "file": "free-bet-blackjack/logo.webp",
+      "size": 384,
+      "bytes": 28164,
+      "sha256": "dc48a68601ae60768ea6c6d28d0f9eabcbd878a01a43450b451f4006ef133f3c"
+    },
+    "thumb": {
+      "file": "free-bet-blackjack/thumb.webp",
+      "size": 128,
+      "bytes": 5314,
+      "sha256": "184fd7570fdd5421a3550659da7f74bfaedb63e2428e01ab3db281874f7f2b46"
+    }
+  },
+  {
+    "slug": "funky-time",
+    "game": "Funky Time",
+    "source": "funky-time.jpg",
+    "logo": {
+      "file": "funky-time/logo.webp",
+      "size": 384,
+      "bytes": 42890,
+      "sha256": "4c87febf357e27c68eacb710676fa247e10f68bece9267d8315b4ef832029851"
+    },
+    "thumb": {
+      "file": "funky-time/thumb.webp",
+      "size": 128,
+      "bytes": 6952,
+      "sha256": "6ea6677b6ad34bb729fb1e73e6fc3ef8ca96b315b18d86b5b165b848e1c7544e"
+    }
+  },
+  {
+    "slug": "gates-of-olympus",
+    "game": "Gates of Olympus",
+    "source": "gates-of-olympus.png",
+    "logo": {
+      "file": "gates-of-olympus/logo.webp",
+      "size": 384,
+      "bytes": 26380,
+      "sha256": "cd247e66bb91dbd430e3db25e72fee48aac913e98a9642b8e59bd161e482c379"
+    },
+    "thumb": {
+      "file": "gates-of-olympus/thumb.webp",
+      "size": 128,
+      "bytes": 6168,
+      "sha256": "3dbc74cb5ddb8d715ff339452b95cd4d35574fe32fdf7397971e5c37d5a961e6"
+    }
+  },
+  {
+    "slug": "gates-of-olympus-1000",
+    "game": "Gates of Olympus 1000",
+    "source": "gates-of-olympus-1000.png",
+    "logo": {
+      "file": "gates-of-olympus-1000/logo.webp",
+      "size": 384,
+      "bytes": 25026,
+      "sha256": "0f4de09cefe737e611c8e2933ee27dc32cc60ab27aad7a54b65c97ba50ca476e"
+    },
+    "thumb": {
+      "file": "gates-of-olympus-1000/thumb.webp",
+      "size": 128,
+      "bytes": 5682,
+      "sha256": "bf075d45e40d01ca57f13bbc99d4106a2782c3909de83e81349e4df874307c04"
+    }
+  },
+  {
+    "slug": "gates-of-olympus-super-scatter",
+    "game": "Gates of Olympus Super Scatter",
+    "source": "gates-of-olympus-super-scatter.png",
+    "logo": {
+      "file": "gates-of-olympus-super-scatter/logo.webp",
+      "size": 384,
+      "bytes": 26494,
+      "sha256": "8caa18e16c0bde39386d3fb62efeb63f36c002186351fdd9e7f04d533da1861c"
+    },
+    "thumb": {
+      "file": "gates-of-olympus-super-scatter/thumb.webp",
+      "size": 128,
+      "bytes": 5766,
+      "sha256": "6fb34138aa0530bbcd4069c7f98a28864c8092dfa93fa5de69cdc2d7e9128035"
+    }
+  },
+  {
+    "slug": "gold-blitz-express",
+    "game": "Gold Blitz Express",
+    "source": "gold-blitz-express.jpg",
+    "logo": {
+      "file": "gold-blitz-express/logo.webp",
+      "size": 384,
+      "bytes": 47676,
+      "sha256": "3735aef4ea4a4af36c3f911935d01745f5d7e44034562a124134a6e69c573726"
+    },
+    "thumb": {
+      "file": "gold-blitz-express/thumb.webp",
+      "size": 128,
+      "bytes": 9510,
+      "sha256": "ab215b186e375b331eb74170529c84a4c49da05b6941f39d0ae20dfe6d7fc8e9"
+    }
+  },
+  {
+    "slug": "gold-blitz-ultimate",
+    "game": "Gold Blitz Ultimate",
+    "source": "gold-blitz-ultimate.jpg",
+    "logo": {
+      "file": "gold-blitz-ultimate/logo.webp",
+      "size": 384,
+      "bytes": 42234,
+      "sha256": "a631176dd786af9e08d21d10cf199af25f587799c6d24b036aabf70029631a0a"
+    },
+    "thumb": {
+      "file": "gold-blitz-ultimate/thumb.webp",
+      "size": 128,
+      "bytes": 9098,
+      "sha256": "1dfa05268c3483f5f4a43e13b53f0458f1eb7005a0649d500ff5edf33854d185"
+    }
+  },
+  {
+    "slug": "gold-hit-dragon-bonanza",
+    "game": "Gold Hit: Dragon Bonanza",
+    "source": "gold-hit-dragon-bonanza.jpg",
+    "logo": {
+      "file": "gold-hit-dragon-bonanza/logo.webp",
+      "size": 384,
+      "bytes": 28170,
+      "sha256": "5f6bcd99b67841eba0045b021f773c24b36670b4114dd3ed326ce44588da8e14"
+    },
+    "thumb": {
+      "file": "gold-hit-dragon-bonanza/thumb.webp",
+      "size": 128,
+      "bytes": 5374,
+      "sha256": "ac67ea83537e83412796e7872530491dff1db6160176d38ab1e45bce918ddc99"
+    }
+  },
+  {
+    "slug": "hearts-of-venus",
+    "game": "Hearts of Venus",
+    "source": "hearts-of-venus.jpg",
+    "logo": {
+      "file": "hearts-of-venus/logo.webp",
+      "size": 384,
+      "bytes": 42210,
+      "sha256": "ba68ad67ed80e69ca3e2c4af2e6858c450ed7c5dd4ad7afb845d1d14b67b1dcf"
+    },
+    "thumb": {
+      "file": "hearts-of-venus/thumb.webp",
+      "size": 128,
+      "bytes": 8080,
+      "sha256": "ab96bc709d18cbfad039ee88f7f82003c5e9c3d62e7f9b6866cf9b940386f626"
+    }
+  },
+  {
+    "slug": "huff-n-even-more-puff",
+    "game": "Huff N Even More Puff",
+    "source": "huff-n-even-more-puff.jpg",
+    "logo": {
+      "file": "huff-n-even-more-puff/logo.webp",
+      "size": 384,
+      "bytes": 31530,
+      "sha256": "4a92d013170fef5117dc0b16604dada9fd1f2b72cfa738e2fc9dd4b8ada2c582"
+    },
+    "thumb": {
+      "file": "huff-n-even-more-puff/thumb.webp",
+      "size": 128,
+      "bytes": 7044,
+      "sha256": "a61791c9d3dc807750475760527528aed101a3a8d8fcf214808b3c6fc7f8c151"
+    }
+  },
+  {
+    "slug": "huff-n-even-more-puff-grand",
+    "game": "Huff N Even More Puff Grand",
+    "source": "huff-n-even-more-puff-grand.jpg",
+    "logo": {
+      "file": "huff-n-even-more-puff-grand/logo.webp",
+      "size": 384,
+      "bytes": 35596,
+      "sha256": "7799453a6b4bf6c15e1999c53a0d3ffc7cedd93cdc8e09758adc74b6cd0f76f7"
+    },
+    "thumb": {
+      "file": "huff-n-even-more-puff-grand/thumb.webp",
+      "size": 128,
+      "bytes": 7150,
+      "sha256": "fcf8ae9c585ec292ff4ab73fc505c726644e8141b5bab22d177a16de3992f534"
+    }
+  },
+  {
+    "slug": "huff-n-puff-highrise",
+    "game": "Huff N Puff highrise",
+    "source": "huff-n-puff-highrise.jpg",
+    "logo": {
+      "file": "huff-n-puff-highrise/logo.webp",
+      "size": 384,
+      "bytes": 18592,
+      "sha256": "6990cc0cd49614398d364411df90671dd1beb8c276f5d6fdcd3e3449e4a05d78"
+    },
+    "thumb": {
+      "file": "huff-n-puff-highrise/thumb.webp",
+      "size": 128,
+      "bytes": 3736,
+      "sha256": "272bf7bb5066fd7d8ebbb4378d8a1603c321f4d508a779ecf7bf50b18393c967"
+    }
+  },
+  {
+    "slug": "hypernova-megaways",
+    "game": "Hypernova Megaways",
+    "source": "hypernova-megaways.png",
+    "logo": {
+      "file": "hypernova-megaways/logo.webp",
+      "size": 384,
+      "bytes": 15886,
+      "sha256": "2671347c2035500c11d25195d3651b271d998d20f4f60dc9aee455e1f8b487b2"
+    },
+    "thumb": {
+      "file": "hypernova-megaways/thumb.webp",
+      "size": 128,
+      "bytes": 3766,
+      "sha256": "ab1e7c6f96931ed03493f2e4bec9af28bae462d6a0bd8783b7c2140df0f1adbc"
+    }
+  },
+  {
+    "slug": "immersive-roulette",
+    "game": "Immersive Roulette",
+    "source": "immersive-roulette.jpg",
+    "logo": {
+      "file": "immersive-roulette/logo.webp",
+      "size": 384,
+      "bytes": 29758,
+      "sha256": "10f20f64e8f0225d949439663c9043e5456e0361a928b83a267fad9229eb6d29"
+    },
+    "thumb": {
+      "file": "immersive-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 5794,
+      "sha256": "a74c20b645c8cfb6bf23e9944d511826e82539d45b78e6af88d66cec747b0c60"
+    }
+  },
+  {
+    "slug": "infinite-blackjack",
+    "game": "Infinite Blackjack",
+    "source": "infinite-blackjack.jpg",
+    "logo": {
+      "file": "infinite-blackjack/logo.webp",
+      "size": 384,
+      "bytes": 28448,
+      "sha256": "7ad2cf7ba564419e87df4367e41b6871bb3c442c97617a818deb0613ba3bb9b5"
+    },
+    "thumb": {
+      "file": "infinite-blackjack/thumb.webp",
+      "size": 128,
+      "bytes": 5546,
+      "sha256": "474916b5efd0233243efeace2f149293177d30844e8678a03b0f378dcce040ef"
+    }
+  },
+  {
+    "slug": "instant-roulette",
+    "game": "Instant Roulette",
+    "source": "instant-roulette.jpg",
+    "logo": {
+      "file": "instant-roulette/logo.webp",
+      "size": 384,
+      "bytes": 33756,
+      "sha256": "64e175e3afcb0544293a1d00b4dd774dda27a04c1d2770e562822fb0886bbb6d"
+    },
+    "thumb": {
+      "file": "instant-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 5796,
+      "sha256": "33c2c63b5f9756e7f26b77b53b50e56d5704aad0eb7e5447c8f007a59ad7fa94"
+    }
+  },
+  {
+    "slug": "jumanji",
+    "game": "Jumanji",
+    "source": "jumanji.jpg",
+    "logo": {
+      "file": "jumanji/logo.webp",
+      "size": 384,
+      "bytes": 42704,
+      "sha256": "e255d4655d5612f6dc8e8fcb43217c2ceefa8e56378da66d8823fe313d6f6a17"
+    },
+    "thumb": {
+      "file": "jumanji/thumb.webp",
+      "size": 128,
+      "bytes": 8000,
+      "sha256": "e28f0ecdce6d11e409a383c2af922b3808b21e722460d19cc75fd95013fb81bc"
+    }
+  },
+  {
+    "slug": "kingfisher-bubbles-frame-frenzy",
+    "game": "Kingfisher Bubbles Frame Frenzy",
+    "source": "kingfisher-bubbles-frame-frenzy.jpg",
+    "logo": {
+      "file": "kingfisher-bubbles-frame-frenzy/logo.webp",
+      "size": 384,
+      "bytes": 49324,
+      "sha256": "7d4d9fc5feb637c62fe5578470ee50e319f74f89ab22b00c8d2611a498cf2a74"
+    },
+    "thumb": {
+      "file": "kingfisher-bubbles-frame-frenzy/thumb.webp",
+      "size": 128,
+      "bytes": 9508,
+      "sha256": "0bbf65a5f030e8c10a3b28ae57d2f9764a304697c0d5223353ff02afbf15ab32"
+    }
+  },
+  {
+    "slug": "la-bandida-777",
+    "game": "La Bandida 777",
+    "source": "la-bandida-777.webp",
+    "logo": {
+      "file": "la-bandida-777/logo.webp",
+      "size": 384,
+      "bytes": 30568,
+      "sha256": "4fde7cfd2620eb7a4627ce2125e362499763044f4e570935ce7ea51c89b86778"
+    },
+    "thumb": {
+      "file": "la-bandida-777/thumb.webp",
+      "size": 128,
+      "bytes": 6960,
+      "sha256": "97e830c7efb5127814219b35f2d1ead180ec0e53e05b0d3360b072b4e3289633"
+    }
+  },
+  {
+    "slug": "le-bandit",
+    "game": "Le Bandit",
+    "source": "le-bandit.png",
+    "logo": {
+      "file": "le-bandit/logo.webp",
+      "size": 384,
+      "bytes": 13982,
+      "sha256": "d72858eb4ebeef51a7cfb03087674a4e469a112365e103f3192200e04b88c4b6"
+    },
+    "thumb": {
+      "file": "le-bandit/thumb.webp",
+      "size": 128,
+      "bytes": 3766,
+      "sha256": "fe8c040477f5e77ef08965fa594e97483f7b964467143795171a48e03cb07d19"
+    }
+  },
+  {
+    "slug": "le-fisherman",
+    "game": "Le Fisherman",
+    "source": "le-fisherman.png",
+    "logo": {
+      "file": "le-fisherman/logo.webp",
+      "size": 384,
+      "bytes": 16556,
+      "sha256": "0f42007d23f8ca4321f4a20583f0409aa39b39d19f8d469a1c6f8d62403b85ee"
+    },
+    "thumb": {
+      "file": "le-fisherman/thumb.webp",
+      "size": 128,
+      "bytes": 3924,
+      "sha256": "cf41db01e3b490e67450ee85f8914ccc0ddb62233e4da21038a09e417b25aad3"
+    }
+  },
+  {
+    "slug": "legacy-of-dead",
+    "game": "Legacy of Dead",
+    "source": "legacy-of-dead.webp",
+    "logo": {
+      "file": "legacy-of-dead/logo.webp",
+      "size": 384,
+      "bytes": 23212,
+      "sha256": "342d78356c34c500d334683167b5d4e4bc775ece72654df5e6887082b80152af"
+    },
+    "thumb": {
+      "file": "legacy-of-dead/thumb.webp",
+      "size": 128,
+      "bytes": 4490,
+      "sha256": "553f7454cca938719895bd9c1785f88dcab516bd4b1f4d85d314ca641fac0c1e"
+    }
+  },
+  {
+    "slug": "lightning-dice",
+    "game": "Lightning Dice",
+    "source": "lightning-dice.jpg",
+    "logo": {
+      "file": "lightning-dice/logo.webp",
+      "size": 384,
+      "bytes": 39238,
+      "sha256": "26cfedb9c97ff3bbf6bdf29e5295ba6e3a067ba87b83540f939345aca5cdf270"
+    },
+    "thumb": {
+      "file": "lightning-dice/thumb.webp",
+      "size": 128,
+      "bytes": 7052,
+      "sha256": "090c814ac98923820136c0b524c35ce92feb6cc62b33ee12b846366b63f5ba31"
+    }
+  },
+  {
+    "slug": "lightning-roulette",
+    "game": "Lightning Roulette",
+    "source": "lightning-roulette.jpg",
+    "logo": {
+      "file": "lightning-roulette/logo.webp",
+      "size": 384,
+      "bytes": 32986,
+      "sha256": "172c4bed27d857c5e12ad723f2d2ec776c36ffb4de4e0ce4ee1c4903a07baace"
+    },
+    "thumb": {
+      "file": "lightning-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 5784,
+      "sha256": "44190b026d0b0979722a79d527e46c8ce5b495b9d6b04417de4344117af7b358"
+    }
+  },
+  {
+    "slug": "love-island-unlocked",
+    "game": "Love Island Unlocked",
+    "source": "love-island-unlocked.png",
+    "logo": {
+      "file": "love-island-unlocked/logo.webp",
+      "size": 384,
+      "bytes": 63718,
+      "sha256": "5ac53df6225a8e8b34d5acbba2ee99b4a2e9d01f13af3c3fba95e7f3d05d45f8"
+    },
+    "thumb": {
+      "file": "love-island-unlocked/thumb.webp",
+      "size": 128,
+      "bytes": 13240,
+      "sha256": "0875d4427a4009d6f6c17faa2138a6aabb6d6aeb93dd0672b155e33c827bf649"
+    }
+  },
+  {
+    "slug": "mega-fire-blaze-big-circus",
+    "game": "Mega Fire Blaze: Big Circus",
+    "source": "mega-fire-blaze-big-circus.jpg",
+    "logo": {
+      "file": "mega-fire-blaze-big-circus/logo.webp",
+      "size": 384,
+      "bytes": 30336,
+      "sha256": "0e26a392eb68360c70d1fc3306b05b8292b02efd27e71f8d275ed2b1e36e2785"
+    },
+    "thumb": {
+      "file": "mega-fire-blaze-big-circus/thumb.webp",
+      "size": 128,
+      "bytes": 5330,
+      "sha256": "4ed0d6204bdf9222146bab9099bd60b8d1a3a2e62100c0ed8b17e4a527c1d55a"
+    }
+  },
+  {
+    "slug": "mega-fire-blaze-wild-pistolero",
+    "game": "Mega Fire Blaze: Wild Pistolero",
+    "source": "mega-fire-blaze-wild-pistolero.jpg",
+    "logo": {
+      "file": "mega-fire-blaze-wild-pistolero/logo.webp",
+      "size": 384,
+      "bytes": 32754,
+      "sha256": "1cd6f92dbcac88e23470b29df3711f1b30c3229438fee9c5781129c0c053f498"
+    },
+    "thumb": {
+      "file": "mega-fire-blaze-wild-pistolero/thumb.webp",
+      "size": 128,
+      "bytes": 5526,
+      "sha256": "864d7edd1f87f0f3f9421c8aac96ad04853f150135ea5bdac046acd4bdde5a1c"
+    }
+  },
+  {
+    "slug": "mega-roulette",
+    "game": "Mega Roulette",
+    "source": "mega-roulette.png",
+    "logo": {
+      "file": "mega-roulette/logo.webp",
+      "size": 384,
+      "bytes": 21212,
+      "sha256": "c5a6578dd5b3eaea1d39bb85ebe205f69514b70d04d20a45fc987f276e5d630d"
+    },
+    "thumb": {
+      "file": "mega-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 3912,
+      "sha256": "d4fd944df2a7380b72d54f0eea73ccc9934653544f65eec88813cc6c223330c2"
+    }
+  },
+  {
+    "slug": "millionaire-megapots",
+    "game": "Millionaire megapots",
+    "source": "millionaire-megapots.png",
+    "logo": {
+      "file": "millionaire-megapots/logo.webp",
+      "size": 384,
+      "bytes": 37802,
+      "sha256": "a48eabde909759677872217a58f49ca651727f5705d718d22bbaee803c55c1a5"
+    },
+    "thumb": {
+      "file": "millionaire-megapots/thumb.webp",
+      "size": 128,
+      "bytes": 6404,
+      "sha256": "4bd8d603c6b405fd9e7baedfac8ef01aaecf9f5427eaafac11920b92a913ba3c"
+    }
+  },
+  {
+    "slug": "mina-de-oro-golden-edition",
+    "game": "Mina de Oro Golden Edition",
+    "source": "mina-de-oro-golden-edition.webp",
+    "logo": {
+      "file": "mina-de-oro-golden-edition/logo.webp",
+      "size": 384,
+      "bytes": 28114,
+      "sha256": "00a076aaf05b73ab94e8cb0a352403c1b8dd039b041ab570ecb81f33012d9a2a"
+    },
+    "thumb": {
+      "file": "mina-de-oro-golden-edition/thumb.webp",
+      "size": 128,
+      "bytes": 6872,
+      "sha256": "5dc74643cfc18a41dc06f882be5f49d96275311335b7c384419fd8f90faab8ea"
+    }
+  },
+  {
+    "slug": "money-train-5",
+    "game": "Money Train 5",
+    "source": "money-train-5.jpg",
+    "logo": {
+      "file": "money-train-5/logo.webp",
+      "size": 384,
+      "bytes": 38432,
+      "sha256": "93e60186d5c0b48d37747243c6e6d17bcb176fd24388ff7114c697cb97e0c297"
+    },
+    "thumb": {
+      "file": "money-train-5/thumb.webp",
+      "size": 128,
+      "bytes": 7514,
+      "sha256": "b75f697ef269f8d5abe6a4c158b02c1868ac7c049af53c7cf81cd9ce89fdd136"
+    }
+  },
+  {
+    "slug": "monopoly-live",
+    "game": "Monopoly Live",
+    "source": "monopoly-live.jpg",
+    "logo": {
+      "file": "monopoly-live/logo.webp",
+      "size": 384,
+      "bytes": 41110,
+      "sha256": "050f4f2acc826b88c73b4021e648b3eb7be676f2527ee751e262c154f8ef98ff"
+    },
+    "thumb": {
+      "file": "monopoly-live/thumb.webp",
+      "size": 128,
+      "bytes": 7494,
+      "sha256": "64399188040576e9f3a605bace4df5581755f12437883c0b38d76f0c854c934e"
+    }
+  },
+  {
+    "slug": "oink-oink-oink",
+    "game": "Oink Oink Oink",
+    "source": "oink-oink-oink.jpg",
+    "logo": {
+      "file": "oink-oink-oink/logo.webp",
+      "size": 384,
+      "bytes": 27426,
+      "sha256": "6bd818e354d39e315a738aaf668b409c593695fe4aa1a264e96939540028de3c"
+    },
+    "thumb": {
+      "file": "oink-oink-oink/thumb.webp",
+      "size": 128,
+      "bytes": 6598,
+      "sha256": "c4b42700065ff43eb90bcf5b3dec5fcc2e4f06202b67c3665add9600eed9fb36"
+    }
+  },
+  {
+    "slug": "pirots-5",
+    "game": "Pirots 5",
+    "source": "pirots-5.jpg",
+    "logo": {
+      "file": "pirots-5/logo.webp",
+      "size": 384,
+      "bytes": 41298,
+      "sha256": "3d8d91b242ba4d213f984172ba22ea0d6fa65944dcd3195e66d154832e389b8c"
+    },
+    "thumb": {
+      "file": "pirots-5/thumb.webp",
+      "size": 128,
+      "bytes": 7980,
+      "sha256": "122e91c0e2798a49e61691b665ef5170b9f70eb268fbbff3e16f9b96f8686b04"
+    }
+  },
+  {
+    "slug": "popeye-2-papiro-magico",
+    "game": "Popeye 2 Papiro Mágico",
+    "source": "popeye-2-papiro-magico.jpg",
+    "logo": {
+      "file": "popeye-2-papiro-magico/logo.webp",
+      "size": 384,
+      "bytes": 24962,
+      "sha256": "9ae5ff7c9bea8bacf8458865e114d1dd79df565d5101b7bea1df86de4e3f0427"
+    },
+    "thumb": {
+      "file": "popeye-2-papiro-magico/thumb.webp",
+      "size": 128,
+      "bytes": 4750,
+      "sha256": "416717c809c0616878c9d14a0fe0237583b448a8963fc77e9caee886ec695199"
+    }
+  },
+  {
+    "slug": "red-door-roulette",
+    "game": "Red Door Roulette",
+    "source": "red-door-roulette.jpg",
+    "logo": {
+      "file": "red-door-roulette/logo.webp",
+      "size": 384,
+      "bytes": 39838,
+      "sha256": "e7570e02f9542b75facda6211190e7c947579b47222899349a41044eb15c083f"
+    },
+    "thumb": {
+      "file": "red-door-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 6978,
+      "sha256": "1530dc53137e57e0ebbae4c2ecd4817880be2008e9a909a60a9204337a2962ed"
+    }
+  },
+  {
+    "slug": "rich-wilde-and-the-tome-of-madness",
+    "game": "Rich Wilde and the Tome of Madness",
+    "source": "rich-wilde-and-the-tome-of-madness.webp",
+    "logo": {
+      "file": "rich-wilde-and-the-tome-of-madness/logo.webp",
+      "size": 384,
+      "bytes": 19202,
+      "sha256": "4ebf3cd34b83f53528302f4a19bbb03e8bdbb6d1ba715e15a949af104349f320"
+    },
+    "thumb": {
+      "file": "rich-wilde-and-the-tome-of-madness/thumb.webp",
+      "size": 128,
+      "bytes": 3778,
+      "sha256": "f30423dfe3a6bd5455fb65e1b2c805a6affa7d420dbd71b3b4bb54c7ae01da46"
+    }
+  },
+  {
+    "slug": "riptide-pirates-3-cannons-hot",
+    "game": "Riptide Pirates 3: Cannons Hot!",
+    "source": "riptide-pirates-3-cannons-hot.jpg",
+    "logo": {
+      "file": "riptide-pirates-3-cannons-hot/logo.webp",
+      "size": 384,
+      "bytes": 35714,
+      "sha256": "0a51445c35e3d632510f6089beb3ecb7d16e3572f54bb92d038e8f95d16e2dda"
+    },
+    "thumb": {
+      "file": "riptide-pirates-3-cannons-hot/thumb.webp",
+      "size": 128,
+      "bytes": 7974,
+      "sha256": "5416d9ebf003cb2497200ed4bdaf4d005325849f4b882a1cbd5de9dc76d3150f"
+    }
+  },
+  {
+    "slug": "shining-crown",
+    "game": "Shining Crown",
+    "source": "shining-crown.webp",
+    "logo": {
+      "file": "shining-crown/logo.webp",
+      "size": 384,
+      "bytes": 32102,
+      "sha256": "bc5dc27e71a7c779556eb9bf3d2d5c0fd4d9414f1c76c928e880c034ba094b97"
+    },
+    "thumb": {
+      "file": "shining-crown/thumb.webp",
+      "size": 128,
+      "bytes": 5784,
+      "sha256": "e7c745a150de91e9b3b796b622b5d9d05f82cd59838a07fb4ca1cf5734127d01"
+    }
+  },
+  {
+    "slug": "shining-crown-buy-bonus",
+    "game": "Shining Crown Buy Bonus",
+    "source": "shining-crown-buy-bonus.webp",
+    "logo": {
+      "file": "shining-crown-buy-bonus/logo.webp",
+      "size": 384,
+      "bytes": 31020,
+      "sha256": "91d66917a0c1212da42220b1bcedb862aec37e2759f6d0fb69797f3e01ec8dbd"
+    },
+    "thumb": {
+      "file": "shining-crown-buy-bonus/thumb.webp",
+      "size": 128,
+      "bytes": 5816,
+      "sha256": "9eab1ed4ae3e06bdf27753fc86aed6a61466588c07ea32f4e20779b739fcfbce"
+    }
+  },
+  {
+    "slug": "speed-roulette",
+    "game": "Speed Roulette",
+    "source": "speed-roulette.jpg",
+    "logo": {
+      "file": "speed-roulette/logo.webp",
+      "size": 384,
+      "bytes": 27150,
+      "sha256": "c760c3525332bde3630c39ca19aa0dcccd31e4114af77707131d2c754a0e30d0"
+    },
+    "thumb": {
+      "file": "speed-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 5352,
+      "sha256": "9402fd3a52c3dace889cfd29483563390ca59f826c4b16095bb443c263bca377"
+    }
+  },
+  {
+    "slug": "starburst",
+    "game": "Starburst",
+    "source": "starburst.jpg",
+    "logo": {
+      "file": "starburst/logo.webp",
+      "size": 384,
+      "bytes": 31048,
+      "sha256": "0cffb647bf2c69d8fb1e6572d58c0ceadee4235cc4cdb534bb81c8c2501de961"
+    },
+    "thumb": {
+      "file": "starburst/thumb.webp",
+      "size": 128,
+      "bytes": 5856,
+      "sha256": "3ec748f90c74b2211dd8f03f2ab3d2f5dd5eef814fce4bccbd0b49759725c2d8"
+    }
+  },
+  {
+    "slug": "starlight-princess",
+    "game": "Starlight Princess",
+    "source": "starlight-princess.png",
+    "logo": {
+      "file": "starlight-princess/logo.webp",
+      "size": 384,
+      "bytes": 31416,
+      "sha256": "6e25f4e43697bd48c4174e5f43a4148ea463d6b49e47104ddb3ca97f11bdb1b3"
+    },
+    "thumb": {
+      "file": "starlight-princess/thumb.webp",
+      "size": 128,
+      "bytes": 6868,
+      "sha256": "8fab94d69aabd70f5a1109103e6d9a76625f6943f07f2a66946a13c5505fc8c8"
+    }
+  },
+  {
+    "slug": "sugar-rush",
+    "game": "Sugar Rush",
+    "source": "sugar-rush.png",
+    "logo": {
+      "file": "sugar-rush/logo.webp",
+      "size": 384,
+      "bytes": 26110,
+      "sha256": "ccb86434ef4b36a895a0789df0eafabf91aa08724c9c33e0ee84603269361def"
+    },
+    "thumb": {
+      "file": "sugar-rush/thumb.webp",
+      "size": 128,
+      "bytes": 5518,
+      "sha256": "d3c4d774052706bbc8051db4f75170315ad54530bfb59ad55ef1ac56af95e883"
+    }
+  },
+  {
+    "slug": "sugar-rush-1000",
+    "game": "Sugar Rush 1000",
+    "source": "sugar-rush-1000.png",
+    "logo": {
+      "file": "sugar-rush-1000/logo.webp",
+      "size": 384,
+      "bytes": 28936,
+      "sha256": "06c0d271318d04cfdf112cbce02f4d3b948374027a8c3947bc7fd9e9c99f0812"
+    },
+    "thumb": {
+      "file": "sugar-rush-1000/thumb.webp",
+      "size": 128,
+      "bytes": 6324,
+      "sha256": "3ec9c5e7053ed71d6297d5adf08f32526e53d0d369e4e57bf39399ab75c9a7c4"
+    }
+  },
+  {
+    "slug": "sugar-rush-super-scatter",
+    "game": "Sugar Rush Super Scatter",
+    "source": "sugar-rush-super-scatter.png",
+    "logo": {
+      "file": "sugar-rush-super-scatter/logo.webp",
+      "size": 384,
+      "bytes": 25620,
+      "sha256": "d387a2aa70f4f29382ce4b481575ce3b27b8bb115a0f8306857fa8c9879c1673"
+    },
+    "thumb": {
+      "file": "sugar-rush-super-scatter/thumb.webp",
+      "size": 128,
+      "bytes": 5380,
+      "sha256": "f9920389a59f047c394c45941fc987ee9cc06aefd6571b269960745f54e65de1"
+    }
+  },
+  {
+    "slug": "super-serge",
+    "game": "Super Serge",
+    "source": "super-serge.png",
+    "logo": {
+      "file": "super-serge/logo.webp",
+      "size": 384,
+      "bytes": 29982,
+      "sha256": "2314498281e198680d1013d342438456569ff80e5785f91676d56b8507fea478"
+    },
+    "thumb": {
+      "file": "super-serge/thumb.webp",
+      "size": 128,
+      "bytes": 5602,
+      "sha256": "cd0d03bccca1eaeca6fe00629376abe3493558dafc3cd66c1b42a1fe975d9cbf"
+    }
+  },
+  {
+    "slug": "supreme-hot",
+    "game": "Supreme Hot",
+    "source": "supreme-hot.webp",
+    "logo": {
+      "file": "supreme-hot/logo.webp",
+      "size": 384,
+      "bytes": 26816,
+      "sha256": "5d9946314372bff9904c97c754f0c0e6c1e3a84a010ca665ca689bfbad522481"
+    },
+    "thumb": {
+      "file": "supreme-hot/thumb.webp",
+      "size": 128,
+      "bytes": 5084,
+      "sha256": "c9d2d11cc5e42fa3e83c946cf5c6304e24b1c23308db272a81b7630a999d3733"
+    }
+  },
+  {
+    "slug": "sweet-bonanza",
+    "game": "Sweet Bonanza",
+    "source": "sweet-bonanza.png",
+    "logo": {
+      "file": "sweet-bonanza/logo.webp",
+      "size": 384,
+      "bytes": 27702,
+      "sha256": "032c3d3d5903bd1b7d4a14a779c7143b55c19a9e1a70e9dc472fdcd76a82aa11"
+    },
+    "thumb": {
+      "file": "sweet-bonanza/thumb.webp",
+      "size": 128,
+      "bytes": 6040,
+      "sha256": "6703fa4ad76f5a46f9729fd88bc2cfb5eab285d755e0f602941ef442876642d8"
+    }
+  },
+  {
+    "slug": "sweet-bonanza-1000",
+    "game": "Sweet Bonanza 1000",
+    "source": "sweet-bonanza-1000.png",
+    "logo": {
+      "file": "sweet-bonanza-1000/logo.webp",
+      "size": 384,
+      "bytes": 26160,
+      "sha256": "05796750f4cbe45775dd58d7c7a37bea60d027ff0da564f4f4f6a45f1c49961c"
+    },
+    "thumb": {
+      "file": "sweet-bonanza-1000/thumb.webp",
+      "size": 128,
+      "bytes": 5826,
+      "sha256": "a0c43d749b234e7d2fd8f56767115190c26be75fb917a839851bfbae03aab3da"
+    }
+  },
+  {
+    "slug": "sweet-bonanza-2500",
+    "game": "Sweet Bonanza 2500",
+    "source": "sweet-bonanza-2500.png",
+    "logo": {
+      "file": "sweet-bonanza-2500/logo.webp",
+      "size": 384,
+      "bytes": 30202,
+      "sha256": "202675e512834bce3c238faafe06615d54403201d858d774e8ebf65e56a7706e"
+    },
+    "thumb": {
+      "file": "sweet-bonanza-2500/thumb.webp",
+      "size": 128,
+      "bytes": 5686,
+      "sha256": "a50ada0b671dc2903c9fa1ffa96c54a170f5bf3958cc22085ee7b517ca6b3a7d"
+    }
+  },
+  {
+    "slug": "the-dog-house",
+    "game": "The Dog House",
+    "source": "the-dog-house.png",
+    "logo": {
+      "file": "the-dog-house/logo.webp",
+      "size": 384,
+      "bytes": 26262,
+      "sha256": "eb979859077a3077136a38f34e85c85bd5961b946899bccc16b191ade9503058"
+    },
+    "thumb": {
+      "file": "the-dog-house/thumb.webp",
+      "size": 128,
+      "bytes": 5880,
+      "sha256": "b0dcbd4ddad207098b687d211eab9cfac217db8612a6d2a0f79b4b147d0d5482"
+    }
+  },
+  {
+    "slug": "the-dog-house-megaways-1000",
+    "game": "The Dog House Megaways 1000",
+    "source": "the-dog-house-megaways-1000.png",
+    "logo": {
+      "file": "the-dog-house-megaways-1000/logo.webp",
+      "size": 384,
+      "bytes": 28930,
+      "sha256": "34293a4e7106b144809e67e2d9df2d4ae4d7cfd2099256aa2b6db90007e186dd"
+    },
+    "thumb": {
+      "file": "the-dog-house-megaways-1000/thumb.webp",
+      "size": 128,
+      "bytes": 5756,
+      "sha256": "377907a846894bfe5ecfd436737a7bbee525cba6617b65c79d4086c52b4cc9ff"
+    }
+  },
+  {
+    "slug": "tower-of-atlantis",
+    "game": "Tower of Atlantis",
+    "source": "tower-of-atlantis.jpg",
+    "logo": {
+      "file": "tower-of-atlantis/logo.webp",
+      "size": 384,
+      "bytes": 54626,
+      "sha256": "ac75ada6accb75cdc852715d41d5d2da89a4860c04deaa43739b1c002a59ad86"
+    },
+    "thumb": {
+      "file": "tower-of-atlantis/thumb.webp",
+      "size": 128,
+      "bytes": 10024,
+      "sha256": "c00cb35f95e3ee64e11fffb4d171a129518055828a92658ce50c816d4fe103f4"
+    }
+  },
+  {
+    "slug": "triple-grand-link-express-hold-win",
+    "game": "Triple Grand Link Express: Hold & Win",
+    "source": "triple-grand-link-express-hold-win.jpg",
+    "logo": {
+      "file": "triple-grand-link-express-hold-win/logo.webp",
+      "size": 384,
+      "bytes": 38696,
+      "sha256": "b3f40464c67b6b66c0f37a9a859ac8577af615c53d0a6911dbed718c354bed76"
+    },
+    "thumb": {
+      "file": "triple-grand-link-express-hold-win/thumb.webp",
+      "size": 128,
+      "bytes": 6748,
+      "sha256": "b57729efbe4760d626960770c04db845e63fa7ced75aed12693042dd07f27cf7"
+    }
+  },
+  {
+    "slug": "tropiglow-power-frame",
+    "game": "Tropiglow Power Frame",
+    "source": "tropiglow-power-frame.png",
+    "logo": {
+      "file": "tropiglow-power-frame/logo.webp",
+      "size": 384,
+      "bytes": 39050,
+      "sha256": "976fc10b15965543d6a53c41ea01acdf8ce583b86b2438c8e97eb0fcfe62e39d"
+    },
+    "thumb": {
+      "file": "tropiglow-power-frame/thumb.webp",
+      "size": 128,
+      "bytes": 7330,
+      "sha256": "6019d42f5f2bd1be7bea1cd7e78b27a832c2e84e4192d0836e9ca41facf64e32"
+    }
+  },
+  {
+    "slug": "vampire-night",
+    "game": "Vampire Night",
+    "source": "vampire-night.webp",
+    "logo": {
+      "file": "vampire-night/logo.webp",
+      "size": 384,
+      "bytes": 21914,
+      "sha256": "658d124fcda5af3748dba8bd7c158fb6124c0884bb9daeb993c032f7c555414a"
+    },
+    "thumb": {
+      "file": "vampire-night/thumb.webp",
+      "size": 128,
+      "bytes": 3986,
+      "sha256": "5d470ae26af323f2a085a2f4f19652595994ed9a16f03717975de213a67ebebe"
+    }
+  },
+  {
+    "slug": "wanted-dead-or-a-wild",
+    "game": "Wanted Dead or a Wild",
+    "source": "wanted-dead-or-a-wild.png",
+    "logo": {
+      "file": "wanted-dead-or-a-wild/logo.webp",
+      "size": 384,
+      "bytes": 18304,
+      "sha256": "f7f3e7872691f862026cf0480934ec996a69fbc9177069fc8fd4accba362aafc"
+    },
+    "thumb": {
+      "file": "wanted-dead-or-a-wild/thumb.webp",
+      "size": 128,
+      "bytes": 3420,
+      "sha256": "baffc32307eb080f879b82b0c3c87e195fa62e9f0497aecec46e496442046aa6"
+    }
+  },
+  {
+    "slug": "xxxtreme-lightning-roulette",
+    "game": "XXXtreme Lightning Roulette",
+    "source": "xxxtreme-lightning-roulette.jpg",
+    "logo": {
+      "file": "xxxtreme-lightning-roulette/logo.webp",
+      "size": 384,
+      "bytes": 34524,
+      "sha256": "bb0132b728a8ea80e8126d70f46e4c495f93ec9c0d0a7b0cdbb748bc12111238"
+    },
+    "thumb": {
+      "file": "xxxtreme-lightning-roulette/thumb.webp",
+      "size": 128,
+      "bytes": 6182,
+      "sha256": "5578683085f176a6cd3931dbac9ded79e034e67f800542d707eaa5bac5825c5c"
+    }
+  }
+]

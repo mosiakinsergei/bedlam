@@ -1,0 +1,426 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 3,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#73a5b0",
+			"animate": true,
+			"ambient": "bubbles",
+			"dim": 0.05,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "gold",
+				"fill": "#0b3d66",
+				"fillAlpha": 0.15,
+				"edge": "#e5ad43",
+				"edge2": "#e0f6ff",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-10.png",
+					"weight": 3
+				},
+				{
+					"id": "low-a.png",
+					"weight": 3
+				},
+				{
+					"id": "low-j.png",
+					"weight": 3
+				},
+				{
+					"id": "low-k.png",
+					"weight": 3
+				},
+				{
+					"id": "low-q.png",
+					"weight": 3
+				},
+				{
+					"id": "high-dragonfly.png",
+					"weight": 2
+				},
+				{
+					"id": "high-fishing-rod.png",
+					"weight": 2
+				},
+				{
+					"id": "high-float.png",
+					"weight": 2
+				},
+				{
+					"id": "high-tackle-box.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				},
+				{
+					"id": "special-money-fish-1.png",
+					"weight": 0.35
+				},
+				{
+					"id": "special-money-fish-2.png",
+					"weight": 0.35
+				}
+			],
+			"fill": 0.96,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 0,
+						"symbol": "low-a.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 2.6,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "collect",
+						"wild": "wild.png",
+						"money": "special-money-fish-1.png",
+						"count": 5,
+						"values": [
+							2,
+							5,
+							10,
+							15,
+							20,
+							25,
+							50
+						],
+						"win": true,
+						"reel": null
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "bubbles",
+			"color": "#ffd43b",
+			"color2": "#ffffff",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ffd43b",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "EPIC WIN!",
+			"amount": 1875.5,
+			"countUp": 2.38,
+			"duration": 4.1,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "sigmar",
+				"fill": [
+					"#f43b08",
+					"#ff7600",
+					"#ffd329"
+				],
+				"outlines": [
+					{
+						"color": "#ffd52d",
+						"width": 0.025
+					},
+					{
+						"color": "#08091b",
+						"width": 0.085
+					}
+				],
+				"extrude": {
+					"depth": 0.12,
+					"angle": 100,
+					"color": "#11102a"
+				},
+				"bevel": 0.25,
+				"highlight": "#fff08a",
+				"glow": null,
+				"arc": 0.04,
+				"tilt": 0,
+				"size": 1.8,
+				"stack": false,
+				"shine": false
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.3,
+				"fill": [
+					"#ffffff",
+					"#fffdf7"
+				],
+				"outline": "#080812",
+				"outlineWidth": 0.08,
+				"highlight": "#ffffff",
+				"amount": {
+					"fill": [
+						"#ffffff",
+						"#fffdf8"
+					],
+					"outline": "#080812",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "dim",
+				"colors": [
+					"#0753a0",
+					"#031742"
+				],
+				"rays": 0,
+				"rayColor": "#286eaa",
+				"dim": 0.18,
+				"tint": 0.3,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#f3a52b",
+					"#ffd66a",
+					"#9a4c10"
+				],
+				"emblem": "currency",
+				"letter": "",
+				"outline": "#9b4b10"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 1,
+					"top": 0.23,
+					"header": true,
+					"title": 0.35,
+					"amount": 0.52,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.8,
+					"x": -0.006,
+					"logo": "none",
+					"title": 0.35,
+					"amount": 0.65,
+					"y": -0.011
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.3,
+				"plaque": 0.25,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 135,
+				"size": [
+					56,
+					104
+				],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			},
+			{
+				"type": "bubbles",
+				"element": "bubble",
+				"count": 26,
+				"size": [
+					20,
+					70
+				],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "show+0.2",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "fisherman-action.png",
+				"at": "win",
+				"side": "right",
+				"height": 0.95,
+				"enter": "slide"
+			}
+		],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#ffd43b",
+			"glow": "#5ad2ff"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "meter",
+			"id": "fisherman-trail",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"label": "+10 FREE SPINS",
+			"segments": 12,
+			"start": 0,
+			"advance": "spin",
+			"icons": [
+				"fisherman-idle.png"
+			]
+		}
+	]
+}

@@ -1,0 +1,404 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 6,
+			"rows": 7,
+			"reelRows": [
+				4,
+				6,
+				3,
+				7,
+				5,
+				2
+			],
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "megaways",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.png",
+			"color": "#1c60aa",
+			"animate": true,
+			"ambient": "lanterns",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "panel",
+			"scale": 1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "gold",
+				"fill": "#0a1440",
+				"fillAlpha": 0.85,
+				"edge": "#e8b030",
+				"edge2": "#fff2b0",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-10.png",
+					"weight": 3
+				},
+				{
+					"id": "low-9.png",
+					"weight": 3
+				},
+				{
+					"id": "low-a.png",
+					"weight": 3
+				},
+				{
+					"id": "low-j.png",
+					"weight": 3
+				},
+				{
+					"id": "low-k.png",
+					"weight": 3
+				},
+				{
+					"id": "low-q.png",
+					"weight": 3
+				},
+				{
+					"id": "high-dragon.png",
+					"weight": 2
+				},
+				{
+					"id": "high-koi.png",
+					"weight": 2
+				},
+				{
+					"id": "high-phoenix.png",
+					"weight": 2
+				},
+				{
+					"id": "high-toad.png",
+					"weight": 2
+				},
+				{
+					"id": "high-turtle.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.9,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.5,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "ways",
+						"symbol": "low-9.png",
+						"reels": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 1.8,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": [
+					7,
+					7,
+					7,
+					7,
+					7,
+					7
+				],
+				"activeRows": null,
+				"land": [
+					{
+						"type": "ways",
+						"symbol": "high-dragon.png",
+						"reels": 6,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "glow",
+			"color": "#ffd23a",
+			"color2": "#ffffff",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ffd23a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "SENSATIONAL!",
+			"amount": 1875.5,
+			"countUp": 1.4,
+			"duration": 3.4,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "cinzel",
+				"fill": [
+					"#fff28a",
+					"#ffc52e",
+					"#d85b12",
+					"#9d230d"
+				],
+				"outlines": [
+					{
+						"color": "#64140d",
+						"width": 0.1
+					},
+					{
+						"color": "#f4b52d",
+						"width": 0.045
+					}
+				],
+				"extrude": {
+					"depth": 0.16,
+					"angle": 90,
+					"color": "#71190e"
+				},
+				"bevel": 0.7,
+				"highlight": "#fff5b0",
+				"glow": "#ff9a18",
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.85,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.55,
+				"fill": [
+					"#a62920",
+					"#7d1619"
+				],
+				"outline": "#f5bf3c",
+				"outlineWidth": 0.09,
+				"highlight": "#ffe18a",
+				"amount": {
+					"fill": [
+						"#fff3e7",
+						"#ffaaa0"
+					],
+					"outline": "#8c1924",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "none",
+				"colors": [
+					"#6b160e",
+					"#080661"
+				],
+				"rays": 0,
+				"rayColor": "#f6a62c",
+				"dim": 0.5,
+				"tint": 0.18,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#ffd34a",
+					"#f7a91c",
+					"#9b5607"
+				],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#fff0a0"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.94,
+					"top": 0.2,
+					"header": true,
+					"title": 0.38,
+					"amount": 0.53,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.82,
+					"x": 0,
+					"logo": "top",
+					"title": 0.31,
+					"amount": 0.84,
+					"y": 0
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.35,
+				"plaque": 0.2,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 141,
+				"size": [
+					56,
+					156
+				],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "characters/lion-gold-win.gif",
+				"at": "win",
+				"side": "right",
+				"height": 0.78,
+				"enter": "slide"
+			}
+		],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#ffd23a",
+			"glow": "#ffd23a"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "ways",
+			"id": "megaways",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"value": 200704,
+			"label": "MEGAWAYS",
+			"grows": true
+		}
+	]
+}

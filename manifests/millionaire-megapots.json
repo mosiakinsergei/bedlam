@@ -1,0 +1,1672 @@
+{
+	"schema": 1,
+	"game": {
+		"slug": "millionaire-megapots",
+		"description": "Big Time Gaming Megaways slot licensed from the Who Wants To Be A Millionaire TV quiz. The reels sit in a gold frame on the show's dark studio set with neon-edged audience stands and the circular lighting rig; three Megapots jackpot meters (MINI, MIDI, MEGA) arch over the grid. Faceted gems are the high symbols, chrome royals 9 to A the low ones, the Millionaire roundel is the scatter and a rainbow '? WILD' is the wild. There are no characters.",
+		"theme": [
+			"quiz show",
+			"tv studio",
+			"jackpot",
+			"gems"
+		],
+		"mechanic": "Megaways: 6 reels of up to 7 symbols plus a 4-position horizontal reel under the grid, cascading (tumbling) wins; the recorded spins reach 153,664 ways",
+		"features": [
+			"Cascading wins: winning symbols explode and new ones drop in",
+			"Six or more gold coins trigger Bonus Spins, a hold-and-spin round where coins lock and the respin count resets",
+			"Megapots jackpots: MINI, MIDI and MEGA coins fill gem meters; the footage shows a MIDI jackpot of 1,688.00",
+			"Millionaire scatters trigger free spins with a win multiplier that keeps rising (x38 to x47 in the footage)",
+			"Hot Seat: quiz-style gamble with lifelines to raise the free-spin count up to 50 (not for ads)",
+			"Power Play: pay 8x stake for at least 10,000 Megaways (not for ads)",
+			"Bonus Buy menu (not for ads)"
+		],
+		"default_treatment": "floating-frame",
+		"win_style": {
+			"font": "brand",
+			"gradient": [
+				"#FFFFFF",
+				"#FFF0B8",
+				"#F5C842",
+				"#C9921A"
+			],
+			"stroke": "#0A1240",
+			"glow": "#7FB8FF99"
+		}
+	},
+	"assets": [
+		{
+			"assetId": "331409ab-2ba1-4426-9488-8542acec89a6",
+			"file": "MillionaireMegapots_Logo_EN.png",
+			"role": "logo",
+			"subject": "game-logo",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"gold",
+				"navy",
+				"white"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters",
+				"gold ribbons shimmer"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew",
+				"cover any letters",
+				"separate the Millionaire roundel from the Megapots banner"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay"
+			],
+			"description": "The full game logo: the purple and gold Who Wants To Be A Millionaire roundel with its looping gold ribbons, a white MILLIONAIRE wordmark across the middle and a gold MEGAPOTS banner beneath it. Square 2000 px, transparent background.",
+			"notes": "Who Wants To Be A Millionaire is a licensed TV brand; use the logo exactly as supplied."
+		},
+		{
+			"assetId": "b4747b0c-4e23-4a91-a02c-9bffe6f76e31",
+			"file": "millionaire_megapots_game_art_01.png",
+			"role": "background",
+			"subject": "studio-blue",
+			"alpha": false,
+			"palette": [
+				"black",
+				"blue",
+				"navy"
+			],
+			"can_do": [
+				"slow push-in toward the hot seat",
+				"lighting rig lights pulse",
+				"floor glows"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay",
+				"hook"
+			],
+			"description": "Empty Who Wants To Be A Millionaire TV studio lit in blue: a circular lighting rig overhead, tiered audience stands on both sides behind neon-edged rails, and the hot-seat stage in the centre with the gold ribbon logo on the floor. No UI or text; 4096 px square survives 9:16 and 1.91:1 crops.",
+			"notes": "Filed under Character in the library, but it is a background; the game has no characters."
+		},
+		{
+			"assetId": "b9bd63dc-e7f7-4340-a901-d2345b19ccc4",
+			"file": "millionaire_megapots_game_art_02.png",
+			"role": "background",
+			"subject": "studio-purple",
+			"alpha": false,
+			"palette": [
+				"black",
+				"purple",
+				"gold"
+			],
+			"can_do": [
+				"slow push-in toward the hot seat",
+				"lighting rig lights pulse",
+				"floor glows"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay",
+				"hook"
+			],
+			"description": "Empty Who Wants To Be A Millionaire TV studio lit in purple: a circular lighting rig overhead, tiered audience stands on both sides behind neon-edged rails, and the hot-seat stage in the centre with the gold ribbon logo on the floor. No UI or text; 4096 px square survives 9:16 and 1.91:1 crops.",
+			"notes": "Filed under Character in the library, but it is a background; the game has no characters."
+		},
+		{
+			"assetId": "150ebac6-1d03-4f19-9804-ae9ea2efda2d",
+			"file": "millionaire_megapots_game_art_03.png",
+			"role": "background",
+			"subject": "studio-red",
+			"alpha": false,
+			"palette": [
+				"black",
+				"red",
+				"crimson"
+			],
+			"can_do": [
+				"slow push-in toward the hot seat",
+				"lighting rig lights pulse",
+				"floor glows"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay",
+				"hook"
+			],
+			"description": "Empty Who Wants To Be A Millionaire TV studio lit in red: a circular lighting rig overhead, tiered audience stands on both sides behind neon-edged rails, and the hot-seat stage in the centre with the gold ribbon logo on the floor. No UI or text; 4096 px square survives 9:16 and 1.91:1 crops.",
+			"notes": "Filed under Character in the library, but it is a background; the game has no characters. The file has an alpha channel but only a handful of edge pixels are transparent; treat it as opaque."
+		},
+		{
+			"assetId": "fbf83400-4c09-4e89-9c4d-7576ff679420",
+			"file": "millionaire_megapots_game_art_04.png",
+			"role": "background",
+			"subject": "studio-orange",
+			"alpha": false,
+			"palette": [
+				"black",
+				"amber",
+				"orange"
+			],
+			"can_do": [
+				"slow push-in toward the hot seat",
+				"lighting rig lights pulse",
+				"floor glows"
+			],
+			"must_not": [
+				"add text or UI"
+			],
+			"use_in": [
+				"packshot",
+				"gameplay_overlay",
+				"hook"
+			],
+			"description": "Empty Who Wants To Be A Millionaire TV studio lit in orange: a circular lighting rig overhead, tiered audience stands on both sides behind neon-edged rails, and the hot-seat stage in the centre with the gold ribbon logo on the floor. No UI or text; 4096 px square survives 9:16 and 1.91:1 crops.",
+			"notes": "Filed under Character in the library, but it is a background; the game has no characters."
+		},
+		{
+			"assetId": "78eb38a2-e3dd-42c9-9e85-651def3b6f1e",
+			"file": "millionaire_megapots_game_art_05.png",
+			"role": "logo",
+			"subject": "megapots-wordmark",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"bronze"
+			],
+			"can_do": [
+				"scales in",
+				"light sweep across the letters"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew"
+			],
+			"use_in": [
+				"packshot",
+				"win_module"
+			],
+			"description": "The MEGAPOTS(TM) wordmark on its own in polished gold lettering; the title the game puts over its three jackpot meters.",
+			"notes": "828 x 127 px; fine as a small title, too small to fill a frame."
+		},
+		{
+			"assetId": "5501bb8a-939f-41bc-bc86-581be0bb2fa8",
+			"file": "millionaire_megapots_game_art_06.png",
+			"role": "win_screen",
+			"subject": "mega-jackpot-label",
+			"alpha": true,
+			"palette": [
+				"magenta",
+				"purple",
+				"gold"
+			],
+			"can_do": [
+				"scales in",
+				"glows",
+				"gem sparkles"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "MEGA jackpot title in glowing, gold-edged lettering with a pink diamond above it; transparent background, for a jackpot win card.",
+			"notes": "Under 300 px wide; keep it small in frame."
+		},
+		{
+			"assetId": "ffa6226b-90e0-483a-8109-765dc9d57601",
+			"file": "millionaire_megapots_game_art_07.png",
+			"role": "win_screen",
+			"subject": "midi-jackpot-label",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold"
+			],
+			"can_do": [
+				"scales in",
+				"glows",
+				"gem sparkles"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "MIDI jackpot title in glowing, gold-edged lettering with a red ruby above it; transparent background, for a jackpot win card.",
+			"notes": "Under 300 px wide; keep it small in frame."
+		},
+		{
+			"assetId": "88c1b236-958c-4995-8d79-381153590a8b",
+			"file": "millionaire_megapots_game_art_08.png",
+			"role": "win_screen",
+			"subject": "mini-jackpot-label",
+			"alpha": true,
+			"palette": [
+				"cyan",
+				"blue",
+				"gold"
+			],
+			"can_do": [
+				"scales in",
+				"glows",
+				"gem sparkles"
+			],
+			"must_not": [
+				"recolour",
+				"stretch or skew"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "MINI jackpot title in glowing, gold-edged lettering with a blue drop-shaped gem above it; transparent background, for a jackpot win card.",
+			"notes": "Under 300 px wide; keep it small in frame."
+		},
+		{
+			"assetId": "79363e4f-c71c-48aa-96ed-4fc1986edf27",
+			"file": "millionaire_megapots_game_art_09.png",
+			"role": "prop",
+			"subject": "mega-diamond",
+			"alpha": true,
+			"palette": [
+				"pink",
+				"magenta",
+				"gold"
+			],
+			"can_do": [
+				"sparkles",
+				"floats"
+			],
+			"must_not": [
+				"scale above its size"
+			],
+			"use_in": [],
+			"description": "Faceted pink diamond with a magenta glow, the MEGA jackpot gem.",
+			"notes": "Only 181 px or smaller. Too small for ads on its own; it already appears inside the jackpot labels."
+		},
+		{
+			"assetId": "a73cce39-4edc-4555-9cf3-a571daf565b7",
+			"file": "millionaire_megapots_game_art_10.png",
+			"role": "prop",
+			"subject": "midi-ruby",
+			"alpha": true,
+			"palette": [
+				"red",
+				"gold"
+			],
+			"can_do": [
+				"sparkles",
+				"floats"
+			],
+			"must_not": [
+				"scale above its size"
+			],
+			"use_in": [],
+			"description": "Oval red ruby in a gold setting with a red glow, the MIDI jackpot gem.",
+			"notes": "Only 181 px or smaller. Too small for ads on its own; it already appears inside the jackpot labels."
+		},
+		{
+			"assetId": "555c1ce6-36c0-4f57-8328-93dd81910585",
+			"file": "millionaire_megapots_game_art_11.png",
+			"role": "prop",
+			"subject": "mini-gem",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"cyan",
+				"gold"
+			],
+			"can_do": [
+				"sparkles",
+				"floats"
+			],
+			"must_not": [
+				"scale above its size"
+			],
+			"use_in": [],
+			"description": "Blue drop-shaped gem in a gold setting with a cyan glow, the MINI jackpot gem.",
+			"notes": "Only 181 px or smaller. Too small for ads on its own; it already appears inside the jackpot labels."
+		},
+		{
+			"assetId": "1b6ded15-2511-4e3c-87a6-f2e5706551d1",
+			"file": "millionaire_megapots_game_art_12.png",
+			"role": "prop",
+			"subject": "bonus-coin",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"bronze"
+			],
+			"can_do": [
+				"spins",
+				"drops onto the grid",
+				"shines",
+				"bounces"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook",
+				"transition"
+			],
+			"description": "Blank gold coin with five embossed stars along the top and wave lines along the bottom; the coin that carries cash, +N and jackpot values in the Bonus Spins feature. Values can be put on it from the +N artwork."
+		},
+		{
+			"assetId": "1796227e-f807-4367-a072-f2d7b1cef593",
+			"file": "millionaire_megapots_game_art_13.png",
+			"role": "prop",
+			"subject": "plus-1",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+1' figure with a dark outline on a transparent background; the value shown on a +1 coin in the Bonus Spins feature. It can be put on the blank coin.",
+			"notes": "355 x 200 px."
+		},
+		{
+			"assetId": "250da81a-e1af-4caa-b1e8-f722547fff09",
+			"file": "millionaire_megapots_game_art_14.png",
+			"role": "prop",
+			"subject": "plus-2",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+2' figure with a dark outline on a transparent background; the value shown on a +2 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "42572209-a0a3-4996-9d2c-6cd68700b59f",
+			"file": "millionaire_megapots_game_art_15.png",
+			"role": "prop",
+			"subject": "plus-3",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+3' figure with a dark outline on a transparent background; the value shown on a +3 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "89025ee8-45e9-443c-9aa6-421e8d4510b3",
+			"file": "millionaire_megapots_game_art_16.png",
+			"role": "prop",
+			"subject": "plus-4",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+4' figure with a dark outline on a transparent background; the value shown on a +4 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "a7a93131-869c-418c-ae0f-00a71fba34c8",
+			"file": "millionaire_megapots_game_art_17.png",
+			"role": "prop",
+			"subject": "plus-5",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+5' figure with a dark outline on a transparent background; the value shown on a +5 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "cf295c26-8536-4f7f-876d-ce92594e5dbe",
+			"file": "millionaire_megapots_game_art_18.png",
+			"role": "prop",
+			"subject": "plus-6",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+6' figure with a dark outline on a transparent background; the value shown on a +6 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "7d28aa42-97c2-4116-9642-e3c844ba1821",
+			"file": "millionaire_megapots_game_art_19.png",
+			"role": "prop",
+			"subject": "plus-8",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+8' figure with a dark outline on a transparent background; the value shown on a +8 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "b68e8ef5-5c2d-4b13-81cd-cf37ab173ca8",
+			"file": "millionaire_megapots_game_art_20.png",
+			"role": "prop",
+			"subject": "plus-10",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+10' figure with a dark outline on a transparent background; the value shown on a +10 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "eb756bb9-c907-4a92-bb0d-51f814e06d82",
+			"file": "millionaire_megapots_game_art_21.png",
+			"role": "prop",
+			"subject": "plus-11",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"black"
+			],
+			"can_do": [
+				"pops onto a coin",
+				"scales in"
+			],
+			"must_not": [
+				"recolour",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Gold '+11' figure with a dark outline on a transparent background; the value shown on a +11 coin in the Bonus Spins feature. It can be put on the blank coin."
+		},
+		{
+			"assetId": "f6262fba-eba6-4619-8cbc-e1ec41794959",
+			"file": "millionaire_megapots_game_art_22.png",
+			"role": "symbol",
+			"subject": "millionaire-scatter",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"gold",
+				"navy",
+				"white"
+			],
+			"can_do": [
+				"glows when it lands",
+				"gold ribbons shimmer",
+				"spins in"
+			],
+			"must_not": [
+				"recolour",
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook",
+				"packshot"
+			],
+			"description": "The Who Wants To Be A Millionaire roundel without the Megapots banner: purple and blue rings, gold ribbon loops and the white MILLIONAIRE wordmark. On the reels it is the scatter that triggers free spins via the Hot Seat."
+		},
+		{
+			"assetId": "d7f63e65-9237-4890-840f-1ca4c9073680",
+			"file": "millionaire_megapots_game_art_23.png",
+			"role": "symbol",
+			"subject": "wild",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"rainbow"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"rainbow shimmers",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "The wild: a gold question mark over gold WILD lettering in front of a rainbow mosaic disc; it lands on the horizontal reel under the grid."
+		},
+		{
+			"assetId": "eaf0c1b1-5879-41fb-a09e-fe1e5cf5590a",
+			"file": "millionaire_megapots_game_art_24.png",
+			"role": "symbol",
+			"subject": "purple-diamond",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"lilac",
+				"white"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"sparkles",
+				"pops out of the grid",
+				"shatters in a tumble"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Round faceted purple diamond, the top-paying gem. High-paying symbol; frameless on a transparent background, 800 px."
+		},
+		{
+			"assetId": "db03fde0-8e0f-4fa0-9eab-13f67e6fbffc",
+			"file": "millionaire_megapots_game_art_25.png",
+			"role": "symbol",
+			"subject": "red-octagon",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"crimson"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"sparkles",
+				"pops out of the grid",
+				"shatters in a tumble"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Red octagonal gem with a facet outline. High-paying symbol; frameless on a transparent background, 800 px."
+		},
+		{
+			"assetId": "e4654461-a199-4363-84fd-b10c0e8c2cdf",
+			"file": "millionaire_megapots_game_art_26.png",
+			"role": "symbol",
+			"subject": "blue-hexagon",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"cyan"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"sparkles",
+				"pops out of the grid",
+				"shatters in a tumble"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Blue hexagonal gem with a facet outline. High-paying symbol; frameless on a transparent background, 800 px."
+		},
+		{
+			"assetId": "1630ddb6-3af5-4edc-8239-bbc637d98545",
+			"file": "millionaire_megapots_game_art_27.png",
+			"role": "symbol",
+			"subject": "green-pentagon",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"dark-green"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"sparkles",
+				"pops out of the grid",
+				"shatters in a tumble"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module",
+				"hook"
+			],
+			"description": "Green pentagonal gem with a facet outline. High-paying symbol; frameless on a transparent background, 800 px."
+		},
+		{
+			"assetId": "506066b0-0365-4dae-bda2-caa4fc95ce46",
+			"file": "millionaire_megapots_game_art_28.png",
+			"role": "symbol",
+			"subject": "ace",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"lilac"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying A in glossy purple chrome with a serif cut; transparent background, 800 px."
+		},
+		{
+			"assetId": "d5a9ee49-547e-42bd-b5dd-7253eec5af25",
+			"file": "millionaire_megapots_game_art_29.png",
+			"role": "symbol",
+			"subject": "king",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"crimson"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying K in glossy red chrome with a serif cut; transparent background, 800 px."
+		},
+		{
+			"assetId": "49867e6a-8666-45a6-8bea-c3cc6e9a2019",
+			"file": "millionaire_megapots_game_art_30.png",
+			"role": "symbol",
+			"subject": "queen",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"cyan"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying Q in glossy blue chrome with a serif cut; transparent background, 800 px."
+		},
+		{
+			"assetId": "38598126-2762-4cd7-9563-7eb67445496d",
+			"file": "millionaire_megapots_game_art_31.png",
+			"role": "symbol",
+			"subject": "jack",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"lime"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying J in glossy green chrome with a serif cut; transparent background, 800 px."
+		},
+		{
+			"assetId": "b8f766eb-47e4-4ef7-b08c-1d2e902d433d",
+			"file": "millionaire_megapots_game_art_32.png",
+			"role": "symbol",
+			"subject": "ten",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"amber"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying 10 in glossy gold chrome with a serif cut; transparent background, 800 px."
+		},
+		{
+			"assetId": "0ef894a4-ed90-47c9-9f1d-478050aeddfe",
+			"file": "millionaire_megapots_game_art_33.png",
+			"role": "symbol",
+			"subject": "nine",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"teal",
+				"cyan"
+			],
+			"can_do": [
+				"glows when part of a win",
+				"pops out of the grid"
+			],
+			"must_not": [
+				"recolour"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "Low-paying 9 in glossy teal chrome with a serif cut; transparent background, 800 px."
+		},
+		{
+			"assetId": "a48f4bdd-ecd9-4105-8c95-14cdf71a8487",
+			"file": "millionaire_megapots_game_art_34.png",
+			"role": "panel",
+			"subject": "ask-the-audience",
+			"alpha": true,
+			"palette": [
+				"navy",
+				"blue",
+				"white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Ask the Audience lifeline: three white figures on a navy oval with a white rim.",
+			"notes": "Used only in the Hot Seat, where the player gambles free spins on quiz answers. Not for ads: promoting the gamble is a compliance risk."
+		},
+		{
+			"assetId": "3cedcf37-0dcb-483e-894f-e085b9a66ef1",
+			"file": "millionaire_megapots_game_art_35.png",
+			"role": "panel",
+			"subject": "fifty-fifty",
+			"alpha": true,
+			"palette": [
+				"navy",
+				"blue",
+				"white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "50:50 lifeline: white 50:50 on a navy oval with a white rim.",
+			"notes": "Used only in the Hot Seat, where the player gambles free spins on quiz answers. Not for ads: promoting the gamble is a compliance risk."
+		},
+		{
+			"assetId": "3eb8572e-f7d2-455f-a206-52e14af96282",
+			"file": "millionaire_megapots_game_art_36.png",
+			"role": "panel",
+			"subject": "phone-a-friend",
+			"alpha": true,
+			"palette": [
+				"navy",
+				"blue",
+				"white"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Phone a Friend lifeline: a white handset with a wavy cord on a navy oval with a white rim.",
+			"notes": "Used only in the Hot Seat, where the player gambles free spins on quiz answers. Not for ads: promoting the gamble is a compliance risk."
+		},
+		{
+			"assetId": "df6ad9c0-2ded-4ddb-817d-649477c45909",
+			"file": "millionaire_megapots_symbol_01.png",
+			"role": "symbol",
+			"subject": "millionaire-scatter-tile",
+			"tier": "special",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"purple",
+				"gold"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The Millionaire roundel scatter on its translucent blue reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "e93cdb2a-49a4-4053-ab4c-e24b17489bf4",
+			"file": "millionaire_megapots_symbol_02.png",
+			"role": "symbol",
+			"subject": "purple-diamond-tile",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"lilac"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Purple diamond on its translucent purple reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "893f794d-1557-427d-b80c-60823edaada4",
+			"file": "millionaire_megapots_symbol_03.png",
+			"role": "symbol",
+			"subject": "red-octagon-tile",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Red octagon gem on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "16406091-8a02-41e8-8b5c-7a6f29a86202",
+			"file": "millionaire_megapots_symbol_04.png",
+			"role": "symbol",
+			"subject": "blue-hexagon-tile",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Blue hexagon gem on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "fe88da18-78fd-41c1-b054-2caa20905124",
+			"file": "millionaire_megapots_symbol_05.png",
+			"role": "symbol",
+			"subject": "green-pentagon-tile",
+			"tier": "high",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Green pentagon gem on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "e80981b7-276a-4a5c-bb86-265e8b76f503",
+			"file": "millionaire_megapots_symbol_06.png",
+			"role": "symbol",
+			"subject": "ace-tile",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"purple",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Purple A on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "d333e562-cc80-40d5-b934-17310ec3bc17",
+			"file": "millionaire_megapots_symbol_07.png",
+			"role": "symbol",
+			"subject": "king-tile",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"red",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Red K on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "507fad5f-8a67-4e2f-8e01-f8a19d535294",
+			"file": "millionaire_megapots_symbol_08.png",
+			"role": "symbol",
+			"subject": "queen-tile",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"blue",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Blue Q on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "e1b6566e-deab-4d4c-83b7-54b38be1b64c",
+			"file": "millionaire_megapots_symbol_09.png",
+			"role": "symbol",
+			"subject": "jack-tile",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"green",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Green J on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "ecd5b995-dac7-48d9-8dfc-ef54cb5faaa2",
+			"file": "millionaire_megapots_symbol_10.png",
+			"role": "symbol",
+			"subject": "ten-tile",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"gold",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Gold 10 on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "13dad9b4-d1df-47b6-ace3-3b8529aa3c06",
+			"file": "millionaire_megapots_symbol_11.png",
+			"role": "symbol",
+			"subject": "nine-tile",
+			"tier": "low",
+			"framing": "object",
+			"alpha": true,
+			"palette": [
+				"teal",
+				"grey"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "Teal 9 on the translucent dark reel tile. 300 x 330 px, with a thin gold line along the top and bottom.",
+			"notes": "Reel tile with a semi-transparent backing; the 800 px frameless cut-out of the same symbol is better for ads."
+		},
+		{
+			"assetId": "16b3f6f3-fc48-480d-a2da-5b2505e3adfc",
+			"file": "millionaire_megapots_symbol_12.png",
+			"role": "symbol",
+			"subject": "bonus-coin-tile",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [],
+			"must_not": [],
+			"use_in": [],
+			"description": "The blank gold bonus coin on its orange sunburst reel tile, 300 x 330 px.",
+			"notes": "Opaque reel tile; the 647 px blank coin cut-out is better for ads."
+		},
+		{
+			"assetId": "adaebadb-0a03-4e73-a049-d61f01316747",
+			"file": "millionaire_megapots_symbol_13.png",
+			"role": "symbol",
+			"subject": "mega-jackpot-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"magenta",
+				"orange"
+			],
+			"can_do": [
+				"glows when it lands",
+				"flies up to its jackpot meter",
+				"spins"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "MEGA jackpot coin: the gold bonus coin with the MEGA label on its orange sunburst reel tile. Landing one in Bonus Spins adds a gem toward the MEGA jackpot (three gems win it).",
+			"notes": "Opaque 300 x 330 px tile; keep it small in frame. The footage shows a MIDI coin completing the MIDI jackpot."
+		},
+		{
+			"assetId": "87891d44-283e-416a-84aa-23ee9c02312d",
+			"file": "millionaire_megapots_symbol_14.png",
+			"role": "symbol",
+			"subject": "midi-jackpot-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"red",
+				"orange"
+			],
+			"can_do": [
+				"glows when it lands",
+				"flies up to its jackpot meter",
+				"spins"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "MIDI jackpot coin: the gold bonus coin with the MIDI label on its orange sunburst reel tile. Landing one in Bonus Spins adds a gem toward the MIDI jackpot (three gems win it).",
+			"notes": "Opaque 300 x 330 px tile; keep it small in frame. The footage shows a MIDI coin completing the MIDI jackpot."
+		},
+		{
+			"assetId": "21fd52cd-3682-4dd4-b533-a85012d2f41b",
+			"file": "millionaire_megapots_symbol_15.png",
+			"role": "symbol",
+			"subject": "mini-jackpot-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"cyan",
+				"orange"
+			],
+			"can_do": [
+				"glows when it lands",
+				"flies up to its jackpot meter",
+				"spins"
+			],
+			"must_not": [
+				"redraw or restyle the artwork"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "MINI jackpot coin: the gold bonus coin with the MINI label on its orange sunburst reel tile. Landing one in Bonus Spins adds a gem toward the MINI jackpot (three gems win it).",
+			"notes": "Opaque 300 x 330 px tile; keep it small in frame. The footage shows a MIDI coin completing the MIDI jackpot."
+		},
+		{
+			"assetId": "e84a5d93-eafc-4c8d-a08b-1841b23c1378",
+			"file": "millionaire_megapots_symbol_16.png",
+			"role": "symbol",
+			"subject": "plus-1-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+1 bonus coin: the gold coin with a gold +1 on its orange sunburst reel tile, 300 x 330 px.",
+			"notes": "Opaque reel tile; keep it small in frame."
+		},
+		{
+			"assetId": "628e463d-d08a-4211-aac7-a381fee68a31",
+			"file": "millionaire_megapots_symbol_17.png",
+			"role": "symbol",
+			"subject": "plus-2-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+2 bonus coin: the gold coin with a gold +2 on its orange sunburst reel tile, 300 x 330 px."
+		},
+		{
+			"assetId": "17c72446-7ff3-48f2-8c79-71fd7172539a",
+			"file": "millionaire_megapots_symbol_18.png",
+			"role": "symbol",
+			"subject": "plus-3-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+3 bonus coin: the gold coin with a gold +3 on its orange sunburst reel tile, 300 x 330 px."
+		},
+		{
+			"assetId": "3b06a5f8-ee35-4e8b-93f4-ca6c187801b4",
+			"file": "millionaire_megapots_symbol_19.png",
+			"role": "symbol",
+			"subject": "plus-4-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+4 bonus coin: the gold coin with a gold +4 on its orange sunburst reel tile, 300 x 330 px."
+		},
+		{
+			"assetId": "1721e77c-0e21-40e7-b21e-c6e11f30e15d",
+			"file": "millionaire_megapots_symbol_20.png",
+			"role": "symbol",
+			"subject": "plus-5-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+5 bonus coin: the gold coin with a gold +5 on its orange sunburst reel tile, 300 x 330 px."
+		},
+		{
+			"assetId": "b7febfb4-ae27-4bc1-99ea-aaaa05e90578",
+			"file": "millionaire_megapots_symbol_21.png",
+			"role": "symbol",
+			"subject": "plus-6-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+6 bonus coin: the gold coin with a gold +6 on its orange sunburst reel tile, 300 x 330 px."
+		},
+		{
+			"assetId": "0fe0c6a8-b68d-47bc-b048-556afb379a08",
+			"file": "millionaire_megapots_symbol_22.png",
+			"role": "symbol",
+			"subject": "plus-8-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+8 bonus coin: the gold coin with a gold +8 on its orange sunburst reel tile, 300 x 330 px."
+		},
+		{
+			"assetId": "76ca16d2-0b79-4bea-8e1f-9216f5411a68",
+			"file": "millionaire_megapots_symbol_23.png",
+			"role": "symbol",
+			"subject": "plus-10-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+10 bonus coin: the gold coin with a gold +10 on its orange sunburst reel tile, 300 x 330 px."
+		},
+		{
+			"assetId": "d9d82bcc-130b-4420-9717-6cf8bad645bd",
+			"file": "millionaire_megapots_symbol_24.png",
+			"role": "symbol",
+			"subject": "plus-11-coin",
+			"tier": "special",
+			"framing": "object",
+			"alpha": false,
+			"palette": [
+				"gold",
+				"orange",
+				"amber"
+			],
+			"can_do": [
+				"glows when it lands",
+				"pops"
+			],
+			"must_not": [
+				"redraw or restyle the artwork",
+				"change the number"
+			],
+			"use_in": [
+				"win_module"
+			],
+			"description": "+11 bonus coin: the gold coin with a gold +11 on its orange sunburst reel tile, 300 x 330 px."
+		}
+	],
+	"motion": [
+		{
+			"motionFileId": "2fe8f705-ac71-4451-ac6e-2546232e1ed0",
+			"file": "Millionaire megapots.mp4",
+			"device": "desktop",
+			"width": 1920,
+			"height": 1080,
+			"fps": 30,
+			"duration": 115.0,
+			"segments": [
+				{
+					"start": 2.25,
+					"end": 9.7,
+					"quality": 4,
+					"events": {
+						"spin_start": 2.25,
+						"reel_stops": [
+							2.4,
+							2.5,
+							2.6,
+							2.9,
+							3.1,
+							3.3
+						],
+						"reels_stop": 3.3,
+						"still_grid": [
+							3.3,
+							3.8
+						]
+					},
+					"win": {
+						"start": 3.8,
+						"count_end": 6.0,
+						"amount": 22,
+						"bet": 1,
+						"unit": "currency"
+					},
+					"notes": "Base-game spin that opens straight after the title card, already spinning; the ways counter climbs to 153,664 Megaways. A 10-ways win of 2.00 on green pentagons and teal 9s, then a tumble brings a 1-way win of 20.00, so the total is 22.00 at a 1.00 stake. A second tumble follows; the clip cross-fades to Bonus Spins at about 9.8 s."
+				},
+				{
+					"start": 38.5,
+					"end": 47.7,
+					"quality": 4,
+					"events": {
+						"spin_start": 38.5,
+						"reel_stops": [
+							38.5,
+							38.6,
+							38.7,
+							38.9,
+							39.1,
+							39.3
+						],
+						"reels_stop": 39.3,
+						"still_grid": [
+							39.3,
+							40.0
+						]
+					},
+					"win": {
+						"start": 40.0,
+						"count_end": 40.1,
+						"amount": 76,
+						"bet": 1,
+						"unit": "currency"
+					},
+					"notes": "Free spin 7 of 43 with a x38 win multiplier. The clip comes out of a white flash with the reels already spinning. 2 ways x38 pays 76.00; tumbles then add 1 way x38 = 15.20 (about 43 s) and 2 ways x39 = 46.80 (about 46 s), taking the spin to 138.00. The win multiplier rises with each tumble."
+				},
+				{
+					"start": 58.0,
+					"end": 63.6,
+					"quality": 2,
+					"events": {
+						"spin_start": 58.1,
+						"reel_stops": [
+							58.6,
+							58.8,
+							59.0,
+							59.2,
+							59.4,
+							59.6
+						],
+						"reels_stop": 59.6,
+						"still_grid": [
+							59.6,
+							62.0
+						]
+					},
+					"notes": "No win block: the counter starts at 62.0 s and the shot ends at 63.7 s, too short for the win module's 2.2 s tail. Last respin of a Bonus Spins round inside free spins; nothing new lands. The edit cross-fades back to the free-spins set at 60.0 to 60.4 s, then a gold counter rolls from 0.10 to a MEGA WIN! banner of 156.00 with gems and coins flying. Reel stop times are approximate (respin columns stop in a quick sweep)."
+				},
+				{
+					"start": 73.6,
+					"end": 79.9,
+					"quality": 5,
+					"events": {
+						"spin_start": 73.7,
+						"reel_stops": [
+							74.0,
+							74.2,
+							74.4,
+							74.5,
+							74.7,
+							74.9
+						],
+						"reels_stop": 74.9,
+						"still_grid": [
+							74.9,
+							75.2
+						]
+					},
+					"win": {
+						"start": 75.2,
+						"count_end": 79.4,
+						"amount": 1688,
+						"bet": 1,
+						"unit": "currency"
+					},
+					"notes": "Bonus Spins respin in free spins: a MIDI jackpot coin lands on the horizontal reel, its ruby flies up to the MIDI meter, and a gold MEGAPOTS 'Congratulations! You have won! MIDI' card counts up from 4.41 to 1,688.00 with rubies and coins bursting out. Best moment in the file. Reel stop times are approximate."
+				},
+				{
+					"start": 85.5,
+					"end": 90.2,
+					"quality": 2,
+					"events": {
+						"spin_start": 85.6,
+						"reel_stops": [
+							86.2,
+							86.3,
+							86.5,
+							86.7,
+							86.9,
+							87.1
+						],
+						"reels_stop": 87.1,
+						"still_grid": [
+							87.1,
+							87.7
+						]
+					},
+					"win": {
+						"start": 87.7,
+						"count_end": 87.8,
+						"amount": 0.4,
+						"bet": 8,
+						"unit": "currency"
+					},
+					"notes": "Base-game Power Play spin (8.00 per spin at a 1.00 stake) that lands 16,800 Megaways, a MINI coin and a MEGA coin. A small 2-way win of 0.40 on red Ks, then a tumble. The win is far below the 8.00 cost; use only as an ordinary spin and do not show the Power Play button."
+				}
+			],
+			"cautions": [
+				"Promo edit, not a raw recording: title card (0 to 2 s), BTG logo end card (from about 110 s), and cross-fades or white flashes at about 2, 10, 20.5, 38.3, 48, 50.5, 60, 66.5, 81, 93.5 and 100.5 s. Keep picks inside one shot.",
+				"Balance, ways-win and WIN bar along the bottom shows currency amounts from a demo account; crop it.",
+				"Right-hand panel holds Bonus Buy and Power Play buttons, stake and spin controls; info and home icons top left. Crop them; the Millionaire logo roundel above the buttons is lost with them.",
+				"A small clock and '(c) Big Time Gaming' plate sits inside the frame to the right of the horizontal reel; mask it if it reads.",
+				"Hot Seat gamble screens (about 23 to 38 s and 104 to 110 s), the Bonus Buy menu (101.5 to 104.5 s) and the Power Play pop-up (83 to 84.5 s) must not appear in ads.",
+				"The jackpot meters show random rolling values while reels spin; read jackpot amounts only once the reels stop."
+			],
+			"crop": [
+				430,
+				20,
+				1060,
+				990
+			]
+		}
+	],
+	"gaps": [
+		{
+			"item": "Win screen pieces",
+			"level": "required",
+			"note": "No Big Win / Mega Win banner, win-counter plate or coin-shower PNGs. Only the small MINI/MIDI/MEGA labels and the Megapots wordmark exist."
+		},
+		{
+			"item": "Clean raw gameplay recordings",
+			"level": "recommended",
+			"note": "The only video is a promo edit with cuts and flashes mid-spin; several spins start already spinning. Raw desktop and mobile-portrait recordings with a few clean base-game wins would give the script reliable spin starts."
+		},
+		{
+			"item": "Mobile footage",
+			"level": "recommended",
+			"note": "Desktop only; no mobile landscape or portrait recording."
+		},
+		{
+			"item": "Larger jackpot art",
+			"level": "recommended",
+			"note": "The MINI/MIDI/MEGA labels and gems are under 300 px. Larger versions, and frameless MEGA/MIDI/MINI coins, would make a better jackpot win module."
+		},
+		{
+			"item": "Library category",
+			"level": "recommended",
+			"note": "The four studio backgrounds are filed under Character; the game has no characters."
+		},
+		{
+			"item": "Game number font",
+			"level": "recommended",
+			"note": "Lets the win counter use the game's gold figures instead of the brand font."
+		},
+		{
+			"item": "Provider brand guide and licence notes",
+			"level": "recommended",
+			"note": "None uploaded. Add Big Time Gaming's guide and any Who Wants To Be A Millionaire licence rules for ads."
+		}
+	]
+}

@@ -1,0 +1,347 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 3,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.2,
+			"stagger": 0.12,
+			"bounce": 0.35,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#c7aa93",
+			"animate": true,
+			"ambient": "torches",
+			"dim": 0.12,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "panel",
+			"scale": 1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "gold",
+				"fill": "#987333",
+				"fillAlpha": 1,
+				"edge": "#c18b25",
+				"edge2": "#e4b95c",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-10.png",
+					"weight": 3
+				},
+				{
+					"id": "low-a.png",
+					"weight": 3
+				},
+				{
+					"id": "low-j.png",
+					"weight": 3
+				},
+				{
+					"id": "low-k.png",
+					"weight": 3
+				},
+				{
+					"id": "low-q.png",
+					"weight": 3
+				},
+				{
+					"id": "high-anubis.png",
+					"weight": 2
+				},
+				{
+					"id": "high-horus.png",
+					"weight": 2
+				},
+				{
+					"id": "high-mummy-king.png",
+					"weight": 2
+				},
+				{
+					"id": "high-tutankhamun.png",
+					"weight": 2
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.76,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 0,
+						"symbol": "low-a.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 276,
+				"hold": 2.8,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "reel",
+						"reel": 1,
+						"symbol": "high-tutankhamun.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "reel",
+						"reel": 2,
+						"symbol": "high-tutankhamun.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "reel",
+						"reel": 3,
+						"symbol": "high-tutankhamun.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "cells",
+						"cells": [
+							[
+								0,
+								1
+							],
+							[
+								4,
+								1
+							]
+						],
+						"symbol": "high-anubis.png",
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "frame",
+			"color": "#2864b5",
+			"color2": "#d0e4ff",
+			"dimOthers": 0.4,
+			"payline": true,
+			"lineColor": "#3a8aff",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": false,
+			"afterSpin": -1,
+			"title": null,
+			"amount": null,
+			"countUp": 2,
+			"duration": 3,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "anton",
+				"fill": [
+					"#fff4bd",
+					"#ffdc39",
+					"#f5ad19"
+				],
+				"outlines": [
+					{
+						"color": "#612817",
+						"width": 0.08
+					},
+					{
+						"color": "#e4b95c",
+						"width": 0.06
+					}
+				],
+				"extrude": {
+					"depth": 0.12,
+					"angle": 90,
+					"color": "#542619"
+				},
+				"bevel": 0.55,
+				"highlight": "#fff0b1",
+				"glow": "#ffcb58",
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.52,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.3,
+				"fill": [
+					"#7b361d",
+					"#a94e22"
+				],
+				"outline": "#e1ad52",
+				"outlineWidth": 0.04,
+				"highlight": "#ffe18a",
+				"amount": {
+					"fill": [
+						"#ffdc43",
+						"#efa51c"
+					],
+					"outline": "#6a3219",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "none",
+				"colors": [
+					"#c98729",
+					"#1a1626"
+				],
+				"rays": 0,
+				"rayColor": "#e8a62b",
+				"dim": 0,
+				"tint": 0,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#ffd33a",
+					"#fff0a0",
+					"#a96a13"
+				],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#b77a17"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 1,
+					"top": 0.321,
+					"header": true,
+					"title": 0.187,
+					"amount": 0.632,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.761,
+					"x": 0,
+					"logo": "right",
+					"title": 0.07,
+					"amount": 0.86,
+					"y": -0.044
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.35,
+				"plaque": 0,
+				"coins": 0.2
+			}
+		},
+		"effects": [
+			{
+				"type": "shower",
+				"element": "coin",
+				"count": 50,
+				"size": [
+					46,
+					90
+				],
+				"speed": 1,
+				"gravity": 1,
+				"spin": 1,
+				"start": "land:1+0.4",
+				"end": "land:1+2.6",
+				"origin": "top",
+				"layer": "over",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.03,
+			"shake": 0.1,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.4
+		},
+		"colors": {
+			"accent": "#3a8aff",
+			"glow": "#3a8aff"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": []
+}

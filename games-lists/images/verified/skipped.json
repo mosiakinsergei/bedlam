@@ -1,0 +1,248 @@
+[
+  {
+    "number": 3,
+    "game": "5 Lions Megaways",
+    "csv_provider": "Play'n GO",
+    "reason": "Provider conflict: CSV says Play’n GO; official exact-title game is Pragmatic Play."
+  },
+  {
+    "number": 5,
+    "game": "12 Fortune Dragons Drum Frenzy",
+    "csv_provider": "Playtech",
+    "reason": "Provider conflict: CSV says Playtech; candidate source says Circular Arrow."
+  },
+  {
+    "number": 7,
+    "game": "12 Masks of Fire Eruption Prize Flow",
+    "csv_provider": "Games Global",
+    "reason": "Available logo omits Prize Flow; exact variant artwork not confirmed."
+  },
+  {
+    "number": 14,
+    "game": "40 Shining Crown Bell Link",
+    "csv_provider": "Amusnet",
+    "reason": "Provider conflict: CSV says Amusnet; official Bell Link game is EGT Digital."
+  },
+  {
+    "number": 24,
+    "game": "Auto Roulette 1",
+    "csv_provider": "Evolution / Playtech / OnAir",
+    "reason": "Numbered table with multiple possible providers; exact table is unclear."
+  },
+  {
+    "number": 25,
+    "game": "Auto Roulette 2",
+    "csv_provider": "Evolution / Playtech / OnAir",
+    "reason": "Numbered table with multiple possible providers; exact table is unclear."
+  },
+  {
+    "number": 26,
+    "game": "Aviator",
+    "csv_provider": "Spribe",
+    "reason": "Game identity confirmed, but accessible source artwork could not be retrieved."
+  },
+  {
+    "number": 37,
+    "game": "Break More Piggy Banks",
+    "csv_provider": "Relax Gaming",
+    "reason": "Provider conflict: CSV says Relax Gaming; official exact-title game is Octoplay."
+  },
+  {
+    "number": 39,
+    "game": "Bucharest Roulette",
+    "csv_provider": "Evolution",
+    "reason": "No confidently verified artwork for this localized live table."
+  },
+  {
+    "number": 45,
+    "game": "Casiopea Ruleta",
+    "csv_provider": "Playtech",
+    "reason": "No confidently verified artwork for this localized live table."
+  },
+  {
+    "number": 47,
+    "game": "Chicago Gold 2",
+    "csv_provider": "Games Global",
+    "reason": "Found Chicago Gold 2 Lock N Win; did not assume the shortened CSV title means this edition."
+  },
+  {
+    "number": 51,
+    "game": "Crazy Time A",
+    "csv_provider": "Evolution",
+    "reason": "Did not substitute generic Crazy Time artwork for table A."
+  },
+  {
+    "number": 52,
+    "game": "Cygnus 6",
+    "csv_provider": "Blueprint Gaming",
+    "reason": "Provider conflict: CSV says Blueprint; exact-title candidate is ELK Studios."
+  },
+  {
+    "number": 53,
+    "game": "Dark Waters Iii the Cursed Voyage",
+    "csv_provider": "Just For The Win Studio",
+    "reason": "Found expanded Power Combo title; exact CSV version artwork not confirmed."
+  },
+  {
+    "number": 65,
+    "game": "Fire Blaze Roulette",
+    "csv_provider": "Playtech",
+    "reason": "Did not substitute Mega Fire Blaze Roulette for Fire Blaze Roulette."
+  },
+  {
+    "number": 68,
+    "game": "Flaming Bells: Hold and Win",
+    "csv_provider": "Amusnet",
+    "reason": "No matching artwork confidently verified with the CSV provider."
+  },
+  {
+    "number": 70,
+    "game": "Fruit Party",
+    "csv_provider": "Novomatic / Greentube",
+    "reason": "Provider conflict: CSV says Novomatic / Greentube; familiar exact-title candidate is Pragmatic Play."
+  },
+  {
+    "number": 75,
+    "game": "Get the Coins",
+    "csv_provider": "Red Rake",
+    "reason": "Exact game identified; no suitable compact artwork selected from available source."
+  },
+  {
+    "number": 79,
+    "game": "Greek Roulette",
+    "csv_provider": "Pragmatic Play / Playtech / Evolution",
+    "reason": "Generic localized table name with several possible providers."
+  },
+  {
+    "number": 91,
+    "game": "LaLiga Grand Chance",
+    "csv_provider": "Inspired",
+    "reason": "Exact game identified, but suitable public artwork could not be retrieved."
+  },
+  {
+    "number": 95,
+    "game": "Legacy of the Dead",
+    "csv_provider": "Fortune Factory Studios",
+    "reason": "Potential alias of Legacy of Dead, but title and provider differ; not merged."
+  },
+  {
+    "number": 97,
+    "game": "Lightning Link High Stakes",
+    "csv_provider": "Aristocrat",
+    "reason": "Exact online game identified; usable matching artwork not found on source page."
+  },
+  {
+    "number": 100,
+    "game": "Mega Fire Blaze Roulette",
+    "csv_provider": "Playtech",
+    "reason": "Exact version/table artwork not confirmed; not merged with the Live entry."
+  },
+  {
+    "number": 101,
+    "game": "Mega Fire Blaze Roulette Live",
+    "csv_provider": "Playtech",
+    "reason": "Exact Live version artwork not confirmed; not merged with the non-Live entry."
+  },
+  {
+    "number": 107,
+    "game": "Mines",
+    "csv_provider": "Spribe, Hacksaw Gaming, Aviatrix",
+    "reason": "Generic game name with several possible providers."
+  },
+  {
+    "number": 109,
+    "game": "Monopoly",
+    "csv_provider": "Evolution",
+    "reason": "Monopoly is ambiguous; not assumed to mean Monopoly Live or another edition."
+  },
+  {
+    "number": 112,
+    "game": "Pirot 4",
+    "csv_provider": "Play'n GO",
+    "reason": "Potential Pirots 4 spelling error and conflicting provider; not guessed."
+  },
+  {
+    "number": 113,
+    "game": "Pirot 5",
+    "csv_provider": "Alchemy Gaming",
+    "reason": "Potential Pirots 5 spelling error and conflicting provider; not merged."
+  },
+  {
+    "number": 116,
+    "game": "Pure Ecstasy",
+    "csv_provider": "Amusnet",
+    "reason": "No matching artwork confidently verified with the CSV provider."
+  },
+  {
+    "number": 118,
+    "game": "Regal Spins 10",
+    "csv_provider": "Pateplay",
+    "reason": "No suitable exact-title artwork verified on accessible provider page."
+  },
+  {
+    "number": 121,
+    "game": "Romanian Roulette",
+    "csv_provider": "Evolution",
+    "reason": "No confidently verified artwork for this localized live table."
+  },
+  {
+    "number": 122,
+    "game": "Ruleta Bola Rápida en Vivo",
+    "csv_provider": "Evolution",
+    "reason": "No confidently verified artwork for this localized live table."
+  },
+  {
+    "number": 123,
+    "game": "Ruleta en Español",
+    "csv_provider": "Evolution | Evolution / Playtech",
+    "reason": "Localized table name with several possible providers."
+  },
+  {
+    "number": 126,
+    "game": "Soho All Bets Blackjack",
+    "csv_provider": "Playtech",
+    "reason": "No confidently verified artwork for this specific live table."
+  },
+  {
+    "number": 128,
+    "game": "Speed Roulette 1",
+    "csv_provider": "Pragmatic Play Live",
+    "reason": "Did not substitute generic Speed Roulette artwork for numbered table 1."
+  },
+  {
+    "number": 136,
+    "game": "Svensk Roulette",
+    "csv_provider": "Evolution",
+    "reason": "No confidently verified artwork for this localized live table."
+  },
+  {
+    "number": 145,
+    "game": "Ultimate Fire Link China Street Free Slots",
+    "csv_provider": "Light & Wonder",
+    "reason": "Title includes “Free Slots”; precise release and suitable artwork were not confirmed."
+  },
+  {
+    "number": 147,
+    "game": "VIP Blackjack 5",
+    "csv_provider": "Pragmatic Play",
+    "reason": "Did not substitute generic Blackjack artwork for VIP table 5."
+  },
+  {
+    "number": 148,
+    "game": "VIP Blackjack 11",
+    "csv_provider": "Pragmatic Play",
+    "reason": "Did not substitute generic Blackjack artwork for VIP table 11."
+  },
+  {
+    "number": 149,
+    "game": "Voltage Blitz Rapid",
+    "csv_provider": "Playtech",
+    "reason": "Provider conflict: CSV says Playtech; candidate sources identify Koala Games."
+  },
+  {
+    "number": 151,
+    "game": "Wild streak gaming",
+    "csv_provider": "fire smapede",
+    "reason": "The apparent game/provider values are reversed or misspelled; exact game unclear."
+  }
+]

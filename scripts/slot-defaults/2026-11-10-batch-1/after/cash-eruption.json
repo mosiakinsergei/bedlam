@@ -1,0 +1,722 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 3,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": {
+			"lives": 3,
+			"counter": true,
+			"counterText": "RESPINS",
+			"board": "#1a0604",
+			"plates": true,
+			"jackpots": [
+				{
+					"label": "MINI",
+					"value": 20,
+					"color": "#2fa84a"
+				},
+				{
+					"label": "MINOR",
+					"value": 50,
+					"color": "#2a6ad8"
+				},
+				{
+					"label": "MAJOR",
+					"value": 250,
+					"color": "#8a2ad8"
+				},
+				{
+					"label": "GRAND",
+					"value": 1000,
+					"color": "#d8302a"
+				}
+			],
+			"collect": true,
+			"totalText": "TOTAL WIN",
+			"blank": null
+		},
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.2,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#b7470d",
+			"animate": true,
+			"ambient": "embers",
+			"dim": 0,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 0.9,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "gold",
+				"fill": "#421507",
+				"fillAlpha": 0.82,
+				"edge": "#e3640a",
+				"edge2": "#fff2c0",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-cherry.png",
+					"weight": 3
+				},
+				{
+					"id": "low-grapes.png",
+					"weight": 3
+				},
+				{
+					"id": "low-lemon.png",
+					"weight": 3
+				},
+				{
+					"id": "low-orange.png",
+					"weight": 3
+				},
+				{
+					"id": "low-plum.png",
+					"weight": 3
+				},
+				{
+					"id": "high-bell.png",
+					"weight": 2
+				},
+				{
+					"id": "high-blue-7.png",
+					"weight": 2
+				},
+				{
+					"id": "high-lucky-7.png",
+					"weight": 2
+				},
+				{
+					"id": "high-watermelon.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.87,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "reel",
+						"reel": 2,
+						"symbol": "wild.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "reel",
+						"reel": 3,
+						"symbol": "wild.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "cells",
+						"cells": [
+							[
+								0,
+								1
+							],
+							[
+								1,
+								1
+							],
+							[
+								4,
+								1
+							]
+						],
+						"symbol": "high-lucky-7.png",
+						"win": true
+					}
+				],
+				"win": "auto",
+				"amount": 38,
+				"hold": 2.2,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							10
+						],
+						"cells": [
+							[
+								0,
+								0
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							50
+						],
+						"cells": [
+							[
+								4,
+								0
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							1
+						],
+						"cells": [
+							[
+								1,
+								0
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							25
+						],
+						"cells": [
+							[
+								4,
+								2
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							20
+						],
+						"cells": [
+							[
+								2,
+								1
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							1
+						],
+						"cells": [
+							[
+								0,
+								2
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 1.1,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							1
+						],
+						"cells": [
+							[
+								3,
+								0
+							]
+						],
+						"win": false
+					},
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							20
+						],
+						"cells": [
+							[
+								4,
+								1
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"special-fireball-minor-treasure.png"
+						],
+						"count": 1,
+						"values": [
+							"MINOR"
+						],
+						"cells": [
+							[
+								1,
+								2
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [
+					{
+						"type": "coins",
+						"symbols": [
+							"bonus.png"
+						],
+						"count": 1,
+						"values": [
+							15
+						],
+						"cells": [
+							[
+								3,
+								1
+							]
+						],
+						"win": false
+					}
+				],
+				"win": "none",
+				"amount": null,
+				"hold": 0.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"land": [],
+				"win": "none",
+				"amount": null,
+				"hold": 3.4,
+				"spinTime": 0.85,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"respin": true,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "flames",
+			"color": "#ff6a1a",
+			"color2": "#ffd27a",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ff6a1a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 0,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "BIG WIN",
+			"amount": 193,
+			"countUp": 2.2,
+			"duration": 7,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "anton",
+				"fill": [
+					"#fff34a",
+					"#ffb20b",
+					"#f45108"
+				],
+				"outlines": [
+					{
+						"color": "#a52a05",
+						"width": 0.035
+					},
+					{
+						"color": "#641605",
+						"width": 0.045
+					}
+				],
+				"extrude": {
+					"depth": 0.12,
+					"angle": 90,
+					"color": "#8c2105"
+				},
+				"bevel": 0.45,
+				"highlight": "#fff5a0",
+				"glow": "#ff5b08",
+				"arc": 0,
+				"tilt": 0,
+				"size": 1.05,
+				"stack": false,
+				"shine": false
+			},
+			"plaque": {
+				"shape": "frame",
+				"size": 0.56,
+				"fill": [
+					"#090603",
+					"#000000"
+				],
+				"outline": "#ffc52b",
+				"outlineWidth": 0.08,
+				"highlight": "#ffe57a",
+				"amount": {
+					"fill": [
+						"#ffe12c",
+						"#ff8e09"
+					],
+					"outline": "#8a2605",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "burst",
+				"colors": [
+					"#ff6b12",
+					"#451006"
+				],
+				"rays": 0,
+				"rayColor": "#ff9a17",
+				"dim": 0.2,
+				"tint": 0.28,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#ffd447",
+					"#f4a90b",
+					"#a85b08"
+				],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#8a4a05"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.92,
+					"top": 0.2,
+					"header": true,
+					"title": 0.34,
+					"amount": 0.51,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.8,
+					"x": -0.004,
+					"logo": "top",
+					"title": 0.34,
+					"amount": 0.51,
+					"y": -0.036
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.5,
+				"plaque": 0.35,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "shower",
+				"element": "coin",
+				"count": 141,
+				"size": [
+					56,
+					96
+				],
+				"speed": 1,
+				"gravity": 1,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "top",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			},
+			{
+				"type": "embers",
+				"element": "ember",
+				"count": 40,
+				"size": [
+					10,
+					30
+				],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "show+0.2",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "add",
+				"tint": "#ff8a2a",
+				"opacity": 1,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "fire-goddess.png",
+				"at": "win",
+				"side": "right",
+				"height": 0.78,
+				"enter": "slide"
+			}
+		],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#ff6a1a",
+			"glow": "#ff6a1a"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "jackpots",
+			"id": "jackpots",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"items": [
+				{
+					"label": "MINI",
+					"value": null,
+					"color": "#168ac3"
+				},
+				{
+					"label": "MINOR",
+					"value": null,
+					"color": "#32a34a"
+				},
+				{
+					"label": "MAJOR",
+					"value": null,
+					"color": "#bb2382"
+				},
+				{
+					"label": "GRAND",
+					"value": null,
+					"color": "#d42320"
+				}
+			],
+			"layout": "stack",
+			"art": null
+		}
+	]
+}

@@ -1,0 +1,421 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 3,
+			"rows": 3,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#2c0401",
+			"animate": true,
+			"ambient": "embers",
+			"dim": 0.04,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "panel",
+			"scale": 1.1,
+			"y": 20,
+			"tilt": 0,
+			"panel": {
+				"style": "neon",
+				"fill": "#100504",
+				"fillAlpha": 1,
+				"edge": "#ffbf32",
+				"edge2": "#ffb735",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-cherry.png",
+					"weight": 3
+				},
+				{
+					"id": "low-lemon.png",
+					"weight": 3
+				},
+				{
+					"id": "low-orange.png",
+					"weight": 3
+				},
+				{
+					"id": "low-plum.png",
+					"weight": 3
+				},
+				{
+					"id": "high-bell.png",
+					"weight": 2
+				},
+				{
+					"id": "high-grape.png",
+					"weight": 2
+				},
+				{
+					"id": "high-seven.png",
+					"weight": 2
+				},
+				{
+					"id": "high-star.png",
+					"weight": 2
+				},
+				{
+					"id": "high-watermelon.png",
+					"weight": 2
+				}
+			],
+			"fill": 0.96,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 0,
+						"symbol": "low-lemon.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 2.6,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "collect",
+						"wild": "special-collect.png",
+						"money": "special-cash.png",
+						"count": 6,
+						"values": [
+							2,
+							5,
+							10,
+							15,
+							20,
+							25,
+							50
+						],
+						"reel": 1,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "flames",
+			"color": "#ff6a1a",
+			"color2": "#ffd27a",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ff6a1a",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "EPIC WIN",
+			"amount": 4120,
+			"countUp": 5,
+			"duration": 7,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "cinzel",
+				"fill": [
+					"#35b9ff",
+					"#0755cf",
+					"#ffd323",
+					"#f47708"
+				],
+				"outlines": [
+					{
+						"color": "#fff0a1",
+						"width": 0.035
+					},
+					{
+						"color": "#67200c",
+						"width": 0.085
+					}
+				],
+				"extrude": {
+					"depth": 0.16,
+					"angle": 90,
+					"color": "#681a0d"
+				},
+				"bevel": 0.55,
+				"highlight": "#fff7c0",
+				"glow": "#ff6a14",
+				"arc": 0.05,
+				"tilt": -2,
+				"size": 0.85,
+				"stack": true,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "panel",
+				"size": 0.9,
+				"fill": [
+					"#26072e",
+					"#500b37"
+				],
+				"outline": "#ffc342",
+				"outlineWidth": 0.08,
+				"highlight": "#fff2a0",
+				"amount": {
+					"fill": [
+						"#fff27a",
+						"#ffb51e",
+						"#ff5a0b"
+					],
+					"outline": "#74170b",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "burst",
+				"colors": [
+					"#ff8618",
+					"#5b1005"
+				],
+				"rays": 24,
+				"rayColor": "#ffb03a",
+				"dim": 0.02,
+				"tint": 0.82,
+				"blur": 0,
+				"spin": 0.2
+			},
+			"coins": {
+				"style": "art",
+				"colors": [
+					"#f7f2ff",
+					"#d5d9ee",
+					"#8f8a98"
+				],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#fff5db"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.94,
+					"top": 0.23,
+					"header": true,
+					"title": 0.25,
+					"amount": 0.52,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.745,
+					"x": 0,
+					"logo": "top",
+					"title": 0.25,
+					"amount": 0.51,
+					"y": -0.005
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.5,
+				"plaque": 0.3,
+				"coins": 0
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 144,
+				"size": [
+					56,
+					150
+				],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.05",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			},
+			{
+				"type": "embers",
+				"element": "ember",
+				"count": 40,
+				"size": [
+					10,
+					30
+				],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "show+0.2",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "add",
+				"tint": "#ff8a2a",
+				"opacity": 1,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#ff6a1a",
+			"glow": "#ff6a1a"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "jackpots",
+			"id": "jackpots",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"items": [
+				{
+					"label": "MINI",
+					"value": null,
+					"color": "#d83a86"
+				},
+				{
+					"label": "MINOR",
+					"value": null,
+					"color": "#347de0"
+				},
+				{
+					"label": "MAJOR",
+					"value": null,
+					"color": "#62a83a"
+				},
+				{
+					"label": "GRAND",
+					"value": null,
+					"color": "#d9441b"
+				}
+			],
+			"layout": "stack",
+			"art": null
+		}
+	]
+}

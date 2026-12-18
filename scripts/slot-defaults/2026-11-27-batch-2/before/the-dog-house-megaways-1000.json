@@ -1,0 +1,408 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 6,
+			"rows": 7,
+			"reelRows": [
+				4,
+				6,
+				3,
+				7,
+				5,
+				2
+			],
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "megaways",
+			"spinTime": 1.6,
+			"stagger": 0.14,
+			"bounce": 0.5,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#ddf2de",
+			"animate": true,
+			"ambient": "glitter",
+			"dim": 0.22,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 1.08,
+			"y": -35,
+			"tilt": 0,
+			"panel": {
+				"style": "wood",
+				"fill": "#58136d",
+				"fillAlpha": 0.95,
+				"edge": "#d52acb",
+				"edge2": "#ffd22d",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-10.png",
+					"weight": 3
+				},
+				{
+					"id": "low-a.png",
+					"weight": 3
+				},
+				{
+					"id": "low-j.png",
+					"weight": 3
+				},
+				{
+					"id": "low-k.png",
+					"weight": 3
+				},
+				{
+					"id": "low-q.png",
+					"weight": 3
+				},
+				{
+					"id": "high-bone.png",
+					"weight": 2
+				},
+				{
+					"id": "high-collar.png",
+					"weight": 2
+				},
+				{
+					"id": "high-dachshund.png",
+					"weight": 2
+				},
+				{
+					"id": "high-pug.png",
+					"weight": 2
+				},
+				{
+					"id": "high-rottweiler.png",
+					"weight": 2
+				},
+				{
+					"id": "high-shih-tzu.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				},
+				{
+					"id": "scatter.png",
+					"weight": 0.4
+				}
+			],
+			"fill": 0.96,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 6.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "ways",
+						"symbol": "low-a.png",
+						"reels": 4,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": null,
+				"hold": 1.8,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": [
+					7,
+					7,
+					7,
+					7,
+					7,
+					7
+				],
+				"activeRows": null,
+				"land": [
+					{
+						"type": "ways",
+						"symbol": "high-rottweiler.png",
+						"reels": 6,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "frame",
+			"color": "#ffd640",
+			"color2": "#fff5c8",
+			"dimOthers": 0.4,
+			"payline": false,
+			"lineColor": "#ffd640",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": true,
+			"afterSpin": -1,
+			"title": "SENSATIONAL!",
+			"amount": 2760,
+			"countUp": 2.75,
+			"duration": 4.15,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "luckiest",
+				"fill": [
+					"#fff72d",
+					"#ffd51b",
+					"#ff9b10"
+				],
+				"outlines": [
+					{
+						"color": "#ff8a00",
+						"width": 0.055
+					},
+					{
+						"color": "#b72c0c",
+						"width": 0.04
+					}
+				],
+				"extrude": {
+					"depth": 0.14,
+					"angle": 90,
+					"color": "#c83d13"
+				},
+				"bevel": 0.6,
+				"highlight": "#fff9a0",
+				"glow": "#ff5a16",
+				"arc": 0.24,
+				"tilt": 0,
+				"size": 1.22,
+				"stack": false,
+				"shine": true
+			},
+			"plaque": {
+				"shape": "bone",
+				"size": 0.82,
+				"fill": [
+					"#fff6e9",
+					"#f5d4c9"
+				],
+				"outline": "#ffc51c",
+				"outlineWidth": 0.09,
+				"highlight": "#fff3cb",
+				"amount": {
+					"fill": [
+						"#fff9e8",
+						"#fff2d0"
+					],
+					"outline": "#9a2415",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "burst",
+				"colors": [
+					"#f52520",
+					"#421127"
+				],
+				"rays": 12,
+				"rayColor": "#ff5835",
+				"dim": 0.3,
+				"tint": 0.45,
+				"blur": 0,
+				"spin": 0.15
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#ffcf23",
+					"#ed7620",
+					"#c64617"
+				],
+				"emblem": "star",
+				"letter": "",
+				"outline": "#ff9e16"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.97,
+					"top": 0.266,
+					"header": true,
+					"title": 0.254,
+					"amount": 0.398,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.8,
+					"x": 0.005,
+					"logo": "top",
+					"title": 0.206,
+					"amount": 0.535,
+					"y": -0.004
+				},
+				"headerCharacters": [
+					"pug-portrait.png",
+					"rottweiler.png",
+					"shih-tzu.png",
+					"dachshund.png"
+				]
+			},
+			"pacing": {
+				"title": 0.5,
+				"plaque": 0.5,
+				"coins": 0.5
+			}
+		},
+		"effects": [
+			{
+				"type": "flash",
+				"element": null,
+				"count": 1,
+				"size": [
+					0,
+					0
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0,
+				"start": "show",
+				"end": "show+0.25",
+				"origin": "center",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff4d6",
+				"opacity": 0.22,
+				"depth": 0.6
+			},
+			{
+				"type": "toward",
+				"element": "coin",
+				"count": 112,
+				"size": [
+					56,
+					130
+				],
+				"speed": 1,
+				"gravity": 0.3,
+				"spin": 1,
+				"start": "show+0.50",
+				"end": null,
+				"origin": "amount",
+				"layer": "top",
+				"blend": "normal",
+				"tint": null,
+				"opacity": 1,
+				"depth": 0.6
+			},
+			{
+				"type": "sparkles",
+				"element": "sparkle",
+				"count": 18,
+				"size": [
+					40,
+					110
+				],
+				"speed": 1,
+				"gravity": 0,
+				"spin": 0.5,
+				"start": "show+0.3",
+				"end": null,
+				"origin": "title",
+				"layer": "top",
+				"blend": "add",
+				"tint": "#fff2c4",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [
+			{
+				"id": "rottweiler-turned-idle.png",
+				"at": "win",
+				"side": "right",
+				"height": 0.95,
+				"enter": "slide"
+			}
+		],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.05,
+			"shake": 0.2,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.6
+		},
+		"colors": {
+			"accent": "#ffd640",
+			"glow": "#ffb040"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "ways",
+			"id": "megaways",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"value": 117649,
+			"label": "MEGAWAYS",
+			"grows": true
+		}
+	]
+}

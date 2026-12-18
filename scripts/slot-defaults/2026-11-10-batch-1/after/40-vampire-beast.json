@@ -1,0 +1,383 @@
+{
+	"spec": {
+		"version": 3,
+		"seed": 1,
+		"grid": {
+			"cols": 5,
+			"rows": 4,
+			"reelRows": null,
+			"activeRows": null,
+			"align": "stretch",
+			"topReel": null
+		},
+		"reels": {
+			"mode": "spin",
+			"spinTime": 1.2,
+			"stagger": 0.12,
+			"bounce": 0.35,
+			"markers": false
+		},
+		"respin": null,
+		"timing": {
+			"intro": 0.4,
+			"hold": 1.4,
+			"outro": 0.5
+		},
+		"background": {
+			"file": "background-landscape.jpg",
+			"color": "#3cacd0",
+			"animate": true,
+			"ambient": "embers",
+			"dim": 0.2,
+			"blur": 0
+		},
+		"frame": {
+			"kind": "asset",
+			"scale": 1,
+			"y": 0,
+			"tilt": 0,
+			"panel": {
+				"style": "metal",
+				"fill": "#132238",
+				"fillAlpha": 0.68,
+				"edge": "#3b424e",
+				"edge2": "#aeb9c5",
+				"radius": 0.035,
+				"dividers": true
+			}
+		},
+		"symbols": {
+			"pool": [
+				{
+					"id": "low-a.png",
+					"weight": 3
+				},
+				{
+					"id": "low-amulet.png",
+					"weight": 3
+				},
+				{
+					"id": "low-j.png",
+					"weight": 3
+				},
+				{
+					"id": "low-k.png",
+					"weight": 3
+				},
+				{
+					"id": "low-potion.png",
+					"weight": 3
+				},
+				{
+					"id": "low-q.png",
+					"weight": 3
+				},
+				{
+					"id": "high-book.png",
+					"weight": 2
+				},
+				{
+					"id": "high-rose.png",
+					"weight": 2
+				},
+				{
+					"id": "high-werewolf.png",
+					"weight": 2
+				},
+				{
+					"id": "high-woman.png",
+					"weight": 2
+				},
+				{
+					"id": "wild.png",
+					"weight": 0.5
+				}
+			],
+			"fill": 0.8,
+			"animated": {
+				"win": true,
+				"land": "specials",
+				"idle": false,
+				"winState": "win"
+			}
+		},
+		"spins": [
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 2.4,
+				"hold": null,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "row",
+						"row": 1,
+						"symbol": "low-amulet.png",
+						"from": 0,
+						"count": 3,
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			},
+			{
+				"grid": null,
+				"win": "auto",
+				"amount": 154,
+				"hold": 2.8,
+				"spinTime": null,
+				"burst": null,
+				"reelRows": null,
+				"activeRows": null,
+				"land": [
+					{
+						"type": "reel",
+						"reel": 1,
+						"symbol": "wild.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "reel",
+						"reel": 3,
+						"symbol": "wild.png",
+						"expand": true,
+						"win": true
+					},
+					{
+						"type": "cells",
+						"cells": [
+							[
+								0,
+								2
+							],
+							[
+								2,
+								2
+							],
+							[
+								4,
+								2
+							]
+						],
+						"symbol": "high-woman.png",
+						"win": true
+					}
+				],
+				"respin": false,
+				"cascade": false,
+				"multiply": false,
+				"top": null
+			}
+		],
+		"highlight": {
+			"style": "flames",
+			"color": "#d8c36e",
+			"color2": "#ffd27a",
+			"dimOthers": 0.4,
+			"payline": true,
+			"lineColor": "#d8c36e",
+			"popOut": false
+		},
+		"money": {
+			"text": "$",
+			"position": "before",
+			"space": false,
+			"decimals": 2,
+			"thousands": ",",
+			"decimal": "."
+		},
+		"win": {
+			"show": false,
+			"afterSpin": -1,
+			"title": null,
+			"amount": null,
+			"countUp": 2,
+			"duration": 3,
+			"emblem": "none",
+			"titleArt": null,
+			"plateArt": null
+		},
+		"look": {
+			"title": {
+				"font": "cinzel",
+				"fill": [
+					"#b51f35",
+					"#e14c5b",
+					"#cbd2e5"
+				],
+				"outlines": [
+					{
+						"color": "#351b31",
+						"width": 0.09
+					},
+					{
+						"color": "#8791a8",
+						"width": 0.04
+					}
+				],
+				"extrude": {
+					"depth": 0.12,
+					"angle": 90,
+					"color": "#351b31"
+				},
+				"bevel": 0.55,
+				"highlight": "#f4d9df",
+				"glow": null,
+				"arc": 0,
+				"tilt": 0,
+				"size": 0.8,
+				"stack": false,
+				"shine": false
+			},
+			"plaque": {
+				"shape": "none",
+				"size": 0.65,
+				"fill": [
+					"#111c31",
+					"#26344e"
+				],
+				"outline": "#8791a8",
+				"outlineWidth": 0.06,
+				"highlight": "#d5e1ef",
+				"amount": {
+					"fill": [
+						"#ffffff",
+						"#cbd2e6"
+					],
+					"outline": "#182238",
+					"font": null
+				}
+			},
+			"backdrop": {
+				"style": "dim",
+				"colors": [
+					"#163b5c",
+					"#062033"
+				],
+				"rays": 0,
+				"rayColor": "#3885b2",
+				"dim": 0.18,
+				"tint": 0.12,
+				"blur": 0,
+				"spin": 0
+			},
+			"coins": {
+				"style": "metallic",
+				"colors": [
+					"#cbd2e6",
+					"#e6c56b",
+					"#645567"
+				],
+				"emblem": "none",
+				"letter": "",
+				"outline": "#4b3141"
+			},
+			"layout": {
+				"portrait": {
+					"reels": 0.93,
+					"top": 0.34,
+					"header": true,
+					"title": 0.5,
+					"amount": 0.62,
+					"x": 0
+				},
+				"landscape": {
+					"reels": 0.758,
+					"x": -0.001,
+					"logo": "top",
+					"title": 0.38,
+					"amount": 0.58,
+					"y": -0.081
+				},
+				"headerCharacters": []
+			},
+			"pacing": {
+				"title": 0.5,
+				"plaque": 0.6,
+				"coins": 0.7
+			}
+		},
+		"effects": [
+			{
+				"type": "embers",
+				"element": "ember",
+				"count": 30,
+				"size": [
+					10,
+					30
+				],
+				"speed": 1,
+				"gravity": -0.5,
+				"spin": 0,
+				"start": "land:1",
+				"end": null,
+				"origin": "bottom",
+				"layer": "over",
+				"blend": "add",
+				"tint": "#ff8a2a",
+				"opacity": 0.8,
+				"depth": 0.6
+			}
+		],
+		"characters": [],
+		"camera": {
+			"zoom": 0.04,
+			"punch": 0.03,
+			"shake": 0.1,
+			"focusWin": false
+		},
+		"post": {
+			"bloom": 0.4
+		},
+		"colors": {
+			"accent": "#d8c36e",
+			"glow": "#ff6a1a"
+		},
+		"logo": {
+			"show": false
+		}
+	},
+	"hud": [
+		{
+			"kind": "jackpots",
+			"id": "jackpots",
+			"on": true,
+			"at": "above",
+			"dx": 0,
+			"dy": 0,
+			"scale": 1,
+			"formats": {},
+			"items": [
+				{
+					"label": "CLUBS",
+					"value": null,
+					"color": "#17151c"
+				},
+				{
+					"label": "DIAMONDS",
+					"value": null,
+					"color": "#17151c"
+				},
+				{
+					"label": "HEARTS",
+					"value": null,
+					"color": "#17151c"
+				},
+				{
+					"label": "SPADES",
+					"value": null,
+					"color": "#17151c"
+				}
+			],
+			"layout": "row",
+			"art": null
+		}
+	]
+}
