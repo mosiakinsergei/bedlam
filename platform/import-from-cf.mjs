@@ -4,6 +4,7 @@
 // CF_ACCOUNT_ID and CF_D1_DATABASE_ID; without them it does nothing.
 import { existsSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
+import { DatabaseSync } from "node:sqlite";
 
 const { CF_API_TOKEN: token, CF_ACCOUNT_ID: account, CF_D1_DATABASE_ID: dbId } = process.env;
 const target = process.env.DATABASE_PATH ?? "/data/bedlam.sqlite";
@@ -11,9 +12,26 @@ const marker = `${target}.import-id`;
 const wanted = process.env.D1_REIMPORT_ID ?? "1";
 if (!token || !account || !dbId) process.exit(0);
 if (existsSync(target) && existsSync(marker) && readFileSync(marker, "utf8").trim() === wanted) process.exit(0);
-if (existsSync(target) && !existsSync(marker)) {
-	console.log("import: database exists without an import marker; not replacing it");
+if (existsSync(target) && !existsSync(marker) && !isEmpty(target)) {
+	console.log("import: database has data and no import marker; not replacing it");
 	process.exit(0);
+}
+
+/** A database made by migrate.mjs alone: no users and no games. */
+function isEmpty(path) {
+	const db = new DatabaseSync(path, { readOnly: true });
+	try {
+		const n = (t) => {
+			try {
+				return Number(db.prepare(`SELECT COUNT(*) AS n FROM ${t}`).get().n);
+			} catch {
+				return 0;
+			}
+		};
+		return n("games") === 0 && n("auth_users") === 0;
+	} finally {
+		db.close();
+	}
 }
 
 const url = `https://api.cloudflare.com/client/v4/accounts/${account}/d1/database/${dbId}/export`;
