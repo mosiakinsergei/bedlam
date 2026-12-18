@@ -5,7 +5,8 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
 COPY . .
-RUN npx vite build && npm prune --omit=dev --no-audit --no-fund
+# The server bundle imports some devDependencies (Remotion parts): no prune.
+RUN npx vite build
 
 FROM node:24-bookworm-slim
 WORKDIR /app
