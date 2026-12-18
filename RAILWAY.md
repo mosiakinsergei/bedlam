@@ -59,3 +59,13 @@ Cloudflare proxies the domain), `DATABASE_PATH` (default `/data/bedlam.sqlite`).
     npm ci && npx vite build
     HOST=0.0.0.0 DATABASE_PATH=./local.sqlite node platform/migrate.mjs
     HOST=0.0.0.0 DATABASE_PATH=./local.sqlite node platform/serve.mjs
+
+## Moving the data from Cloudflare (18.12.26)
+
+- `platform/import-from-cf.mjs` runs before each start: with `CF_API_TOKEN`,
+  `CF_ACCOUNT_ID` and `CF_D1_DATABASE_ID` set, it exports the live D1 and loads
+  it when `/data/bedlam.sqlite` is missing or `D1_REIMPORT_ID` changed. Change
+  `D1_REIMPORT_ID` at cutover, then remove the CF variables.
+- `platform/copy-r2.mjs` copies the R2 bucket into the S3 bucket and skips
+  objects already copied. It runs as the one-off service **copier**
+  (start command `node platform/copy-r2.mjs`), and can be re-run.

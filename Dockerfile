@@ -16,4 +16,4 @@ COPY --from=build /app/package.json ./
 COPY platform ./platform
 COPY migrations ./migrations
 EXPOSE 3000
-CMD ["sh", "-c", "node platform/migrate.mjs && exec node platform/serve.mjs"]
+CMD ["sh", "-c", "node platform/import-from-cf.mjs && node platform/migrate.mjs && exec node platform/serve.mjs"]
