@@ -11,7 +11,16 @@ import { defineConfig } from "vite";
 const platform = (file: string) =>
 	fileURLToPath(new URL(`./platform/${file}`, import.meta.url));
 
+// The deployed version, shown bottom right (src/components/version-badge.tsx).
+// Railway passes RAILWAY_GIT_COMMIT_SHA to the Docker build.
+const buildSha =
+	process.env.RAILWAY_GIT_COMMIT_SHA ?? process.env.BUILD_SHA ?? "";
+
 const config = defineConfig({
+	define: {
+		__BUILD_SHA__: JSON.stringify(buildSha),
+		__BUILD_TIME__: JSON.stringify(new Date().toISOString()),
+	},
 	resolve: {
 		tsconfigPaths: true,
 		alias: {

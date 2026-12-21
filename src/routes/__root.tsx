@@ -7,6 +7,7 @@ import {
 } from "@tanstack/react-router";
 import { ErrorState, NotFoundState } from "#/components/route-states";
 import { THEME_INIT_SCRIPT } from "#/components/theme";
+import { VersionBadge } from "#/components/version-badge";
 import { BROWSE_KEYS, browseSearchSchema } from "#/features/games/browse";
 import appCss from "../styles.css?url";
 
@@ -42,6 +43,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 			</head>
 			<body className="font-sans antialiased [overflow-wrap:anywhere]">
 				{children}
+				<VersionBadge />
 				<Scripts />
 			</body>
 		</html>
