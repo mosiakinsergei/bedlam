@@ -214,9 +214,7 @@ export async function importFile(
 		}
 	}
 
-	const id = newId();
-	const folder = plan.table === "assets" ? "assets" : "motion";
-	const key = `${folder}/${input.gameId}/${newId()}.${extension}`;
+	const key = objectKeyFor(input.gameId, plan, extension);
 	await stage(db, key, "drive import pending").run();
 	let stored = 0;
 	try {
@@ -230,6 +228,28 @@ export async function importFile(
 		await bestEffortDelete(db, bucket, [key]);
 		return fail("validation", `${filename}: received ${stored} of ${input.size} bytes.`);
 	}
+	return registerImported(db, bucket, {
+		gameId: input.gameId, path: input.path, size: input.size, key, plan, mime, filename, width, height, inline,
+	}, editor);
+}
+
+function objectKeyFor(gameId: string, plan: Plan, extension: string) {
+	return `${plan.table === "assets" ? "assets" : "motion"}/${gameId}/${newId()}.${extension}`;
+}
+
+/** Adds the row for an object already stored under `key` (staged), or removes the object on failure. */
+async function registerImported(
+	db: D1Database,
+	bucket: R2Bucket,
+	f: {
+		gameId: string; path: string; size: number; key: string; plan: Plan; mime: string;
+		filename: string; width: number | null; height: number | null; inline: boolean;
+	},
+	editor: string,
+): Promise<Result<{ id: string | null; skipped?: string }>> {
+	const { plan, key, mime, filename, width, height, inline } = f;
+	const input = { gameId: f.gameId, path: f.path, size: f.size };
+	const id = newId();
 	const now = nowIso();
 	const label = defaultLabel(filename);
 	const packagePath = IMPORT_PREFIX + input.path;
@@ -278,4 +298,74 @@ export async function importFile(
 		throw error;
 	}
 	return ok({ id });
+}
+
+// ---------------------------------------------------------------------------
+// Large files in parts: one request per part stays under the proxy's time
+// limit. The client sends start, every part, then complete.
+
+const KEY_PATTERN = /^(assets|motion)\/[0-9a-f-]{36}\/[0-9a-f-]{36}\.[a-z0-9]+$/;
+
+export async function startMultipart(
+	db: D1Database,
+	bucket: R2Bucket,
+	input: { gameId: string; path: string; size: number },
+): Promise<Result<{ key: string | null; upload: string | null; skipped?: string }>> {
+	const skip = skipReason(input.path);
+	if (skip) return ok({ key: null, upload: null, skipped: skip });
+	if (await isPresent(db, input.gameId, input.path, input.size))
+		return ok({ key: null, upload: null, skipped: "present" });
+	const plan = planFile(input.path, await isCurated(db, input.gameId));
+	const key = objectKeyFor(input.gameId, plan, packageExtension(input.path) || "bin");
+	await stage(db, key, "drive import pending").run();
+	const upload = await bucket.createMultipartUpload(key, { httpMetadata: { contentType: plan.mime } });
+	return ok({ key, upload: upload.uploadId });
+}
+
+export async function uploadMultipartPart(
+	bucket: R2Bucket,
+	input: { gameId: string; key: string; upload: string; partNumber: number; body: ReadableStream<Uint8Array> },
+) {
+	if (!KEY_PATTERN.test(input.key) || input.key.split("/")[1] !== input.gameId)
+		return fail("validation", "bad key");
+	const bytes = await readAll(input.body);
+	const part = await bucket.resumeMultipartUpload(input.key, input.upload).uploadPart(input.partNumber, bytes);
+	return ok({ partNumber: part.partNumber, etag: part.etag });
+}
+
+export async function completeMultipart(
+	db: D1Database,
+	bucket: R2Bucket,
+	input: {
+		gameId: string; path: string; size: number; key: string; upload: string;
+		parts: { partNumber: number; etag: string }[];
+	},
+	editor: string,
+): Promise<Result<{ id: string | null; skipped?: string }>> {
+	if (!KEY_PATTERN.test(input.key) || input.key.split("/")[1] !== input.gameId)
+		return fail("validation", "bad key");
+	const parts = [...input.parts].sort((a, b) => a.partNumber - b.partNumber);
+	const object = await bucket.resumeMultipartUpload(input.key, input.upload).complete(parts);
+	if (object.size !== input.size) {
+		await bestEffortDelete(db, bucket, [input.key]);
+		return fail("validation", `received ${object.size} of ${input.size} bytes`);
+	}
+	const plan = planFile(input.path, await isCurated(db, input.gameId));
+	const filename = safeDownloadName(input.path.split("/").pop() || "file");
+	return registerImported(db, bucket, {
+		gameId: input.gameId, path: input.path, size: input.size, key: input.key, plan, mime: plan.mime,
+		filename, width: null, height: null, inline: false,
+	}, editor);
+}
+
+/** Adds an alias to an existing game so a drive folder name finds it. */
+export async function addGameAlias(db: D1Database, slug: string, alias: string, editor: string) {
+	const game = await db.prepare("SELECT id, aliases FROM games WHERE slug = ?").bind(slug).first<{ id: string; aliases: string }>();
+	if (!game) return fail("not_found", "Game not found.");
+	let aliases: string[] = [];
+	try { aliases = JSON.parse(game.aliases || "[]"); } catch {}
+	if (!aliases.includes(alias)) aliases.push(alias);
+	await db.prepare("UPDATE games SET aliases = ?, revision = revision + 1, updated_at = ?, updated_by = ? WHERE id = ?")
+		.bind(JSON.stringify(aliases), nowIso(), editor, game.id).run();
+	return ok({ aliases });
 }
