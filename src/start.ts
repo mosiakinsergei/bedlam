@@ -18,6 +18,8 @@ import {
 function isPublic(request: Request) {
 	const { pathname } = new URL(request.url);
 	if (pathname.startsWith("/api/auth/")) return true;
+	// The drive import checks its own token (import-token.server.ts).
+	if (pathname.startsWith("/api/import/")) return true;
 	return pathname === "/sign-in" && request.method === "GET";
 }
 

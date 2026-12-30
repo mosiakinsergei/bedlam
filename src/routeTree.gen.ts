@@ -35,6 +35,9 @@ import { Route as AppSlotBuilderBuildIdRouteImport } from './routes/_app/slot-bu
 import { Route as ApiAuthSplatRouteImport } from './routes/api/auth/$'
 import { Route as ApiCampaignsOwnArtRouteImport } from './routes/api/campaigns/own-art'
 import { Route as ApiComplianceAiLabelRouteImport } from './routes/api/compliance/ai-label'
+import { Route as ApiImportCheckRouteImport } from './routes/api/import/check'
+import { Route as ApiImportFileRouteImport } from './routes/api/import/file'
+import { Route as ApiImportGameRouteImport } from './routes/api/import/game'
 import { Route as MediaBrandFileIdRouteImport } from './routes/media/brand/$fileId'
 import { Route as MediaBuiltLayersLayerIdRouteImport } from './routes/media/built-layers/$layerId'
 import { Route as MediaCampaignActJobsJobIdRouteImport } from './routes/media/campaign-act-jobs/$jobId'
@@ -211,6 +214,21 @@ const ApiCampaignsOwnArtRoute = ApiCampaignsOwnArtRouteImport.update({
 const ApiComplianceAiLabelRoute = ApiComplianceAiLabelRouteImport.update({
   id: '/api/compliance/ai-label',
   path: '/api/compliance/ai-label',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiImportCheckRoute = ApiImportCheckRouteImport.update({
+  id: '/api/import/check',
+  path: '/api/import/check',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiImportFileRoute = ApiImportFileRouteImport.update({
+  id: '/api/import/file',
+  path: '/api/import/file',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiImportGameRoute = ApiImportGameRouteImport.update({
+  id: '/api/import/game',
+  path: '/api/import/game',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MediaBrandFileIdRoute = MediaBrandFileIdRouteImport.update({
@@ -504,6 +522,9 @@ export interface FileRoutesByFullPath {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/campaigns/own-art': typeof ApiCampaignsOwnArtRoute
   '/api/compliance/ai-label': typeof ApiComplianceAiLabelRoute
+  '/api/import/check': typeof ApiImportCheckRoute
+  '/api/import/file': typeof ApiImportFileRoute
+  '/api/import/game': typeof ApiImportGameRoute
   '/media/brand/$fileId': typeof MediaBrandFileIdRoute
   '/media/built-layers/$layerId': typeof MediaBuiltLayersLayerIdRoute
   '/media/campaign-act-jobs/$jobId': typeof MediaCampaignActJobsJobIdRoute
@@ -578,6 +599,9 @@ export interface FileRoutesByTo {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/campaigns/own-art': typeof ApiCampaignsOwnArtRoute
   '/api/compliance/ai-label': typeof ApiComplianceAiLabelRoute
+  '/api/import/check': typeof ApiImportCheckRoute
+  '/api/import/file': typeof ApiImportFileRoute
+  '/api/import/game': typeof ApiImportGameRoute
   '/media/brand/$fileId': typeof MediaBrandFileIdRoute
   '/media/built-layers/$layerId': typeof MediaBuiltLayersLayerIdRoute
   '/media/campaign-act-jobs/$jobId': typeof MediaCampaignActJobsJobIdRoute
@@ -655,6 +679,9 @@ export interface FileRoutesById {
   '/api/auth/$': typeof ApiAuthSplatRoute
   '/api/campaigns/own-art': typeof ApiCampaignsOwnArtRoute
   '/api/compliance/ai-label': typeof ApiComplianceAiLabelRoute
+  '/api/import/check': typeof ApiImportCheckRoute
+  '/api/import/file': typeof ApiImportFileRoute
+  '/api/import/game': typeof ApiImportGameRoute
   '/media/brand/$fileId': typeof MediaBrandFileIdRoute
   '/media/built-layers/$layerId': typeof MediaBuiltLayersLayerIdRoute
   '/media/campaign-act-jobs/$jobId': typeof MediaCampaignActJobsJobIdRoute
@@ -732,6 +759,9 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/campaigns/own-art'
     | '/api/compliance/ai-label'
+    | '/api/import/check'
+    | '/api/import/file'
+    | '/api/import/game'
     | '/media/brand/$fileId'
     | '/media/built-layers/$layerId'
     | '/media/campaign-act-jobs/$jobId'
@@ -806,6 +836,9 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/campaigns/own-art'
     | '/api/compliance/ai-label'
+    | '/api/import/check'
+    | '/api/import/file'
+    | '/api/import/game'
     | '/media/brand/$fileId'
     | '/media/built-layers/$layerId'
     | '/media/campaign-act-jobs/$jobId'
@@ -882,6 +915,9 @@ export interface FileRouteTypes {
     | '/api/auth/$'
     | '/api/campaigns/own-art'
     | '/api/compliance/ai-label'
+    | '/api/import/check'
+    | '/api/import/file'
+    | '/api/import/game'
     | '/media/brand/$fileId'
     | '/media/built-layers/$layerId'
     | '/media/campaign-act-jobs/$jobId'
@@ -945,6 +981,9 @@ export interface RootRouteChildren {
   ApiAuthSplatRoute: typeof ApiAuthSplatRoute
   ApiCampaignsOwnArtRoute: typeof ApiCampaignsOwnArtRoute
   ApiComplianceAiLabelRoute: typeof ApiComplianceAiLabelRoute
+  ApiImportCheckRoute: typeof ApiImportCheckRoute
+  ApiImportFileRoute: typeof ApiImportFileRoute
+  ApiImportGameRoute: typeof ApiImportGameRoute
   MediaBrandFileIdRoute: typeof MediaBrandFileIdRoute
   MediaBuiltLayersLayerIdRoute: typeof MediaBuiltLayersLayerIdRoute
   MediaCampaignActJobsJobIdRoute: typeof MediaCampaignActJobsJobIdRoute
@@ -1168,6 +1207,27 @@ declare module '@tanstack/react-router' {
       path: '/api/compliance/ai-label'
       fullPath: '/api/compliance/ai-label'
       preLoaderRoute: typeof ApiComplianceAiLabelRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/import/check': {
+      id: '/api/import/check'
+      path: '/api/import/check'
+      fullPath: '/api/import/check'
+      preLoaderRoute: typeof ApiImportCheckRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/import/file': {
+      id: '/api/import/file'
+      path: '/api/import/file'
+      fullPath: '/api/import/file'
+      preLoaderRoute: typeof ApiImportFileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/import/game': {
+      id: '/api/import/game'
+      path: '/api/import/game'
+      fullPath: '/api/import/game'
+      preLoaderRoute: typeof ApiImportGameRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/media/brand/$fileId': {
@@ -1602,6 +1662,9 @@ const rootRouteChildren: RootRouteChildren = {
   ApiAuthSplatRoute: ApiAuthSplatRoute,
   ApiCampaignsOwnArtRoute: ApiCampaignsOwnArtRoute,
   ApiComplianceAiLabelRoute: ApiComplianceAiLabelRoute,
+  ApiImportCheckRoute: ApiImportCheckRoute,
+  ApiImportFileRoute: ApiImportFileRoute,
+  ApiImportGameRoute: ApiImportGameRoute,
   MediaBrandFileIdRoute: MediaBrandFileIdRoute,
   MediaBuiltLayersLayerIdRoute: MediaBuiltLayersLayerIdRoute,
   MediaCampaignActJobsJobIdRoute: MediaCampaignActJobsJobIdRoute,
