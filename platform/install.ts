@@ -15,6 +15,7 @@ import { NodeImagesBinding } from "./images";
 import { NodeR2Bucket } from "./r2";
 import { PreviewRunner } from "../render/src/previews";
 import { Renderer, RenderRunner } from "../render/src/index";
+import { maybeRunDriveDedupe } from "#/server/storage/drive-dedupe.server";
 
 const g = globalThis as { __bedlamInstalled?: boolean };
 
@@ -77,6 +78,9 @@ if (!g.__bedlamInstalled) {
 		IMAGES: new NodeImagesBinding(),
 		...(renderUrls.length ? { RENDERER: renderer } : {}),
 	});
+
+	// One-off cleanup of the Slot Gameplays import (drive-dedupe.server.ts).
+	setTimeout(() => maybeRunDriveDedupe(DB as never, MEDIA as never, dbPath), 20_000);
 
 	if (renderUrls.length && process.env.DISABLE_CRON !== "true") {
 		RENDER_RUNNER.restore();
