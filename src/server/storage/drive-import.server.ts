@@ -96,8 +96,10 @@ export function planFile(path: string, curated: boolean): Plan {
 	const ext = packageExtension(path);
 	const mime = packageMime(path);
 	const lower = path.toLowerCase();
+	// The team's own recordings (Gameplay/<market takes>) always show (owner, 2026-12-30).
+	const ownGameplay = /^gameplay\//i.test(path);
 	if (VIDEO.has(ext))
-		return { table: "motion", kind: "raw", mime, downloadOnly: curated, playable: ext !== "mov" };
+		return { table: "motion", kind: "raw", mime, downloadOnly: curated && !ownGameplay, playable: ext !== "mov" };
 	if (AUDIO.has(ext))
 		return { table: "motion", kind: "audio", mime, downloadOnly: curated, playable: true };
 	if (PROJECT.has(ext))
